@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 311 · Multiorgan system failure — Harrison’s 22e · Part 8</title>
+<meta name="description" content="How multiorgan failure is defined, how to read airway pressures and oxygen delivery, and how to prevent and treat the complications that follow.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch311-s2.js"></script>
+<style>
+#w-mechanics .is-flow { stroke: var(--mon-pleth); }
+#w-mechanics .w-choices button,
+#w-do2 .w-choices button,
+#w-prevent .w-choices button {
+  flex: 1 1 12rem;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+}
+</style>
+</head>
+<body data-ch="311" data-section="ch311-s2" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="311">
+    <p class="eyebrow">Part 8 · Chapter 311 · Page 2 of 2</p>
+    <h1>Multiorgan system failure</h1>
+    <p class="authors">Approach to the Patient with Critical Illness · Rebecca M. Baron, Anthony F. Massaro</p>
+    <div class="hero-meta">
+      <span class="chip">About 30 min</span>
+      <span class="chip">1 figure</span>
+      <span class="chip">0 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Once a single failing organ can be supported, many ICU deaths come later, after the first problem may already look stable. This page is how you read that stay: airway pressures, oxygen delivery, the complications worth preventing, and the neurologic emergencies that still have a specific next act.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Define multiorgan failure and apply the three rules that govern how long it has lasted and how prognosis changes.</li>
+    <li>Separate a high peak-to-plateau gradient from low respiratory-system compliance, and recognize auto-PEEP on the flow trace.</li>
+    <li>Calculate oxygen delivery from cardiac output and arterial content, and explain why dissolved oxygen barely counts.</li>
+    <li>Choose who needs deep-vein or stress-ulcer prophylaxis, what glucose and transfusion targets the chapter cites, and which kidney drugs do not work.</li>
+    <li>Use the bedside rules for delirium, temperature after cardiac arrest, stroke, subarachnoid hemorrhage, status epilepticus, and brain death.</li>
+    <li>Explain when withholding and withdrawing life support are ethically the same act, and what must follow that decision.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Organ failure counts only after it lasts beyond 24 h. Mortality rises as more organs fail and as failure lasts longer. Patients now more often die later in the stay, after the first problem has been stabilized.</li>
+      <li>Peak minus plateau is airway resistance (typically abnormal above 10–15 cmH<sub>2</sub>O at 1 L/s). Tidal volume divided by (plateau minus PEEP) is compliance, normally ~100 mL/cmH<sub>2</sub>O. Auto-PEEP is expiratory flow that never returns to zero.</li>
+      <li>Oxygen delivery is cardiac output times arterial content. Almost all of that content is hemoglobin-bound. Routine pulmonary artery catheterization has not been shown to improve outcomes.</li>
+      <li>Prevent what is common and stop what does not work: thrombosis prophylaxis if feasible, stress-ulcer prophylaxis only for high-risk patients, a transfusion trigger of 7 g/dL, glucose ≤180 mg/dL, and no dopamine, fenoldopam, or vasopressin to protect the kidney.</li>
+      <li>Delirium, anoxic injury, stroke, subarachnoid hemorrhage, status epilepticus, and brain death each have a specific bedside action. Withholding and withdrawing treatment are ethically the same when the expected benefit is gone.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="multiorgan">
+    <h2>MULTIORGAN SYSTEM FAILURE</h2>
+    <p>Multiorgan system failure is commonly associated with critical illness. It is defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. The usual settings are severe sepsis, shock of any kind, severe inflammatory conditions such as pancreatitis, and trauma.</p>
+    <p>It is common in the ICU because single-organ failure can now be stabilized. Aggressive support — mechanical ventilation, or renal replacement therapy — has reduced early mortality. Patients less often die during the initial resuscitation. Many die later in the ICU stay, after the presenting problem may already have been stabilized.</p>
+
+    <aside class="callout def"><p class="callout-title">Definition</p><p>Multiorgan system failure is physiologic dysfunction and/or failure of two or more organs at the same time. The specific definitions of each organ failure are still debated. The principles below do not wait for that debate to end.</p></aside>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Duration</span><h4>Beyond 24 h</h4><p>Organ failure, no matter how it is defined, must persist beyond 24 h before it counts in this syndrome.</p></div>
+      <div class="card"><span class="tag">Number</span><h4>Accrual</h4><p>Mortality risk increases as failing organs accrue. The definition starts at two organs; each added organ raises that risk further.</p></div>
+      <div class="card"><span class="tag">Time</span><h4>Duration again</h4><p>Prognosis worsens as organ failure lasts longer. These three observations hold in medical and in surgical critical care.</p></div>
+    </div>
+
+    <ol class="timeline">
+      <li><span class="when">Resuscitation</span>Early death is less common once a single organ can be supported with a ventilator or renal replacement.</li>
+      <li><span class="when">Beyond 24 h</span>Failure that is still present after 24 h meets the duration rule, whatever local definition of organ failure is in use.</li>
+      <li><span class="when">Later stay</span>Death often comes after the original problem looks stable, as more organs fail and failure drags on.</li>
+    </ol>
+
+    <div class="reveal" data-q="Two organs have been failing for 18 h after septic shock. Does the duration rule already call this multiorgan failure?">
+      <p>Not yet. Organ failure must persist beyond 24 h, however it is defined. Two organs and a sepsis setting match the usual picture, but 18 h has not met the duration rule. Mortality will still rise if a further organ fails or if the failure lasts longer, in a medical or a surgical ICU.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="monitoring">
+    <h2>MONITORING IN THE ICU</h2>
+    <p>Respiratory failure and circulatory failure are common, so those two systems are monitored often. Gas exchange is part of routine critical-care evaluation. The “gold standard” remains arterial blood-gas analysis: pH, Pao<sub>2</sub>, partial pressure of carbon dioxide (Pco<sub>2</sub>), and O<sub>2</sub> saturation are measured directly. That sample reads both jobs of the lung — oxygenation of arterial blood and elimination of CO<sub>2</sub>.</p>
+    <p>Arterial pH, which has a profound effect on the drive to breathe, can be assessed only by arterial sampling. Venous pH from an indwelling central venous line can approximate arterial pH. Arterial sampling is generally safe, and a temporary indwelling arterial line lets you sample more often, but it may be painful and it cannot give continuous information. Noninvasive monitoring is used because of those limits.</p>
+
+    <h3 id="pulse-oximetry">PULSE OXIMETRY</h3>
+    <p>Pulse oximetry is the noninvasive method used most often. It uses the different light absorption of oxygenated and deoxygenated hemoglobin.</p>
+    <div class="compare">
+      <div>
+        <h4>660 nm</h4>
+        <p>Oxyhemoglobin reflects light more effectively than deoxyhemoglobin.</p>
+      </div>
+      <div>
+        <h4>940 nm</h4>
+        <p>In the infrared, the reverse is true: deoxyhemoglobin reflects more than oxyhemoglobin.</p>
+      </div>
+    </div>
+    <p>The oximeter passes both wavelengths through a perfused digit, such as a finger, and records the relative intensity of transmitted light. From that ratio it derives the relative percentage of oxyhemoglobin. Arterial pulsations make the transmitted light change in phases. The device is built to detect only light of alternating intensity, which is how it separates arterial saturation from venous saturation.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Studies during the COVID pandemic noted that pulse oximetry overestimates oxygen saturation in patients with darker skin, so correlation with arterial Pao<sub>2</sub> is more imperative.</p></aside>
+    <div class="reveal" data-q="Saturation reads 98% on a patient with darker skin, and you have not checked a blood gas. What did the COVID-era studies change about that reading?">
+      <p>Pulse oximetry can overestimate saturation when skin is darker. The 98% is not a substitute for arterial Pao<sub>2</sub>. The device also does not measure Pco<sub>2</sub> or pH; those still require blood-gas analysis, and only an arterial sample gives the arterial pH that drives breathing.</p>
+    </div>
+
+    <h3 id="respiratory-mechanics">RESPIRATORY SYSTEM MECHANICS</h3>
+    <p>Mechanics are measured during mechanical ventilation (Chap. 313). On volume-controlled modes, airway pressure is easy to measure if the patient is breathing passively. Peak airway pressure is set by two things: airway resistance and respiratory-system compliance.</p>
+    <p>At the end of inspiration, inspiratory flow can be stopped briefly. That end-inspiratory pause — the <dfn data-tip="Static pressure when flow is stopped at the end of inspiration. It reflects respiratory-system compliance only, not airway resistance.">plateau pressure</dfn> — is a static measurement. It is affected only by respiratory-system compliance, not by airway resistance. So the difference between peak (resistance + compliance) and plateau (compliance only) is a quantitative read of airway resistance.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>During volume-controlled ventilation, a resistance problem shows up as a high peak and an abnormally high peak-to-plateau gradient, typically &gt;10–15 cmH<sub>2</sub>O, at a constant inspiratory flow of 1 L/s.</p></aside>
+    <p>Compliance is the change in volume of the respiratory system per unit change in pressure. A quantitative assessment is the tidal volume divided by (the plateau pressure minus PEEP). The respiratory system has two parts, the lungs and the chest wall. Normal respiratory-system compliance is ~100 mL/cmH<sub>2</sub>O.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Resistance">
+        <p>High peak, and a peak-minus-plateau gap typically above 10–15 cmH<sub>2</sub>O at 1 L/s. The plateau itself is not the resistance. The patient has to be passive, or the pause is not a static compliance pressure.</p>
+      </div>
+      <div class="tab" data-label="Compliance">
+        <p>Peak and plateau are typically both up, and the gradient between them stays normal. Pleural effusions, pneumothorax, and increased abdominal girth all reduce chest-wall compliance. Lung compliance may be reduced by pneumonia, pulmonary edema, alveolar hemorrhage, interstitial lung disease, or auto-PEEP.</p>
+      </div>
+      <div class="tab" data-label="Auto-PEEP">
+        <p>There is not enough time to empty alveoli before the next breath. Alveolar pressure is still positive at the end of exhalation (functional residual capacity). The usual cause is obstruction of distal airways in asthma and COPD. Overdistention can lower lung compliance and raise the plateau. On the flow trace, expiratory flow is still going when the next breath starts.</p>
+      </div>
+    </div>
+    <p>Modern ventilators display pressure and flow breath by breath. That display is how you see patient–ventilator dyssynchrony, airflow obstruction, and auto-PEEP (Fig. 311-6).</p>
+
+    <figure class="fig" id="fig-311-6">
+      <img src="../assets/img/ch311/fig311-6.png" alt="Two green tracings. The upper graph is titled Pressure–Time; its vertical axis is marked cmH₂O, 90, and 0, and its time axis is marked 0 and 4. On each of two breaths the pressure rises from zero to a sharp peak, falls to a lower plateau, then returns to zero. The lower graph is titled Flow–Time; its vertical axis is marked L/s, 1.2, 0, and –1.2, and its time axis is marked 0 and 4. Inspiratory flow is a positive square wave near 1.2 L/s. Expiratory flow is negative, with a brief spike toward –1.2 L/s, then a plateau that has not returned to zero when the next breath begins." width="667" height="565">
+      <figcaption><b>Figure 311-6</b> Increased airway resistance with auto–positive end-expiratory pressure (PEEP). The top waveform (airway pressure vs time) shows a large difference between the peak airway pressure (80 cmH<sub>2</sub>O) and the plateau airway pressure (20 cmH<sub>2</sub>O). The bottom waveform (flow vs time) demonstrates airflow throughout expiration (reflected by the flow tracing on the negative portion of the abscissa) that persists up to the next inspiratory effort.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>The top trace is pressure against time. The spike is the peak (the caption’s 80 cmH<sub>2</sub>O) and the shelf under it is the plateau (20 cmH<sub>2</sub>O). That gap is resistance, far above 10–15 cmH<sub>2</sub>O. The bottom trace is flow. Inspiration is the positive square wave; expiration is the negative limb. Flow is still negative when the next breath starts, which is auto-PEEP. The pressure axis is marked 0 to 90 cmH<sub>2</sub>O and the flow axis 1.2 to –1.2 L/s; time runs from 0 to 4. The resistance cutoff in the text is stated at 1 L/s, not at the 1.2 mark on the axis.</p></aside>
+    </figure>
+
+    <aside class="callout case"><p class="callout-title">Waveform</p><p>Asthma, passive on the ventilator, peak 80 cmH<sub>2</sub>O, plateau 20 cmH<sub>2</sub>O, and expiratory flow still negative at the next breath. That is Figure 311-6: a large resistive gradient plus auto-PEEP from distal-airway obstruction. The trapped volume can overdistend alveoli, lower lung compliance, and push the plateau up.</p></aside>
+
+    <div class="widget" id="w-mechanics">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Airway pressure channel</h4></div>
+      <div class="w-body"><p class="w-note">Set peak, plateau, PEEP, tidal volume, and flow. The trace uses those numbers and the book’s rules.</p></div>
+    </div>
+    <p class="channel-pip" style="--pip: var(--alarm)"><i></i> Alarm on the gradient means peak minus plateau is above 10–15 cmH<sub>2</sub>O at 1 L/s</p>
+    <p class="channel-pip" style="--pip: var(--pleth)"><i></i> The second trace is flow. If it is still negative at the next breath, that is auto-PEEP</p>
+
+    <div class="reveal" data-q="Volume-controlled ventilation, patient passive, flow 1 L/s. Peak is 42 cmH₂O and plateau is 18 cmH₂O. Resistance problem or compliance problem?">
+      <p>Resistance. The gradient is 24 cmH<sub>2</sub>O, above the typical &gt;10–15 cmH<sub>2</sub>O at 1 L/s. A compliance problem would lift peak and plateau together and leave that gap normal. Auto-PEEP is a separate finding: expiratory flow that has not returned to zero. This question does not give you the flow trace.</p>
+    </div>
+
+    <h3 id="circulatory-status">CIRCULATORY STATUS</h3>
+    <p>Oxygen delivery (Qo<sub>2</sub>) is a function of cardiac output and the content of O<sub>2</sub> in arterial blood (Cao<sub>2</sub>). Cao<sub>2</sub> is determined by the hemoglobin concentration, the arterial hemoglobin saturation, and dissolved O<sub>2</sub> not bound to hemoglobin. For normal adults the book prints:</p>
+    <p>Qo<sub>2</sub> = 50 dL/min × (1.39 × 15 g/dL [hemoglobin concentration] × 1.0 [hemoglobin % saturation] + 0.0031 × 10 [Pao<sub>2</sub>])<br>
+    = 50 dL/min (cardiac output) × 21.6 mL O<sub>2</sub> per dL blood (Cao<sub>2</sub>)<br>
+    = 1058 mL O<sub>2</sub> per min</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The printed example multiplies dissolved oxygen by 10 and then calls arterial oxygen content 21.6 mL/dL. The book prints <span class="book-as-printed">0.0031 × 10 [Pao<sub>2</sub>]</span> and <span class="book-as-printed">21.6 mL O<sub>2</sub> per dL blood</span>. With the book’s own constants, content is (1.39 × hemoglobin × saturation) + (0.0031 × PaO<sub>2</sub>). At hemoglobin 15 g/dL, full saturation, and a normal PaO<sub>2</sub> of 100 mm Hg, that is 20.85 + 0.31 = 21.16 mL/dL, and 50 dL/min × 21.16 = 1058 mL/min, which is the delivery figure printed just below. Dissolved oxygen at PaO<sub>2</sub> 100 mm Hg is about 0.3 mL/dL, not the 0.03 mL/dL implied by multiplying by 10. The extraction ratio is (CaO<sub>2</sub> − CvO<sub>2</sub>) / CaO<sub>2</sub>, the parenthetical (21.16 − 15.76) / 21.16, not CaO<sub>2</sub> minus the quotient CvO<sub>2</sub>/CaO<sub>2</sub>. <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6785823/">Arora S, Tantia P, Physiology of oxygen transport and its determinants in intensive care unit, Indian Journal of Critical Care Medicine, 2019</a></p>
+    </aside>
+
+    <p>Nearly all the O<sub>2</sub> delivered to tissues is bound to hemoglobin. Dissolved O<sub>2</sub> (Pao<sub>2</sub>) contributes very little to arterial content or to delivery. Normally the content of O<sub>2</sub> in mixed venous blood (C<sup>–</sup>vo<sub>2</sub>) is 15.76 mL/dL, because mixed venous blood is 75% saturated. The normal tissue extraction ratio is therefore printed as Cao<sub>2</sub> – C<sup>–</sup>vo<sub>2</sub>/Cao<sub>2</sub> ([21.16 – 15.76]/21.16), or ~25%. Read the parenthetical as (CaO<sub>2</sub> − CvO<sub>2</sub>) / CaO<sub>2</sub>, which is the correction above, not as content minus the quotient. A pulmonary artery catheter (discussed below) allows measurements of O<sub>2</sub> delivery and the extraction ratio.</p>
+
+    <div class="widget" id="w-do2">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Oxygen delivery channel</h4></div>
+      <div class="w-body"><p class="w-note">Cardiac output, hemoglobin, saturation, and Pao<sub>2</sub>. Content uses 1.39 and 0.0031, not the printed × 10.</p></div>
+    </div>
+    <p class="channel-pip" style="--pip: var(--trace)"><i></i> Bound oxygen is the large term. Dissolved oxygen stays near 0.3 mL/dL at a Pao<sub>2</sub> of 100 mm Hg</p>
+
+    <p>Venous O<sub>2</sub> saturation allows assessment of global tissue perfusion. A reduced venous saturation may be caused by inadequate cardiac output, a reduced hemoglobin concentration, and/or a reduced arterial O<sub>2</sub> saturation. An abnormally high oxygen consumption (Vo<sub>2</sub>) may also lower venous saturation if delivery is not increased at the same time. Abnormally increased peripheral Vo<sub>2</sub> may be caused by problems such as fever, agitation, shivering, and thyrotoxicosis.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Supply</span><h4>Low delivery</h4><p>Inadequate cardiac output, less hemoglobin, or lower arterial saturation. Any of these can drop venous saturation.</p></div>
+      <div class="card"><span class="tag">Demand</span><h4>High Vo<sub>2</sub></h4><p>Fever, agitation, shivering, or thyrotoxicosis. Venous saturation falls if delivery does not increase to match.</p></div>
+    </div>
+
+    <p>The pulmonary artery catheter was designed to guide therapy for acute myocardial infarction. In the ICU it has been used for ARDS, septic shock, congestive heart failure, and acute renal failure. It has never been validated as a tool that reduces morbidity or mortality. Despite numerous prospective studies, a mortality or morbidity benefit has never been reported in any setting.</p>
+    <aside class="callout evidence"><p class="callout-title">Evidence</p><p>Routine pulmonary artery catheterization is not indicated to monitor and characterize circulation in most critically ill patients. Venous O<sub>2</sub> saturation from an indwelling central venous line has proven helpful in many critical-illness settings. There are still select circumstances where the catheter may prove helpful, when the operator has the experience to insert it and to interpret the numbers.</p></aside>
+    <div class="reveal" data-q="A patient with septic shock has a central line. A colleague wants a pulmonary artery catheter so you can ‘optimize oxygen delivery.’ What has been shown?">
+      <p>Not a benefit. Numerous prospective studies have never reported a morbidity or mortality reduction from the catheter, in any setting, including the conditions it is used for (ARDS, septic shock, heart failure, acute renal failure). Central venous saturation already speaks to global perfusion. Selected use by someone experienced in insertion and interpretation can still be reasonable. It is not routine monitoring.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="prevention" data-toc="Preventing complications">
+    <h2>PREVENTION OF COMPLICATIONS OF CRITICAL ILLNESS</h2>
+    <p>The support that keeps a patient alive also creates the next set of injuries. The sections below are the ones this chapter treats as preventable, or at least as not to be made worse by a useless drug.</p>
+
+    <h3 id="sepsis-icu">SEPSIS IN THE CRITICAL CARE UNIT</h3>
+    <p><strong>See also Chap. 315.</strong> Sepsis is life-threatening organ dysfunction — an increase in <dfn data-tip="Organ-failure score. On this page, sepsis means a rise of 2 or more points caused by a dysregulated response to infection.">SOFA</dfn> of 2 points or more — caused by a dysregulated response to infection. Poor outcomes can be anticipated when two or more of the following are present: respiratory rate ≥22 breaths/min, altered mentation, and systolic blood pressure ≤100 mmHg.</p>
+    <p>Sepsis is a leading cause of death in noncoronary ICUs in the United States. Case rates are expected to rise as the population ages and a higher percentage of people are vulnerable to infection.</p>
+    <div class="reveal" data-q="Which pair, among respiratory rate 24, a normal mental status, and systolic pressure 110 mmHg, meets the chapter’s ‘two or more’ poor-outcome list?">
+      <p>None of those pairs. The three findings are respiratory rate ≥22 breaths/min, altered mentation, and systolic pressure ≤100 mmHg. Rate 24 is one finding. Normal mentation and systolic pressure 110 mmHg are not on the list. You need two or more of the three. This is a prognosis statement, not the definition. The definition is a SOFA rise of 2 or more from a dysregulated response to infection.</p>
+    </div>
+
+    <h3 id="nosocomial">NOSOCOMIAL INFECTIONS IN THE ICU</h3>
+    <p>Many ICU treatments are invasive and invite infection: endotracheal intubation, indwelling vascular catheters, transurethral bladder catheters, and catheters placed into sterile cavities (tube thoracostomy, percutaneous intraabdominal drainage catheterization). The longer a device stays, the more likely infection becomes. Ventilator-associated events such as ventilator-associated pneumonia correlate strongly with the duration of intubation and mechanical ventilation. Take devices out as soon as they are not needed. Multidrug-resistant organisms are commonplace.</p>
+    <p>Infection control is critical in the ICU. Care bundles that include measures such as frequent hand washing are effective, but they are underused. Protective isolation of patients colonized or infected by drug-resistant organisms is another bundle component in common use. Studies of multifaceted, evidence-based strategies to decrease catheter-related bloodstream infection showed improved outcomes with strict adherence to the whole set:</p>
+    <ol class="steps">
+      <li><b>Hand washing</b>Before the line, not as a poster.</li>
+      <li><b>Full-barrier precautions</b>During catheter insertion.</li>
+      <li><b>Chlorhexidine</b>For skin preparation.</li>
+      <li><b>Avoid the femoral site</b>Choose another vein when you can.</li>
+      <li><b>Timely removal</b>The same rule as every other device: out when it is no longer needed.</li>
+    </ol>
+
+    <h3 id="dvt" data-toc="Deep-venous thrombosis">DEEP-VENOUS THROMBOSIS (DVT) (SEE ALSO CHAP. 290)</h3>
+    <p>Every ICU patient is at high risk because of immobility. Everyone should receive some prophylaxis against DVT if it is feasible. The usual measures are subcutaneous chemoprophylaxis (for example low-dose heparin) and sequential compression devices for the lower extremities. Observational studies still report an alarming incidence of DVTs on these standard regimens. Heparin prophylaxis can also cause heparin-induced thrombocytopenia, another nosocomial complication.</p>
+    <p>Low-molecular-weight heparins such as enoxaparin are more effective than unfractionated heparin for DVT prophylaxis in high-risk patients (for example those undergoing orthopedic surgery) and are associated with a lower incidence of heparin-induced thrombocytopenia, although their use may be limited in patients with renal dysfunction given their renal clearance.</p>
+
+    <h3 id="stress-ulcers">STRESS ULCERS</h3>
+    <p>Prophylaxis against stress ulcers is not necessary for all ICU patients. It should only be given to high-risk patients, such as those with coagulopathy or respiratory failure requiring mechanical ventilation. The optimal agent has been debated. A number of recent studies support improved efficacy of proton pump inhibitors (PPIs) in reducing bleeding risk compared with other agents (for example a histamine-2 receptor antagonist [H2 blocker] or sucralfate). There are concerns for an increased risk of pneumonia and <em>Clostridium difficile</em> colitis with PPIs compared with other agents. Those data are not definitive, and the improved efficacy of PPIs in patients at high risk for stress ulcers may outweigh these potential infectious risks.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Starting a PPI on every admission because “they are in the ICU.” The chapter gives stress-ulcer prophylaxis only to high-risk patients, such as those with coagulopathy or respiratory failure requiring mechanical ventilation. DVT prophylaxis is the intervention aimed at everyone who can receive it.</p></aside>
+    <div class="reveal" data-q="A stable patient is in the ICU after a procedure, not coagulopathic and not on a ventilator. Does this chapter want stress-ulcer prophylaxis?">
+      <p>No. Prophylaxis is not necessary for all ICU patients. It is only for high-risk patients, and the chapter’s examples are coagulopathy and respiratory failure requiring mechanical ventilation. If that patient did qualify, recent studies support a PPI over an H2 blocker or sucralfate for bleeding. Concerns about pneumonia and <em>Clostridium difficile</em> are not definitive, and better bleeding prevention may outweigh them.</p>
+    </div>
+
+    <h3 id="nutrition" data-toc="Nutrition and glucose">NUTRITION AND GLYCEMIC CONTROL</h3>
+    <p>Nutrition and glycemic control may be associated with respiratory failure, impaired wound healing, and a dysfunctional immune response. Early enteral feeding is reasonable. Some data suggest that permissive underfeeding of nonprotein calories is not inferior to full-goal feeding. Enteral feeding, if possible, is preferred over parenteral nutrition.</p>
+    <p>Parenteral nutrition is associated with hyperglycemia, fatty liver, cholestasis, and sepsis. When parenteral feeding is only needed to supplement enteral nutrition, delaying that addition until day 8 in the ICU results in better recovery and fewer ICU-related complications.</p>
+    <p>Tight glucose control has been controversial. One study showed a significant mortality benefit when glucose levels were aggressively normalized in a large group of surgical ICU patients. Other studies of both medical and surgical ICU patients suggested that tight control increased mortality, likely attributable in part to hypoglycemic episodes. Current guidelines suggest targeting glucose levels of ≤180 mg/dL in critically ill patients, rather than targeting tighter control.</p>
+    <aside class="callout evidence"><p class="callout-title">Evidence</p><p>The surgical ICU trial that normalized glucose aggressively found a mortality benefit. Later medical and surgical studies found the opposite, with hypoglycemia as part of the harm. That is why the target cited here is ≤180 mg/dL rather than a normal-range goal. The 2026 update beside this paragraph is about when to start insulin, not a return to tight control.</p></aside>
+
+    <h3 id="icu-weakness">ICU-ACQUIRED WEAKNESS</h3>
+    <p>ICU-acquired weakness occurs frequently in patients who survive critical illness. Both neuropathies and myopathies have been described, most commonly after ~1 week in the ICU. The mechanisms are poorly understood, and the syndromes present with heterogeneous muscle pathophysiology. Very early physical and occupational therapy in mechanically ventilated patients reportedly results in significant improvements in functional independence at hospital discharge, and in shorter mechanical ventilation and delirium.</p>
+
+    <h3 id="anemia">ANEMIA</h3>
+    <p>Most ICU patients are anemic from chronic inflammation. Phlebotomy adds to it. A large multicenter study in many different ICU settings challenged the idea that a hemoglobin of 100 g/L (10 g/dL) is required. Outcomes were similar when the transfusion trigger was 7 g/dL.</p>
+    <p>Red-cell transfusion is associated with impaired immune function and with a higher risk of infections, of ARDS, and of volume overload, which may explain that finding. A conservative transfusion strategy has shown similar outcomes in septic shock, in postcardiac surgery patients, and in post–hip surgery patients.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">7 g/dL</span><span class="l">transfusion trigger with outcomes similar to the older 10 g/dL (100 g/L) target</span></div>
+      <div class="stat"><span class="n">≤180</span><span class="l">mg/dL glucose target cited here, not tight normalization</span></div>
+      <div class="stat"><span class="n">Day 8</span><span class="l">when supplemental parenteral nutrition, if needed, was safer to start</span></div>
+    </div>
+    <div class="reveal" data-q="Hemoglobin is 8.5 g/dL and the team wants to transfuse up to 10 g/dL so the patient is ‘safer.’ What did the multicenter ICU study actually compare?">
+      <p>It challenged the need for 100 g/L (10 g/dL). Outcomes were similar with a trigger of 7 g/dL. Transfusion itself is linked to immune impairment, infection, ARDS, and volume overload. A conservative strategy also looked similar in septic shock, after cardiac surgery, and after hip surgery. The study does not create a special rule that 8.5 must be transfused. Inflammation, plus phlebotomy, is why most of these patients are anemic in the first place.</p>
+    </div>
+
+    <h3 id="acute-kidney">ACUTE KIDNEY FAILURE</h3>
+    <p><strong>See also Chap. 321.</strong> Acute kidney failure occurs in a significant percentage of critically ill patients. The most common etiology is acute tubular necrosis, usually precipitated by hypoperfusion and/or nephrotoxic agents. No pharmacologic agent is available to prevent kidney injury in critical illness. Studies have shown convincingly that low-dose dopamine, fenoldopam, and vasopressin are <em>not</em> effective in protecting the kidneys from acute injury.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>“Renal-dose” dopamine, fenoldopam, or vasopressin as kidney protection. The chapter is explicit that they do not work. There is no drug on this list that prevents the injury.</p></aside>
+
+    <div class="widget" id="w-prevent">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Prevention channel</h4></div>
+      <div class="w-body"><p class="w-note">Pick the situation. The answer is the rule in this section.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="neurologic" data-toc="Neurologic dysfunction">
+    <h2>NEUROLOGIC DYSFUNCTION IN CRITICALLY ILL PATIENTS</h2>
+    <p>The brain fails in predictable ways in this unit: delirium, anoxic injury, stroke, subarachnoid hemorrhage, status epilepticus, and brain death. Each one below has a finding that changes what you do next, not only a label.</p>
+
+    <h3 id="delirium">DELIRIUM</h3>
+    <p><strong>See also Chap. 29.</strong> Delirium is defined by (1) an acute onset of changes or fluctuations in mental status, (2) inattention, (3) disorganized thinking, and (4) an altered level of consciousness (that is, a state other than alertness). The book joins those four with “and.”</p>
+    <p>Delirium is reported across a wide range of mechanically ventilated ICU patients. It is detected with the Confusion Assessment Method for the ICU (CAM-ICU) or the Intensive Care Delirium Screening Checklist (ICDSC). Both ask simple questions and simple tasks and can be used at the bedside.</p>
+    <p>The differential is broad: infectious causes (including sepsis), medications (particularly sedatives and analgesics), drug withdrawal, metabolic and electrolyte derangements, intracranial pathology (stroke, intracranial hemorrhage), seizures, hypoxia, hypertensive crisis, shock, and vitamin deficiencies (particularly thiamine).</p>
+    <p>Cause changes prognosis. Patients with persistent ICU delirium that is not related to sedatives have longer hospital stays, more time on mechanical ventilation, cognitive impairment at hospital discharge, and a higher 6-month mortality.</p>
+    <p>Interventions to reduce ICU delirium are limited.</p>
+    <p>The sedative dexmedetomidine has been less strongly associated with ICU delirium than midazolam in some studies. Very early physical and occupational therapy in mechanically ventilated patients has been demonstrated to reduce delirium.</p>
+    <div class="reveal" data-q="Delirium has lasted for days and the sedative infusion has been off. What outcomes does the chapter attach to that pattern?">
+      <p>Persistent ICU delirium that is not from sedatives is linked to a longer hospital stay, more time on the ventilator, cognitive impairment at discharge, and higher 6-month mortality. Cause matters: the differential still includes infection, drugs and withdrawal, electrolytes, stroke or hemorrhage, seizures, hypoxia, hypertensive crisis, shock, and thiamine deficiency. Tools are CAM-ICU or the ICDSC. Drug treatment of the delirium itself is limited; the 2025 update does not recommend an antipsychotic as proven therapy.</p>
+    </div>
+
+    <h3 id="anoxic">ANOXIC CEREBRAL INJURY</h3>
+    <p><strong>See also Chap. 318.</strong> Anoxic brain injury is common after cardiac arrest and often leaves severe, permanent injury in survivors. Active cooling to 33°C after cardiac arrest is controversial: some studies show better neurologic outcomes, and others show no such improvement compared with maintaining normothermia. Patients after cardiac arrest should have a temperature targeted to no higher than normothermia.</p>
+
+    <h3 id="stroke">STROKE</h3>
+    <p><strong>See also Chap. 437.</strong> Stroke is a common cause of neurologic critical illness. Manage hypertension carefully: abrupt reductions in blood pressure may be associated with further brain ischemia and injury.</p>
+    <p>Acute ischemic stroke treated with tissue plasminogen activator (tPA) has a better neurologic outcome when treatment is given within 4.5 h of symptom onset, with likely more benefit the earlier it is given. The mortality rate is not reduced when tPA is compared with placebo, despite the better neurologic outcome. The risk of cerebral hemorrhage is significantly higher with tPA. No consistent overall benefit is seen when tPA is given beyond 4.5 h after symptom onset.</p>
+    <p>Heparin has not been convincingly shown to improve outcomes in acute ischemic stroke. Decompressive craniectomy relieves increased intracranial pressure from a space-occupying brain lesion or from brain swelling after stroke. Available evidence suggests it may improve survival in select patients (for example age ≤55 years), at a cost of increased disability for some.</p>
+    <div class="reveal" data-q="tPA is given 3 h after ischemic stroke onset. Compared with placebo, what improved, and what did not?">
+      <p>Neurologic outcome improved, and earlier treatment likely helps more. Mortality was not reduced. Cerebral hemorrhage was significantly more common. The chapter sees no consistent overall benefit once treatment is past 4.5 h. Heparin has not been convincingly shown to improve outcomes. The 2026 update beside this section adds tenecteplase, selected later windows, and thrombectomy; it does not erase the book’s statement about mortality and hemorrhage inside the original window.</p>
+    </div>
+
+    <h3 id="sah" data-toc="Subarachnoid hemorrhage">SUBARACHNOID HEMORRHAGE</h3>
+    <p><strong>See also Chap. 437.</strong> Subarachnoid hemorrhage may follow aneurysm rupture. It is often complicated by cerebral vasospasm, re-bleeding, and hydrocephalus. Vasospasm is detected by transcranial Doppler assessment or by cerebral angiography. It is typically treated with the calcium channel blocker nimodipine, aggressive IV fluid to avoid hypovolemia, and therapy to keep central perfusion pressure adequate, typically with a vasoactive drug such as phenylephrine. IV fluids and vasoactive drugs (hypertensive hypervolemic therapy) are used to overcome the cerebral vasospasm.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book says intravenous fluids and vasoactive drugs, called <span class="book-as-printed">hypertensive hypervolemic therapy</span>, are used to overcome cerebral vasospasm. The 2023 AHA/ASA guideline says to maintain euvolemia and not to use prophylactic hypervolemia. Raising blood pressure while staying euvolemic can help patients who already have symptomatic delayed cerebral ischemia. Avoiding hypovolemia, which the book also mentions, still fits that guidance. Enteral nimodipine remains recommended. <a class="source" href="https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know">Top things to know: 2023 guideline for the management of patients with aneurysmal subarachnoid hemorrhage, American Heart Association/American Stroke Association</a></p>
+    </aside>
+    <p>Early surgical clipping or endovascular coiling of the aneurysm is advocated to prevent complications from re-bleeding. Hydrocephalus, typically heralded by a decreased level of consciousness, may require ventriculostomy drainage.</p>
+
+    <h3 id="status-epilepticus" data-toc="Status epilepticus">STATUS EPILEPTICUS (SEE ALSO CHAP. 436)</h3>
+    <p>Recurrent or relentless seizure activity is a medical emergency. The seizures have to stop to prevent irreversible neurologic injury. Lorazepam is the most effective benzodiazepine for status epilepticus and is the treatment of choice for controlling seizures acutely. Keep control with a loading dose of fosphenytoin, valproate, or levetiracetam. Those three have shown similar efficacy and similar side effects. The chapter’s further reading includes the randomized trial of these three anticonvulsants (Kapur et al.).</p>
+    <div class="reveal" data-q="Seizures have not stopped. Which drug does this chapter use first, and what are the three acceptable loads afterward?">
+      <p>Lorazepam first. It is the most effective benzodiazepine here and the acute treatment of choice. Then a load of fosphenytoin, valproate, or levetiracetam, which the chapter treats as similar in efficacy and side effects. Nimodipine is the vasospasm drug, not the seizure drug. Stopping the seizures is what prevents irreversible injury.</p>
+    </div>
+
+    <h3 id="brain-death">BRAIN DEATH</h3>
+    <p><strong>See also Chap. 318.</strong> Deaths in the ICU are usually from irreversible cessation of circulatory and respiratory function. Death can also be established by irreversible cessation of all functions of the entire brain, including the brainstem, even while circulation and breathing continue on artificial support.</p>
+    <p>The diagnosis requires absent cerebral function (no response to any external stimulus) and absent brainstem function. Many U.S. institutions use a protocol based on their state’s requirements. Absence of brain function must have an established cause and must be permanent, with no possibility of recovery. A sedative effect, hypothermia, hypoxemia, neuromuscular paralysis, and severe hypotension must be ruled out. If the cause of coma is uncertain, studies of cerebral blood flow and electroencephalography should be performed.</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Cerebral function</div><div class="back">No response to any external stimulus.</div></div>
+      <div class="flip"><div class="front">Pupils</div><div class="back">Unreactive. A brainstem finding, not a drug effect you have failed to exclude.</div></div>
+      <div class="flip"><div class="front">Eye movements</div><div class="back">No ocular movement to head turning or to ice-water irrigation of the ear canals.</div></div>
+      <div class="flip"><div class="front">Apnea test</div><div class="back">Positive: no drive to breathe. That is the test the chapter names.</div></div>
+    </div>
+    <ol class="steps">
+      <li><b>Established cause</b>You know why the brain has failed.</li>
+      <li><b>Permanent</b>No possibility of recovery.</li>
+      <li><b>Confounders out</b>Sedative effect, hypothermia, hypoxemia, neuromuscular paralysis, and severe hypotension.</li>
+      <li><b>If the cause of coma is uncertain</b>Cerebral blood flow studies and electroencephalography.</li>
+    </ol>
+    <div class="reveal" data-q="The brainstem exam is absent, including a positive apnea test, but the core temperature is 32°C. Can you declare brain death?">
+      <p>Not yet. Hypothermia must be ruled out, along with a sedative effect, hypoxemia, neuromuscular paralysis, and severe hypotension. The chapter does not publish a degree cutoff for that exclusion; 32°C is hypothermia. The cause also has to be established and the loss permanent. Brain death does not require the pulse to stop: circulation may continue on support. The 32–37.5°C range in the post-arrest update is a treatment target for unresponsive survivors, not a shortcut around the brain-death exam.</p>
+    </div>
+
+    <h3 id="withholding" data-toc="Withholding or withdrawing care">WITHHOLDING OR WITHDRAWING CARE</h3>
+    <p><strong>See also Chap. 13.</strong> Withholding or withdrawal of care is common in the ICU. The Task Force on Ethics of the Society of Critical Care Medicine reported that it is ethically sound to withhold or withdraw care if the patient or the surrogate asks, or if the physician judges that the goals of therapy are not achievable.</p>
+    <p>All medical treatments are justified by their expected benefits. Losing that expectation justifies withdrawing or withholding the treatment. The two actions are judged to be fundamentally similar. The report’s underlying stipulation is that an informed patient’s wishes about life-sustaining therapy should be respected. That requires patients to be thoroughly and accurately informed about the plausibility and the expected results of the therapies on offer.</p>
+    <p>Informing the patient and/or the surrogate decision-makers is the responsibility of the physician and other health care providers. If a patient or surrogate wants treatment the physician judges futile, the physician is not ethically obligated to provide it. Arrangements may be made to transfer care to another provider.</p>
+    <p>It is not clear whether the physician should be the one to start a conversation about withdrawing life support, or whether that should be left to surrogates alone. One study reported that slightly more than half of surrogate decision-makers preferred to receive such a recommendation, and the rest did not. Critical care providers should meet regularly with the patient and/or surrogates to discuss prognosis when withholding or withdrawal is being considered. After caregivers have reached a consensus, relay that information to the patient and/or the surrogate. If the decision is to withhold or withdraw life-sustaining care, give aggressive attention to analgesia and anxiolysis. An independent hospital ethics service can often help with complex decisions.</p>
+    <div class="compare">
+      <div>
+        <h4>Withholding</h4>
+        <ul>
+          <li>Not starting a treatment whose expected benefit is gone</li>
+          <li>Same ethical footing as withdrawal</li>
+          <li>Still requires an informed patient or surrogate</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Withdrawing</h4>
+        <ul>
+          <li>Stopping a treatment whose expected benefit is gone</li>
+          <li>Not a morally separate act in this report</li>
+          <li>Then analgesia and anxiolysis, aggressively</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="The surrogate demands dialysis you judge futile. Are you obligated to provide it, and is withdrawal ethically different from never starting it?">
+      <p>You are not obligated to provide futile treatment. Care can be transferred to another provider. Withholding and withdrawing are fundamentally similar: both follow from the loss of expected benefit, or from a request by the patient or surrogate, or from your judgment that the goals cannot be achieved. Informing them, thoroughly and accurately, is your responsibility. Whether you should be the one to recommend withdrawal is unsettled: slightly more than half of surrogates in one study wanted that recommendation.</p>
+    </div>
+
+    <h4>Acknowledgment</h4>
+    <p><em>John P. Kress and Jesse B. Hall contributed to this chapter in the 20th edition and some material from that chapter has been retained here.</em></p>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>FURTHER READING</h2>
+    <details class="more">
+      <summary>Chapter references <span class="hint">as printed</span></summary>
+      <div class="body">
+        <ul>
+          <li>Andersen-Ranberg NC et al: Haloperidol for the treatment of delirium in ICU patients. N Engl J Med 387:2425, 2022.</li>
+          <li>Evans L et al: Surviving Sepsis Campaign: International guidelines for management of sepsis and septic shock. Crit Care Med 49:e1063, 2021.</li>
+          <li>Girard TD et al: An official American Thoracic Society/American College of Chest Physicians Clinical Practice Guideline: Liberation from mechanical ventilation in critically ill adults. Rehabilitation protocols, ventilator liberation protocols, and cuff leak tests. Am J Respir Crit Care Med 195:120, 2017.</li>
+          <li>Guerin C et al: Prone positioning in severe acute respiratory distress syndrome. N Engl J Med 368:2159, 2013.</li>
+          <li>Kapur J et al: Randomized trial of three anticonvulsant medications for status epilepticus. N Engl J Med 381:2103, 2019.</li>
+          <li>Man S et al: Association between thrombolytic door-to-needle time and 1-year mortality and readmission in patients with acute ischemic stroke. JAMA 323:2170, 2020.</li>
+          <li>Matthay MA et al: A new global definition of acute respiratory distress syndrome. Am J Respir Crit Care Med 209:37, 2024.</li>
+          <li>National Heart, Lung, and Blood Institute Petal Clinical Trials Network et al: Early neuromuscular blockade in the acute respiratory distress syndrome. N Engl J Med 380:1997, 2019.</li>
+          <li>Singer M et al: The third international consensus definitions for sepsis and septic shock (Sepsis-3). JAMA 315:801, 2016.</li>
+          <li>Toews I et al: Interventions for preventing upper gastrointestinal bleeding in people admitted to intensive care units. Cochrane Database Syst Rev 6:CD008687, 2018.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Multiorgan system failure">
+      [
+        {"q": "What is multiorgan system failure?", "a": "Physiologic dysfunction and/or failure of two or more organs at the same time. Typical settings are severe sepsis, shock of any kind, severe inflammation such as pancreatitis, and trauma."},
+        {"q": "How long must organ failure last, and what happens to prognosis?", "a": "It must persist beyond 24 h, whatever the local definition. Mortality rises as more organs fail and as failure lasts longer, in medical and surgical ICUs."},
+        {"q": "Why do many ICU deaths come after the first resuscitation?", "a": "Support of a single organ, such as ventilation or renal replacement, has reduced early death. Patients more often die later, after the presenting problem may have been stabilized."},
+        {"q": "What does an arterial blood gas give you that nothing else on this page does?", "a": "Direct pH, Pao₂, Pco2, and oxygen saturation. It reads oxygenation and CO2 elimination. Only arterial sampling gives the arterial pH that drives breathing. Central venous pH can approximate it."},
+        {"q": "Why add a pulse oximeter if arterial lines exist?", "a": "Arterial sampling is generally safe and an arterial line makes it more frequent, but it can hurt and it is not continuous. Pulse oximetry is the usual noninvasive monitor."},
+        {"q": "Which wavelengths does pulse oximetry use, and what reflects more at each?", "a": "At 660 nm oxyhemoglobin reflects more than deoxyhemoglobin. At 940 nm the reverse is true. Both pass through a perfused digit."},
+        {"q": "How does the oximeter ignore venous blood?", "a": "It detects only light of alternating intensity. Arterial pulsations are what make transmitted light phasic."},
+        {"q": "What did COVID-era studies show about pulse oximetry and skin?", "a": "It overestimates saturation in patients with darker skin, so check it against arterial Pao₂."},
+        {"q": "Peak pressure versus plateau pressure.", "a": "Peak is airway resistance plus respiratory-system compliance. The end-inspiratory pause (plateau) is static and reflects compliance only. The patient must be passive on a volume-controlled mode."},
+        {"q": "When is the peak–plateau gradient abnormally high?", "a": "Typically greater than 10–15 cmH₂O at a constant inspiratory flow of 1 L/s."},
+        {"q": "How is respiratory-system compliance calculated, and what is normal?", "a": "Tidal volume divided by (plateau pressure minus PEEP). Normal is about 100 mL/cmH₂O. The system is lungs plus chest wall."},
+        {"q": "What lowers chest-wall compliance, and what lowers lung compliance?", "a": "Chest wall: pleural effusion, pneumothorax, increased abdominal girth. Lung: pneumonia, pulmonary edema, alveolar hemorrhage, interstitial lung disease, or auto-PEEP. Both patterns raise peak and plateau and leave the gradient normal."},
+        {"q": "What is auto-PEEP, and who gets it?", "a": "Not enough time to empty alveoli, so alveolar pressure is still positive at end-exhalation (functional residual capacity). Most often distal-airway obstruction in asthma and COPD. It can overdistend the lung, lower compliance, and raise the plateau. Expiratory flow that never returns to zero is the clue."},
+        {"q": "What does Figure 311-6 show?", "a": "A peak of 80 cmH₂O and a plateau of 20 cmH₂O, plus expiratory flow that persists until the next inspiratory effort: high resistance with auto-PEEP."},
+        {"q": "What is oxygen delivery, in the book’s terms?", "a": "Cardiac output times arterial oxygen content. Content is (1.39 × hemoglobin × saturation) + (0.0031 × Pao₂). Almost all of it is hemoglobin-bound."},
+        {"q": "What delivery matches the book’s normal adult and the printed 1058 mL/min?", "a": "At 50 dL/min, hemoglobin 15 g/dL, saturation 1.0, and Pao₂ 100 mm Hg, content is 21.16 mL/dL, not the printed 21.6. 50 × 21.16 = 1058 mL/min. Dissolved oxygen is about 0.3 mL/dL, not 0.03."},
+        {"q": "What is the normal oxygen extraction ratio?", "a": "Mixed-venous content is 15.76 mL/dL at 75% saturation. Extraction is (21.16 − 15.76) / 21.16, about 25%. It is not content minus the quotient CvO2/CaO2."},
+        {"q": "What lowers venous oxygen saturation?", "a": "Low cardiac output, low hemoglobin, and/or low arterial saturation. Also a high Vo2 if delivery does not rise: fever, agitation, shivering, thyrotoxicosis."},
+        {"q": "Is routine pulmonary artery catheterization indicated?", "a": "No. Morbidity or mortality benefit has never been reported, in any setting, despite many prospective studies. Central venous saturation helps in many settings. Selected use by an experienced operator can still help. It was designed for acute myocardial infarction."},
+        {"q": "How is sepsis defined here, and who looks likely to do poorly?", "a": "Life-threatening organ dysfunction, a SOFA rise of 2 or more, from a dysregulated response to infection. Poor outcomes: two or more of respiratory rate ≥22, altered mentation, and systolic pressure ≤100 mmHg."},
+        {"q": "What is in the line bundle that cut bloodstream infection?", "a": "Hand washing, full-barrier precautions during insertion, chlorhexidine skin preparation, avoidance of the femoral site, and timely removal. Risk also rises the longer any invasive device stays."},
+        {"q": "Who gets DVT prophylaxis, and when is enoxaparin preferred in the book?", "a": "All ICU patients who can have it, because of immobility: low-dose subcutaneous heparin and/or sequential compression devices. Enoxaparin beats unfractionated heparin in high-risk patients such as orthopedic surgery and causes less HIT, but renal clearance limits it."},
+        {"q": "Who needs stress-ulcer prophylaxis?", "a": "Not all ICU patients. Only high-risk patients, such as those with coagulopathy or respiratory failure requiring mechanical ventilation. PPIs reduce bleeding more than an H2 blocker or sucralfate. Pneumonia and C. difficile concerns are not definitive."},
+        {"q": "Enteral versus parenteral nutrition, and when to add parenteral?", "a": "Early enteral feeding is reasonable, and permissive underfeeding of nonprotein calories was not inferior to full feeding in some data. Parenteral nutrition brings hyperglycemia, fatty liver, cholestasis, and sepsis. If it only supplements enteral feeding, delay it until day 8."},
+        {"q": "What glucose target does this chapter cite, and why not tighter?", "a": "≤180 mg/dL. One surgical ICU study found a mortality benefit from aggressive normalization. Other medical and surgical studies found higher mortality, in part from hypoglycemia."},
+        {"q": "What is ICU-acquired weakness, and what helps?", "a": "Neuropathy and myopathy in survivors, usually after about a week, with poorly understood heterogeneous muscle injury. Very early physical and occupational therapy in ventilated patients improved independence at discharge and shortened ventilation and delirium."},
+        {"q": "What transfusion trigger matched the traditional 10 g/dL target?", "a": "7 g/dL, in a large multicenter ICU study. 10 g/dL is 100 g/L. Transfusion is linked to immune impairment, infection, ARDS, and volume overload. A conservative strategy also looked similar in septic shock, after cardiac surgery, and after hip surgery."},
+        {"q": "Which drugs prevent acute kidney injury here?", "a": "None. Low-dose dopamine, fenoldopam, and vasopressin do not protect the kidney. The usual lesion is acute tubular necrosis from hypoperfusion and/or nephrotoxins."},
+        {"q": "How is ICU delirium detected, and what if it persists off sedatives?", "a": "CAM-ICU or the ICDSC, with simple questions and tasks. Persistent delirium not from sedatives means a longer stay, more ventilator time, worse cognition at discharge, and higher 6-month mortality."},
+        {"q": "Temperature after cardiac arrest, as this chapter states it.", "a": "Cooling to 33°C is controversial: some studies showed better neurologic outcome, others no gain versus normothermia. Do not let temperature rise above normothermia. Injury is often severe and permanent."},
+        {"q": "What does tPA within 4.5 h change, and what does it not?", "a": "Neurologic outcome improves, more so if given earlier. Mortality does not fall versus placebo. Cerebral hemorrhage is significantly more common. No consistent overall benefit past 4.5 h. Heparin has not been convincingly shown to help acute ischemic stroke."},
+        {"q": "Who may benefit from decompressive craniectomy?", "a": "Select patients with a space-occupying lesion or swelling from stroke, for example age ≤55. Survival may improve, with more disability for some."},
+        {"q": "How is vasospasm after subarachnoid hemorrhage treated in the book?", "a": "Nimodipine, aggressive IV fluid to avoid hypovolemia, and a vasopressor such as phenylephrine for perfusion pressure. The book calls fluids plus vasopressors hypertensive hypervolemic therapy. Detect spasm with transcranial Doppler or angiography. Early clip or coil prevents rebleeding. A falling conscious level may mean hydrocephalus and a ventriculostomy."},
+        {"q": "First drug and next drugs for status epilepticus.", "a": "Lorazepam is the most effective benzodiazepine and the acute choice. Then load fosphenytoin, valproate, or levetiracetam, which have similar efficacy and side effects. Stop the seizures to prevent irreversible injury."},
+        {"q": "What must be true before brain death is declared?", "a": "No response to any stimulus; unreactive pupils; no eye movement to head turning or ice-water in the ear canals; a positive apnea test. Cause established and permanent. Rule out sedatives, hypothermia, hypoxemia, paralysis, and severe hypotension. If the cause of coma is uncertain, do cerebral blood flow studies and electroencephalography."},
+        {"q": "Are withholding and withdrawing life support ethically different?", "a": "No. The SCCM ethics task force judges them fundamentally similar. Either is sound if the patient or surrogate asks, or if the physician judges the goals not achievable. Futile treatment is not obligatory. Then treat pain and anxiety aggressively."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Multiorgan system failure">
+      [
+        {"q": "Renal replacement and a ventilator have both been required for 18 hours. By this chapter’s duration rule, is this multiorgan failure?", "options": ["Not yet. Organ failure must persist beyond 24 h, however it is defined.", "Yes. Any two organs, for any duration, complete the syndrome.", "Yes, but only if the cause is pancreatitis or trauma.", "No. The definition requires three organs for more than a week."], "answer": 0, "explain": "The first principle is duration beyond 24 h. Two organs match the definition’s count, and sepsis, shock, pancreatitis, or trauma are typical settings, but 18 h has not met the clock. A week is the usual timing of ICU-acquired weakness, not the definition of multiorgan failure."},
+        {"q": "Passive, volume-controlled ventilation at 1 L/s. Peak airway pressure 42 cmH₂O, plateau 18 cmH₂O. What is the main problem?", "options": ["Low chest-wall compliance from a pleural effusion", "Auto-PEEP, because the plateau is under 20", "Increased airway resistance", "Isolated lung edema, because both pressures are up"], "answer": 2, "explain": "Peak minus plateau is 24 cmH₂O, above the typical abnormal gradient of >10–15 cmH₂O at 1 L/s. That gap is resistance. Compliance problems raise peak and plateau together and leave the gradient normal. Auto-PEEP is read on the expiratory flow trace, which this question does not show."},
+        {"q": "Tidal volume 500 mL, plateau 20 cmH₂O, PEEP 5 cmH₂O. Compliance, compared with the book’s normal?", "options": ["25 mL/cmH₂O, because PEEP is ignored", "About 33 mL/cmH₂O, below the normal of ~100", "100 mL/cmH₂O, which is the stated normal", "15 mL/cmH₂O, because PEEP is subtracted from the tidal volume"], "answer": 1, "explain": "Compliance is tidal volume divided by (plateau minus PEEP): 500 / (20 − 5) = 33 mL/cmH₂O. Normal respiratory-system compliance is ~100 mL/cmH₂O. Ignoring PEEP or subtracting it from the volume is not the formula."},
+        {"q": "Expiratory flow is still negative when the next breath starts. What does that mean?", "options": ["Oxygenation has failed and the Pao₂ must be low", "The plateau is an artifact and should be discarded", "Minute ventilation is high and compliance is therefore normal", "Auto-PEEP: alveoli have not emptied, so alveolar pressure is still positive at end-exhalation"], "answer": 3, "explain": "Auto-PEEP is insufficient expiratory time, most often from distal-airway obstruction in asthma or COPD. Figure 311-6 shows flow that persists up to the next inspiratory effort. It can overdistend alveoli and raise the plateau. It is not itself a Pao₂, and it is not a reason to ignore the plateau."},
+        {"q": "In the book’s normal adult, why does dissolved oxygen barely change delivery?", "options": ["Nearly all delivered O2 is bound to hemoglobin. At Pao₂ 100 mm Hg the dissolved term is about 0.3 mL/dL, and content is 21.16 mL/dL, which is what 1058 mL/min requires.", "Dissolved oxygen is half of arterial content when Pao₂ is 100 mm Hg.", "Cardiac output is multiplied only by Pao₂, not by hemoglobin.", "Venous blood is 75% saturated, so dissolved arterial oxygen is the larger share."], "answer": 0, "explain": "Content is (1.39 × hemoglobin × saturation) + (0.0031 × Pao₂). At hemoglobin 15 g/dL and saturation 1.0 the bound term is 20.85 mL/dL and dissolved oxygen is 0.31 mL/dL. The printed 21.6 mL/dL and the × 10 do not match that arithmetic. 50 dL/min × 21.16 mL/dL is the printed delivery of 1058 mL/min. The 75% figure is mixed-venous saturation, not a reason dissolved arterial oxygen is large."},
+        {"q": "When is routine pulmonary artery catheterization the way to characterize circulation in most ICU patients?", "options": ["Whenever ARDS, septic shock, heart failure, or acute renal failure is present", "It is not. Outcome benefit has not been shown, and central venous saturation is often enough.", "Only during the first 24 h, because later values are invalid", "Whenever oxygen delivery must be discussed, because no other method exists"], "answer": 1, "explain": "Despite many prospective studies, a morbidity or mortality benefit has never been reported in any setting. The catheter was designed for acute myocardial infarction and is still reasonable in selected hands. Central venous oxygen saturation has been helpful in many critical-illness settings."},
+        {"q": "Who should receive stress-ulcer prophylaxis?", "options": ["Every ICU patient, starting on the first night", "Only patients already taking a proton pump inhibitor at home", "High-risk patients, such as those with coagulopathy or ventilated respiratory failure", "No one. Proton pump inhibitors increase bleeding compared with sucralfate."], "answer": 2, "explain": "Prophylaxis is not necessary for all ICU patients. The chapter’s examples of high risk are coagulopathy and respiratory failure requiring mechanical ventilation, not a closed list of only those two and not every admission. Recent studies support PPIs over an H2 blocker or sucralfate for bleeding, not the reverse. Pneumonia and C. difficile concerns exist, but the data are not definitive. DVT prophylaxis, not stress-ulcer prophylaxis, is what everyone feasible should receive."},
+        {"q": "The team wants a hemoglobin of 10 g/dL (100 g/L) before they are comfortable. What did the large multicenter ICU study show?", "options": ["Transfusion to 10 g/dL prevented ARDS and volume overload", "A trigger of 7 g/dL was tested only after hip surgery", "Phlebotomy is the only cause of ICU anemia, so transfusion is mandatory below 9 g/dL", "Outcomes were similar with a transfusion trigger of 7 g/dL"], "answer": 3, "explain": "Most ICU anemia is chronic inflammation, with phlebotomy contributing. The multicenter study found similar outcomes at a trigger of 7 g/dL and challenged the need for 10 g/dL (100 g/L). Transfusion is associated with immune impairment, infection, ARDS, and volume overload. A conservative strategy also looked similar in septic shock, after cardiac surgery, and after hip surgery — those settings confirm the approach; they are not the only ones studied."},
+        {"q": "Which agent prevents acute kidney injury in critical illness?", "options": ["Low-dose dopamine, if the blood pressure is already normal", "None of these. Dopamine, fenoldopam, and vasopressin are not effective.", "Fenoldopam, because it is a renal vasodilator", "Vasopressin, because it raises perfusion pressure"], "answer": 1, "explain": "No pharmacologic prevention is available. Studies showed convincingly that low-dose dopamine, fenoldopam, and vasopressin do not protect the kidney. The usual lesion is acute tubular necrosis from hypoperfusion and/or nephrotoxins."},
+        {"q": "Ventilated, CAM-ICU positive for days, and the sedatives have been off. What is that pattern linked to?", "options": ["Longer hospital stay, longer ventilation, cognitive impairment at discharge, and higher 6-month mortality", "Shorter ventilation, because delirium prompts earlier awakening", "No change in outcome if the ICDSC is used instead of CAM-ICU", "Better 6-month survival than sedative-related delirium"], "answer": 0, "explain": "Persistent ICU delirium not related to sedatives carries those four harms. Both CAM-ICU and the ICDSC are bedside tools; the chapter does not say one cancels the prognosis. Dexmedetomidine was less associated with delirium than midazolam in some studies, which is a different claim from the prognosis of established non-sedative delirium."},
+        {"q": "Intravenous tPA is given 3 hours after ischemic stroke onset. Compared with placebo, the chapter says:", "options": ["Mortality and neurologic outcome both improved, with no extra hemorrhage", "Neurologic outcome improved, mortality did not fall, and cerebral hemorrhage was more common", "There is no benefit inside 4.5 hours; benefit starts after 4.5 hours", "Heparin must be added, because heparin alone improves outcomes"], "answer": 1, "explain": "Within 4.5 h, neurologic outcome improves, likely more so if treatment is earlier. Mortality is not reduced versus placebo, and cerebral hemorrhage is significantly more common. The chapter sees no consistent overall benefit beyond 4.5 h. Heparin has not been convincingly shown to improve acute ischemic stroke outcomes."},
+        {"q": "No response to stimulus, unreactive pupils, no eye movement to head turn or ice water, and no drive to breathe. Core temperature is 32°C. Brain death?", "options": ["Yes. The four clinical findings are complete, and temperature does not matter.", "Yes, if the family asks to stop the ventilator. That request is the declaration.", "No. Brain death also requires absence of a pulse.", "No. Hypothermia must be ruled out, and the cause must be established and permanent."], "answer": 3, "explain": "The clinical findings match what the chapter requires, but sedative effect, hypothermia, hypoxemia, neuromuscular paralysis, and severe hypotension must be excluded, and the cause must be known and permanent. 32°C is hypothermia. Circulatory death is a different path; brain death can be declared while the circulation continues on support. A family request is about withholding treatment, not the diagnosis of death."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

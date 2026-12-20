@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 311 · Approach to the Patient with Critical Illness — Harrison’s 22e · Part 8</title>
+<meta name="description" content="Severity scores, bedside shock, four types of respiratory failure, and liberation from the ventilator.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch311-s1.js"></script>
+<style>
+#w-sofa .field, #w-sbt .field, #w-shock-branch .field { display: block; margin: 0 0 10px; font-weight: 650; color: var(--ink); }
+#w-sofa .w-select, #w-sbt .w-select { width: 100%; max-width: 100%; }
+#w-sofa .mon-wave path, #w-shock-branch .mon-wave path, #w-sbt .mon-wave path { stroke: var(--mon-trace); }
+</style>
+</head>
+<body data-ch="311" data-section="ch311-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="311">
+    <p class="eyebrow">Part 8 · Chapter 311 · Page 1 of 2</p>
+    <h1>Approach to the Patient with Critical Illness</h1>
+    <p class="authors">Approach to the Patient with Critical Illness · Rebecca M. Baron, Anthony F. Massaro</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~40 min</span>
+      <span class="chip">5 figures</span>
+      <span class="chip">2 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">The first minutes with a crashing patient are for perfusion and the airway, not for a finished history. This page is how you grade organ failure, sort shock at the bedside, and decide both when someone needs a ventilator and when they are ready to leave it.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Use a SOFA rise of at least two points, and the three qSOFA criteria, for the jobs this chapter actually gives them.</li>
+    <li>Build an APACHE II total from the worst 24-hour physiology, age, admission type, and chronic health, including the creatinine and Glasgow coma rules.</li>
+    <li>Sort shock into low output versus high output, and a full heart versus an empty one, and name the first treatment on each branch.</li>
+    <li>Distinguish type I, II, III, and IV respiratory failure, including the loads that make a patient unable to breathe.</li>
+    <li>Apply the ARDS tidal-volume result and the fluid-conservative finding, and list when noninvasive ventilation is the wrong tool.</li>
+    <li>Screen a ventilated patient for a spontaneous breathing trial and stop the trial on the five failure criteria.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>SOFA and APACHE II were built for populations, trials, epidemiology, staffing, and ICU quality. They do not clearly predict one patient’s bedside outcome. A SOFA rise of at least two points, with suspected or documented infection, is what the sepsis consensus in this chapter used as diagnostic of sepsis.</li>
+      <li>qSOFA is respiratory rate ≥22, altered mental status, or systolic pressure ≤100 mmHg. Two or more, in a patient with suspected infection, predict poor sepsis outcomes in out-of-hospital, emergency department, and ward settings. It was not developed, and is not recommended, as a diagnostic screen.</li>
+      <li>Shock is multisystem hypoperfusion. Mean arterial pressure is cardiac output times systemic vascular resistance. Cold and narrow means low output; warm and wide means low resistance. A static right atrial pressure does not reliably predict fluid responsiveness.</li>
+      <li>In shock the respiratory muscles can take a 10-fold greater share of cardiac output. Intubation unloads them. Expect the blood pressure to fall as you do it.</li>
+      <li>Ventilating ARDS at 6 mL/kg ideal body weight cut mortality versus 12 mL/kg (31% vs 39.8%). After shock is resuscitated, a fluid-conservative strategy is associated with fewer ventilator days.</li>
+      <li>Every intubated patient is screened daily. A passed screen leads to a 30–120 minute spontaneous breathing trial. Up to 10% still fail after extubation.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="priorities" data-toc="First priorities">
+    <h2>Care of the critically ill patient</h2>
+    <p>The care of a critically ill patient requires a thorough understanding of pathophysiology and starts with resuscitation at the extremes of physiologic deterioration. That resuscitation is often fast, and it happens early, when a detailed account of the chronic problems may not yet be possible. While physiology is being stabilized, the intensivist gathers the background that supplements the real-time exam.</p>
+    <p>Numerous tools help assess pathophysiology and incipient organ failure. They open a window to diagnose and treat the underlying disease or diseases once the patient is stable enough. Ongoing bedside assessment is still imperative. Mechanical ventilation and renal replacement therapy are commonplace in the intensive care unit (ICU), and the risks and benefits of those aggressive, often invasive supports have to be weighed if the outcome is to be as good as it can be.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>When recovery is remote or nonexistent, the work changes. Counsel and comfort the dying patient and the people close to them if a trial of invasive support is failing or was never appropriate. Redirect the goals from resuscitation and cure to comfort when the underlying illness cannot resolve.</p></aside>
+    <p>The COVID-19 pandemic raised both the priority of effective critical care practices (Chap. 205) and the need for additional support for post-ICU care and recovery for ICU survivors.</p>
+    <div class="reveal" data-q="The ventilator is already in place, and the family says the patient would not have wanted a prolonged ICU course. What does this chapter say the intensivist must be willing to do?">
+      <p>Recognize when the chance of recovery is remote or nonexistent. If an initial trial of invasive support is not effective, or was not appropriate, counsel and comfort the patient and their significant others, and redirect the goals of care from resuscitation and cure to comfort.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="severity" data-toc="Illness severity">
+    <h2>ASSESSMENT OF ILLNESS SEVERITY</h2>
+    <p>In the ICU, illness is graded by severity. Severity-of-illness (SOI) scores have been developed and validated over three decades. They work as tools for populations. Their utility for predicting one patient’s outcome at the bedside is not clear. They are more useful for defining who enters a trial, for epidemiology, for administrative policy, for allocating nursing and ancillary care, and for judging the quality of ICU care over time.</p>
+    <p>The validations rest on one premise: age, chronic medical illness, and derangements from normal physiology are associated with higher mortality. Every existing SOI score was derived from patients already admitted to the ICU. Even so, scores are being used more at the bedside because consensus definitions of sepsis were revised, as below.</p>
+    <p>The two scores used most often are SOFA (Sequential Organ Failure Assessment) and APACHE (Acute Physiology and Chronic Health Evaluation). There is newer interest in a “quick” SOFA, qSOFA, for prognostication of sepsis outcomes.</p>
+
+    <h3 id="sofa">THE SOFA SCORING SYSTEM</h3>
+    <p>SOFA adds six organ systems, each graded 0 to 4 by how dysfunctional that system is (<a href="#table-311-1">Table 311-1</a>). The score accounts for clinical interventions. It can be repeated, including every day, and rising scores correlate with increasing mortality.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>The sepsis consensus incorporated here uses an increase of at least two SOFA points from baseline, with suspected or documented infection, as diagnostic of sepsis.</p></aside>
+    <p>Patients with suspected infection can be predicted to have the poor outcomes typical of sepsis if they have at least two of: respiratory rate ≥22 breaths/min, altered mental status, or systolic blood pressure ≤100 mmHg. A bedside score that uses two or more of those criteria is quick SOFA (qSOFA). qSOFA is meant to screen for risk of poor sepsis outcomes in out-of-hospital, emergency department, and hospital ward settings.</p>
+
+    <div class="table-block" id="table-311-1">
+      <p class="table-cap"><span class="t-label">Table 311-1</span><span class="t-title">Calculation of SOFA Score<sup>a</sup></span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr><th scope="col" rowspan="2">SYSTEM</th><th scope="col" colspan="5">SCORE</th></tr>
+          <tr><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Respiration<br>PaO<sub>2</sub>/FiO<sub>2</sub>, mmHg (kPa)</th>
+            <td>≥400 (53.3)</td>
+            <td>&lt;400 (53.3)</td>
+            <td>&lt;300 (40)</td>
+            <td>&lt;200 (26.7) with respiratory support</td>
+            <td>&lt;100 (13.3) with respiratory support</td>
+          </tr>
+          <tr>
+            <th scope="row">Coagulation<br>Platelets, × 10<sup>3</sup>/μL</th>
+            <td>≥150</td>
+            <td>&lt;150</td>
+            <td>&lt;100</td>
+            <td>&lt;50</td>
+            <td>&lt;20</td>
+          </tr>
+          <tr>
+            <th scope="row">Liver<br>Bilirubin, mg/dL (μmol/L)</th>
+            <td>&lt;1.2 (20)</td>
+            <td>1.2–1.9 (20–32)</td>
+            <td>2.0–5.9 (33–101)</td>
+            <td>6.0–11.9 (102–204)</td>
+            <td>&gt;12.0 (204)</td>
+          </tr>
+          <tr>
+            <th scope="row">Cardiovascular</th>
+            <td>MAP ≥70 mmHg</td>
+            <td>MAP &lt;70 mmHg</td>
+            <td>Dopamine &lt;5 or dobutamine (any dose)<sup>b</sup></td>
+            <td>Dopamine 5.1–15 or epinephrine ≤0.1 or norepinephrine ≤0.1<sup>b</sup></td>
+            <td>Dopamine &gt;15 or epinephrine &gt;0.1 or norepinephrine &gt;0.1<sup>b</sup></td>
+          </tr>
+          <tr>
+            <th scope="row">Central nervous system<br>Glasgow Coma Scale<sup>c</sup></th>
+            <td>15</td>
+            <td>13–14</td>
+            <td>10–12</td>
+            <td>6–9</td>
+            <td>&lt;6</td>
+          </tr>
+          <tr>
+            <th scope="row">Renal<br>Creatinine, mg/dL (μmol/L) or urine output, mL/d</th>
+            <td>&lt;1.2 (110)</td>
+            <td>1.2–1.9 (110–170)</td>
+            <td>2.0–3.4 (171–299)</td>
+            <td>3.5–4.9 (300–440)<br>or<br>&lt;500</td>
+            <td>&gt;5.0 (440)<br>or<br>&lt;200</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">aAdapted from JL Vincent et al: Working Group on Sepsis-Related Problems of the European Society of Intensive Care Medicine. The SOFA (Sepsis-related Organ Failure Assessment) score to describe organ dysfunction/failure. Intensive Care Med 22(7):707, 1996. <sup>b</sup>Catecholamine doses are given as μg/kg per min for at least 1 h. <sup>c</sup>Glasgow Coma Scale scores range from 3 to 15; higher score indicates better neurological function.</p>
+      <p class="table-note">Abbreviations: FiO<sub>2</sub>, fraction of inspired oxygen; MAP, mean arterial pressure; PaO<sub>2</sub>, partial pressure of oxygen.</p>
+    </div>
+
+    <p>qSOFA was not developed, nor is it currently recommended, as a sepsis diagnostic screening tool, but studies are investigating its utility as such, especially in resource-poor settings that may not have the ability to measure all the components of the SOFA score.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Do not treat two qSOFA points as a diagnosis of sepsis, and do not clear sepsis because qSOFA is zero. The diagnostic use in this chapter is a SOFA rise of at least two points with suspected or documented infection. qSOFA only flags risk of a poor outcome.</p></aside>
+
+    <div class="widget" id="w-sofa">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>SOFA total and qSOFA count</h4></div>
+      <div class="w-body"><p class="w-note">Score the six organs, set a baseline, and mark the qSOFA items.</p></div>
+    </div>
+
+    <div class="reveal" data-q="Suspected infection. Respiratory rate 24, systolic pressure 112, and the patient is alert. qSOFA is 1. Has this chapter’s sepsis definition been met?">
+      <p>No. One qSOFA criterion (rate ≥22) is not two, and qSOFA is not a diagnostic screen anyway. Sepsis, in the consensus used here, needs an increase of at least two SOFA points from baseline plus suspected or documented infection. You cannot answer that from the three bedside items alone.</p>
+    </div>
+
+    <h3 id="apache">THE APACHE II SCORING SYSTEM</h3>
+    <p>APACHE II is the SOI score used most often in North America. The inputs are age, the type of ICU admission (after elective surgery versus nonsurgical or after emergency surgery), chronic health problems, and 12 physiologic variables. Use the worst value of each variable in the first 24 h after ICU admission. Predicted hospital mortality comes from a formula that uses the APACHE II score, the need for emergency surgery, and a weighted, disease-specific diagnostic category (<a href="#table-311-2">Table 311-2</a>). The relationship of score to mortality is shown in <a href="#fig-311-1">Fig. 311-1</a>. Updated versions, APACHE III and APACHE IV, have been published.</p>
+
+    <div class="table-block" id="table-311-2">
+      <p class="table-cap"><span class="t-label">Table 311-2</span><span class="t-title">Calculation of Acute Physiology and Chronic Health Evaluation II (APACHE II) Score<sup>a</sup></span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr><th scope="col" colspan="10">Acute Physiology Score</th></tr>
+          <tr>
+            <th scope="col">SCORE</th>
+            <th scope="col">+4</th><th scope="col">+3</th><th scope="col">+2</th><th scope="col">+1</th><th scope="col">+0</th><th scope="col">+1</th><th scope="col">+2</th><th scope="col">+3</th><th scope="col">+4</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Rectal temperature (°C)</th>
+            <td>≥41</td><td>39.0–40.9</td><td></td><td>38.5–38.9</td><td>36.0–38.4</td><td>34.0–35.9</td><td>32.0–33.9</td><td>30.0–31.9</td><td>≤29.9</td>
+          </tr>
+          <tr>
+            <th scope="row">Mean blood pressure (mmHg)</th>
+            <td>≥160</td><td>130–159</td><td>110–129</td><td></td><td>70–109</td><td></td><td>50–69</td><td></td><td>≤49</td>
+          </tr>
+          <tr>
+            <th scope="row">Heart rate (beats/min)</th>
+            <td>≥180</td><td>140–179</td><td>110–139</td><td></td><td>70–109</td><td></td><td>55–69</td><td>40–54</td><td>≤39</td>
+          </tr>
+          <tr>
+            <th scope="row">Respiratory rate (breaths/min)</th>
+            <td>≥50</td><td>35–49</td><td></td><td>25–34</td><td>12–24</td><td>10–11</td><td>6–9</td><td></td><td>≤5</td>
+          </tr>
+          <tr>
+            <th scope="row">Arterial pH</th>
+            <td>≥7.70</td><td>7.60–7.69</td><td></td><td>7.50–7.59</td><td>7.33–7.49</td><td></td><td>7.25–7.32</td><td>7.15–7.24</td><td>&lt;7.15</td>
+          </tr>
+          <tr>
+            <th scope="row">Oxygenation<br>If FiO<sub>2</sub> &gt;0.5, use (A – a) DO<sub>2</sub><br>If FiO<sub>2</sub> ≤0.5, use PaO<sub>2</sub></th>
+            <td>≥500</td>
+            <td>350–499</td>
+            <td>200–349</td>
+            <td></td>
+            <td>&lt;200<br>&gt;70</td>
+            <td>61–70</td>
+            <td></td>
+            <td>55–60</td>
+            <td>&lt;55</td>
+          </tr>
+          <tr>
+            <th scope="row">Serum sodium (meq/L)</th>
+            <td>≥180</td><td>160–179</td><td>155–159</td><td>150–154</td><td>130–149</td><td></td><td>120–129</td><td>111–119</td><td>≤110</td>
+          </tr>
+          <tr>
+            <th scope="row">Serum potassium (meq/L)</th>
+            <td>≥7.0</td><td>6.0–6.9</td><td></td><td>5.5–5.9</td><td>3.5–5.4</td><td>3.0–3.4</td><td>2.5–2.9</td><td></td><td>&lt;2.5</td>
+          </tr>
+          <tr>
+            <th scope="row">Serum creatinine (mg/dL)</th>
+            <td>≥3.5</td><td>2.0–3.4</td><td>1.5–1.9</td><td></td><td>0.6–1.4</td><td></td><td>&lt;0.6</td><td></td><td></td>
+          </tr>
+          <tr>
+            <th scope="row">Hematocrit (%)</th>
+            <td>≥60</td><td></td><td>50–59.9</td><td>46–49.9</td><td>30–45.9</td><td></td><td>20–29.9</td><td></td><td>&lt;20</td>
+          </tr>
+          <tr>
+            <th scope="row">WBC count (10<sup>3</sup>/mL)</th>
+            <td>≥40</td><td></td><td>20–39.9</td><td>15–19.9</td><td>3–14.9</td><td></td><td>1–2.9</td><td></td><td>&lt;1</td>
+          </tr>
+          <tr class="group"><th colspan="10">Glasgow Coma Score<sup>b,c</sup></th></tr>
+          <tr>
+            <th scope="col">EYE OPENING</th>
+            <th scope="col" colspan="3">VERBAL (NONINTUBATED)</th>
+            <th scope="col" colspan="3">VERBAL (INTUBATED)</th>
+            <th scope="col" colspan="3">MOTOR ACTIVITY</th>
+          </tr>
+          <tr>
+            <td>4—Spontaneous</td>
+            <td colspan="3">5—Oriented and talks</td>
+            <td colspan="3">5—Seems able to talk</td>
+            <td colspan="3">6—Verbal command</td>
+          </tr>
+          <tr>
+            <td>3—Verbal stimuli</td>
+            <td colspan="3">4—Disoriented and talks</td>
+            <td colspan="3">3—Questionable ability to talk</td>
+            <td colspan="3">5—Localizes to pain</td>
+          </tr>
+          <tr>
+            <td>2—Painful stimuli</td>
+            <td colspan="3">3—Inappropriate words</td>
+            <td colspan="3">1—Generally unresponsive</td>
+            <td colspan="3">4—Withdraws from pain</td>
+          </tr>
+          <tr>
+            <td>1—No response</td>
+            <td colspan="3">2—Incomprehensible sounds<br>1—No response</td>
+            <td colspan="3"></td>
+            <td colspan="3">3—Decorticate<br>2—Decerebrate<br>1—No response</td>
+          </tr>
+          <tr class="group"><th colspan="10">Points Assigned to Age and Chronic Disease</th></tr>
+          <tr>
+            <th scope="col">AGE, YEARS</th>
+            <th scope="col">SCORE</th>
+            <th colspan="8"></th>
+          </tr>
+          <tr><td>&lt;45</td><td>0</td><td colspan="8"></td></tr>
+          <tr><td>45–54</td><td>2</td><td colspan="8"></td></tr>
+          <tr><td>55–64</td><td>3</td><td colspan="8"></td></tr>
+          <tr><td>65–74</td><td>5</td><td colspan="8"></td></tr>
+          <tr><td>≥75</td><td>6</td><td colspan="8"></td></tr>
+          <tr>
+            <th scope="col" colspan="6">CHRONIC HEALTH (HISTORY OF CHRONIC CONDITIONS)<sup>d</sup></th>
+            <th scope="col">SCORE</th>
+            <th colspan="3"></th>
+          </tr>
+          <tr>
+            <td colspan="6">None</td>
+            <td>0</td>
+            <td colspan="3"></td>
+          </tr>
+          <tr>
+            <td colspan="6">If patient is admitted after elective surgery</td>
+            <td>2</td>
+            <td colspan="3"></td>
+          </tr>
+          <tr>
+            <td colspan="6">If patient is admitted after emergency surgery or for reason other than after elective surgery</td>
+            <td>5</td>
+            <td colspan="3"></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">aThe APACHE II score is the sum of the acute physiology score (vital signs, oxygenation, laboratory values), the Glasgow coma score, age, and chronic health points. The worst values during the first 24 h in the ICU should be used. For serum creatinine, double the point score for acute renal failure. <sup>b</sup>Glasgow coma score (GCS) = eye-opening score + verbal (intubated or nonintubated) score + motor score. <sup>c</sup>For GCS component of acute physiology score, subtract GCS from 15 to obtain points assigned. <sup>d</sup>Hepatic: cirrhosis with portal hypertension or encephalopathy; cardiovascular: class IV angina (at rest or with minimal self-care activities); pulmonary: chronic hypoxemia or hypercapnia, polycythemia, ventilator dependence; renal: chronic peritoneal or hemodialysis; immune: immunocompromised host.</p>
+      <p class="table-note">Abbreviations: (A – a) DO<sub>2</sub>, alveolar-arterial oxygen difference; FiO<sub>2</sub>, fraction of inspired oxygen; PaO<sub>2</sub>, partial pressure of oxygen; WBC, white blood cell count.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The table prints <span class="book-as-printed">FiO<sub>2</sub> &gt;0.5</span> for the alveolar-arterial oxygen difference and <span class="book-as-printed">FiO<sub>2</sub> ≤0.5</span> for PaO<sub>2</sub>. In APACHE II the difference is used when FiO<sub>2</sub> is ≥0.5, and PaO<sub>2</sub> is used only when FiO<sub>2</sub> is &lt;0.5. At an FiO<sub>2</sub> of exactly 0.5 the printed table would score PaO<sub>2</sub>; the source scores the alveolar-arterial difference. <a class="source" href="https://www.merckmanuals.com/professional/multimedia/table/acute-physiologic-assessment-and-chronic-health-evaluation-apache-ii-scoring-system">Acute Physiologic Assessment and Chronic Health Evaluation (APACHE) II Scoring System, Merck Manual Professional, adapted from Knaus et al., Crit Care Med, 1985</a></p>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The table prints the white-cell count as <span class="book-as-printed">10<sup>3</sup>/mL</span>. APACHE II scores white blood count as the total per mm<sup>3</sup>, in thousands. A value of 40 on that row is at least 40,000/mm<sup>3</sup> (40 × 10<sup>9</sup>/L), not 40,000/mL. <a class="source" href="https://www.epicentro.iss.it/sorveglianza-ica/pdf/Allegato%203.%20APACHE%202%20SCORE.pdf">APACHE II scoring table, Knaus et al., Crit Care Med, 1985, reproduced by Istituto Superiore di Sanità</a></p>
+    </aside>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Physiology</span><h4>Twelve worst values</h4><p>Temperature, mean pressure, heart rate, respiratory rate, pH, oxygenation, sodium, potassium, creatinine, hematocrit, white-cell count, and the Glasgow coma score. Worst value in the first 24 h. Double the creatinine points for acute renal failure. GCS points equal 15 minus the GCS.</p></div>
+      <div class="card"><span class="tag">Age</span><h4>0 to 6 points</h4><p>Under 45 scores 0. Then 2 (45–54), 3 (55–64), 5 (65–74), and 6 at 75 or older.</p></div>
+      <div class="card"><span class="tag">Chronic health</span><h4>0, 2, or 5</h4><p>None is 0. Points of 2 or 5 apply only with a history of a listed chronic condition. Admission after elective surgery is 2. Emergency surgery, or any admission that is not after elective surgery, is 5. Hepatic: cirrhosis with portal hypertension or encephalopathy. Cardiovascular: class IV angina, at rest or with minimal self-care. Pulmonary: chronic hypoxemia or hypercapnia, polycythemia, or ventilator dependence. Renal: chronic peritoneal or hemodialysis. Immune: an immunocompromised host.</p></div>
+    </div>
+    <aside class="callout pearl"><p class="callout-title">Clinical pearl</p><p>Read the oxygenation row as two rulers sharing one set of point columns. If FiO<sub>2</sub> is above 0.5 as printed, score the alveolar-arterial difference (top numbers: ≥500 down to &lt;200). If FiO<sub>2</sub> is 0.5 or below as printed, score PaO<sub>2</sub> (bottom numbers: &gt;70 down to &lt;55). The correction above changes only the exact FiO<sub>2</sub> of 0.5.</p></aside>
+
+    <figure class="fig" id="fig-311-1">
+      <img src="../assets/img/ch311/fig311-1.png" alt="Bar chart of mortality percent against APACHE II score groups from 0–4 through 35+. Paired bars compare nonoperative patients in blue with postoperative patients in green. Mortality rises with the score. The blue bar is taller in every group except 30–34, where the two bars are about equal." width="657" height="668">
+      <figcaption><b>Figure 311-1</b> APACHE II survival curve. Blue, nonoperative; green, postoperative.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>The horizontal axis is the APACHE II score in bands (0–4, 5–9, 10–14, 15–19, 20–24, 25–29, 30–34, 35+). The vertical axis is mortality rate from 0 to 100. Mortality climbs with the score. Blue (nonoperative) is higher than green (postoperative) in every band except 30–34, where the bars are about equal. Estimates read from the bars, not printed as numerals: nonoperative ≈ 3, 7, 14, 25, 41, 53, 72, 88 and postoperative ≈ 1, 2, 8, 11, 30, 36, 72, 83 for those groups in order. The curve is a population relationship, not a promise about one patient.</p></aside>
+    </figure>
+
+    <h3 id="other-scores">OTHER SCORING SYSTEMS</h3>
+    <p>Many other scores exist, and studies of their utility are ongoing. Interest is growing in electronic health medical record scores that can take in larger, real-time data and alert clinicians to patients at risk for sepsis or for a poor outcome from the illness in front of them.</p>
+  </section>
+
+  <section class="sec" id="shock" data-toc="Shock">
+    <h2>SHOCK (SEE ALSO CHAP. 314)</h2>
+    <h3 id="initial-evaluation">INITIAL EVALUATION</h3>
+    <p>Shock, a common reason for ICU admission and a common event during critical care, is defined by multisystem end-organ hypoperfusion. Clinical indicators include a reduced mean arterial pressure (MAP), tachycardia, tachypnea, cool skin and extremities, acute altered mental status, and oliguria. The end result is tissue hypoxia, often with lactic acidosis.</p>
+    <aside class="callout def"><p class="callout-title">Definition</p><p>MAP is the product of cardiac output and systemic vascular resistance (SVR). Blood pressure falls if cardiac output falls, if SVR falls, or if both fall. The first job, once shock is even a possibility, is a bedside read of whether cardiac output is adequate (<a href="#fig-311-2">Fig. 311-2</a>).</p></aside>
+
+    <div class="compare">
+      <div>
+        <h4>Cold shock · low output</h4>
+        <ul>
+          <li>Narrow pulse pressure (systolic minus diastolic), a marker that correlates with stroke volume</li>
+          <li>Cool extremities and delayed capillary refill</li>
+          <li>Feel a proximal site, such as the thigh. Distal coolness can be peripheral vascular disease, not shock</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Warm shock · high output</h4>
+        <ul>
+          <li>Widened pulse pressure, particularly if diastolic pressure is low</li>
+          <li>Warm extremities, bounding pulses, rapid capillary refill</li>
+          <li>If output is high, the low pressure is inferred to be from decreased SVR</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-311-2">
+      <img src="../assets/img/ch311/fig311-2.png" alt="Flowchart titled shock. One branch is cold clammy extremities and low cardiac output. That splits into high jugular venous pressure with crackles, labeled heart full and cardiogenic shock, versus low jugular venous pressure with orthostasis, labeled heart empty and hypovolemic shock. The full-heart path lists evaluation for myocardial ischemia, echocardiography, invasive monitoring, inotropes, and afterload reduction. The empty-heart path lists intravenous fluids, then if no improvement a box asking what does not fit, naming adrenal crisis, right heart syndrome, and pericardial disease. The other main branch is warm bounding extremities and high cardiac output, listing septic shock and liver failure, then antibiotics and aggressive resuscitation. A side note says may convert to, with an arrow back toward high cardiac output." width="751" height="945">
+      <figcaption><b>Figure 311-2</b> Approach to the patient in shock. JVP, jugular venous pressure.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start at shock and split on the skin. Cold and clammy with low cardiac output goes down; warm and bounding with high cardiac output goes to sepsis and liver failure, then antibiotics and aggressive resuscitation. On the low-output side, raised JVP plus crackles means the heart is full (cardiogenic): look for myocardial ischemia, consider echo and invasive monitoring, and think inotropes and afterload reduction. Low JVP plus orthostasis means the heart is empty (hypovolemic): give intravenous fluids. If that path does not improve, ask what does not fit — adrenal crisis, right heart syndrome, pericardial disease — and again consider echo and invasive monitoring. The “May convert to” box points back toward high cardiac output.</p></aside>
+    </figure>
+
+    <div class="widget" id="w-shock-branch">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Which branch of the shock figure</h4></div>
+      <div class="w-body"><p class="w-note">Choose the skin and the filling pattern. The monitor names the branch from Figure 311-2.</p></div>
+    </div>
+
+    <h4>Low output: is the heart empty or full?</h4>
+    <p>If output is low, judge intravascular volume. A history of hemorrhage or other losses (vomiting, diarrhea, polyuria) supports a low-volume state. A reduced jugular venous pressure (JVP) is often sought, but static measures of right atrial pressure do not predict fluid responsiveness reliably. The change in right atrial pressure with spontaneous respiration is a better predictor (<a href="#fig-311-3">Fig. 311-3</a>). Fluid-responsive, hypovolemic shock may also show large changes in pulse pressure with respiration during mechanical ventilation (<a href="#fig-311-4">Fig. 311-4</a>).</p>
+
+    <div class="fig-row">
+      <figure class="fig" id="fig-311-3">
+        <img src="../assets/img/ch311/fig311-3.png" alt="Pressure tracing on grid paper, time along the horizontal axis. A black bar labeled spontaneous inspiration sits above the trace, and arrows mark downward deflections of the waveform under that bar." width="1045" height="255">
+        <figcaption><b>Figure 311-3</b> Right atrial pressure change during spontaneous respiration in a patient with shock whose cardiac output will increase in response to intravenous fluid administration. The right atrial pressure decreases from 7 mmHg to 4 mmHg. The horizontal bar marks the time of spontaneous inspiration.</figcaption>
+        <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Watch the pressure fall during the inspiratory bar, from 7 mmHg to 4 mmHg. That swing, not a single low number, is what the chapter treats as evidence the cardiac output will rise if fluid is given. The tracing is from spontaneous breathing, not from the ventilator.</p></aside>
+      </figure>
+      <figure class="fig" id="fig-311-4">
+        <img src="../assets/img/ch311/fig311-4.png" alt="Arterial pressure waveform during mechanical ventilation. Time is the horizontal axis. The vertical scale is marked Pressure in mmHg at 0, 30, 60, and 90. Systolic peaks vary from beat to beat, so pulse pressure changes along the tracing." width="1023" height="284">
+        <figcaption><b>Figure 311-4</b> Pulse pressure change during mechanical ventilation in a patient with shock whose cardiac output will increase in response to intravenous fluid administration. The pulse pressure (systolic minus diastolic blood pressure) changes during mechanical ventilation in a patient with septic shock.</figcaption>
+        <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Pulse pressure is systolic minus diastolic. On this ventilated tracing the peaks are not the same height, so pulse pressure itself is changing with the respiratory cycle. Large swings of that kind are the clue the chapter links to fluid responsiveness in hypovolemic shock. The scale marks 0, 30, 60, and 90 mmHg are the pressure axis, not a target.</p></aside>
+      </figure>
+    </div>
+
+    <p>Other bedside checks help decide whether the patient is still fluid-responsive. A volume challenge, or a straight leg raise that increases venous return, should be tied to better perfusion. Useful reads of that response include the change in JVP or central venous oxygen saturation, the change in pulse pressure variation, inferior vena cava collapse on ultrasound, and the change in left ventricular stroke volume on echocardiography. None of these measurements has been shown to be independently correlative. A combination of them, plus clinical judgment, is what decides whether volume will still help.</p>
+    <p>A hypotensive patient with increased intravascular volume and cardiac dysfunction may have an S3 and/or an S4, a raised JVP, extremity edema, and crackles. The chest x-ray may show cardiomegaly, widening of the vascular pedicle, Kerley B lines, and pulmonary edema. Ultrasonography is increasingly used instead of chest radiography where resources are limited. Chest pain and electrocardiographic changes of ischemia may be present (Chap. 316).</p>
+
+    <h4>High output: why is SVR low?</h4>
+    <p>If the signs point to high cardiac output, look for causes of low SVR. These patients usually need targeted volume resuscitation, after an initial fluid bolus, to reach euvolemia, and they often need a vasopressor to hold vascular tone. The most common cause of high-cardiac-output hypotension is sepsis (Chap. 315). Patients with suspected sepsis should receive early broad-spectrum, appropriately dosed antibiotics and source control when feasible.</p>
+    <p>Other causes of high-cardiac-output hypotension include liver failure, severe pancreatitis, adrenal insufficiency, burns, trauma, anaphylaxis, thyrotoxicosis, and peripheral arteriovenous shunts.</p>
+
+    <h4>Lines, and when to stop adding them</h4>
+    <p>Monitoring lines are sometimes necessary. Over the last two decades, shock care has improved enough that not every patient needs a central venous line and an arterial line. Recent sepsis guidelines support peripheral lines for vasopressors, if needed, while central access is being obtained. If shock is not resolving quickly — a persistent vasopressor requirement, or repeated measurement of the JVP and/or central venous O<sub>2</sub> saturation — then an arterial line (blood pressure and arterial blood gases) and a central venous line (vasoactive drugs, JVP, and/or central venous O<sub>2</sub> saturation) may be required. Insert lines under sterile conditions with a protocolized checklist, and remove them as soon as they are no longer necessary, to limit line-associated infection.</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Three patterns</span><h4>What to call it</h4><p>The common categories are hypovolemic, cardiogenic, and high-cardiac-output with decreased SVR (high-output hypotension). More than one can be present at once, for example hypovolemic and septic shock. Septic shock can also strain the heart, especially if heart function was already abnormal, so cardiac insufficiency may show up later.</p></div>
+      <div class="card"><span class="tag">A few minutes</span><h4>Then treat the pattern</h4><p>The first assessment should take only a few minutes. Aggressive targeted resuscitation follows that read, particularly because early resuscitation from septic and cardiogenic shock may improve survival. If the bedside data are equivocal or conflicting, ultrasound or echocardiography is the objective next step.</p></div>
+    </div>
+
+    <p>In spontaneously breathing patients, inferior vena cava collapse on ultrasound may predict a fluid-responsive state. Intensivists increasingly use ultrasound of the thorax and abdomen as an extension of the physical examination: imputed filling volumes, whether cardiac performance is adequate, and signs of specific problems such as pericardial tamponade, pulmonary embolus, pulmonary edema, and pneumothorax.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>The goal is to reestablish adequate tissue perfusion and so to prevent or limit end-organ injury. It is equally important not to over-resuscitate. Excess fluid resuscitation is likely not beneficial. Targeted fluid resuscitation is the goal.</p></aside>
+
+    <div class="reveal" data-q="Hypotension, cool thighs, a narrow pulse pressure, raised JVP, and crackles. Which branch is this, and why is more fluid the wrong first reflex?">
+      <p>Cold shock with a full heart: cardiogenic. Narrow pulse pressure and proximal coolness say cardiac output is down; raised JVP and crackles say the tank is not empty. Figure 311-2 sends this patient toward ischemia evaluation, echocardiography, invasive monitoring, inotropes, and afterload reduction. Intravenous fluids are the empty-heart branch (low JVP, orthostasis). A single low JVP would not have proved fluid responsiveness anyway.</p>
+    </div>
+
+    <h3 id="mechanical-support">MECHANICAL VENTILATORY SUPPORT (SEE ALSO CHAP. 313)</h3>
+    <p>During the initial resuscitation of shock, follow principles of advanced cardiac life support. Early on, decide whether the patient can protect the airway and keep adequate gas exchange. Early intubation and mechanical ventilation are often required.</p>
+    <p>The reasons to intubate are acute hypoxemic respiratory failure and ventilatory failure, both common in shock. Hypoxemic failure occurs in cardiogenic shock with pulmonary edema (Chap. 316) and in septic shock with pneumonia or acute respiratory distress syndrome (ARDS) (Chaps. 204, 312, and 315). Ventilatory failure follows an increased load: acute metabolic (often lactic) or respiratory acidosis, or a fall in lung compliance from pulmonary edema or pneumonia. Inadequate perfusion of the respiratory muscles is another reason to intubate early.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">10×</span><span class="l">or more: how much the share of cardiac output going to respiratory muscles can rise in shock with respiratory distress. At rest that share is very small.</span></div>
+      <div class="stat"><span class="n">&gt;40</span><span class="l">breaths/min is extreme tachypnea. A falling rate despite a rising drive to breathe is also distress.</span></div>
+      <div class="stat"><span class="n">MAP</span><span class="l">often falls further once positive-pressure ventilation starts. Expect it.</span></div>
+    </div>
+    <p>Normally the respiratory muscles receive a very small percentage of cardiac output. In shock with respiratory distress, the percentage dedicated to those muscles may increase by 10-fold or more. Lactic acid from inefficient respiratory-muscle work adds another ventilatory load.</p>
+    <p>Mechanical ventilation can take over the work of breathing and let a limited cardiac output go to other vital organs. Distress looks like an inability to speak full sentences, accessory muscle use, paradoxical abdominal muscle activity, extreme tachypnea (&gt;40 breaths/min), and a decreasing respiratory rate despite an increasing drive to breathe. When the ventilator is started for shock, a major goal is that it assume all or most of the work at first, so respiratory-muscle work is minimal.</p>
+    <aside class="callout pearl"><p class="callout-title">Clinical pearl</p><p>Expect a further fall in MAP with intubation. Positive pressure impedes venous return. Endogenous catecholamines fall once the stress of respiratory failure eases. Drugs used to intubate, such as propofol and opiates, lower pressure. Right-heart dysfunction or preexisting pulmonary hypertension can also cut cardiac output, because positive pressure raises right-ventricular afterload. Many of these patients are fluid-responsive, so consider IV volume, and be ready with a vasopressor around intubation.</p></aside>
+    <p>Figure 311-2 summarizes the diagnosis and treatment of the different types of shock. Individual forms are discussed further in Chaps. 314, 315, and 316.</p>
+
+    <ol class="steps">
+      <li><b>Name output from the skin and the pulse pressure</b>Cold, narrow, slow refill: low cardiac output. Warm, wide, bounding: high output and therefore low SVR. Feel the thigh, not only the fingers.</li>
+      <li><b>If output is low, separate empty from full</b>Use the respiratory change in right atrial pressure, pulse-pressure variation on the ventilator, a volume challenge or straight leg raise, JVP, central venous oxygen saturation, IVC collapse, and stroke volume on echo. Do not trust one static pressure.</li>
+      <li><b>Treat the branch, then recheck</b>Empty: intravenous fluids and find the loss. Full: ischemia, echo, inotropes, afterload reduction. High output: early antibiotics and source control when sepsis is suspected, targeted volume to euvolemia, often a vasopressor. If nothing fits, think adrenal crisis, right heart syndrome, and pericardial disease.</li>
+      <li><b>Protect the airway and expect the pressure to fall</b>Intubate for hypoxemia, ventilatory failure, or respiratory muscles stealing cardiac output. Have volume and a vasopressor ready.</li>
+    </ol>
+  </section>
+
+  <section class="sec" id="respiratory" data-toc="Respiratory failure">
+    <h2>RESPIRATORY FAILURE</h2>
+    <p>Respiratory failure is one of the most common reasons for ICU admission. In some ICUs, ≥75% of patients require mechanical ventilation during the stay. It is categorized by the mechanism: the pathophysiologic derangement in respiratory function.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Type I</span><h4>Hypoxemic</h4><p>Alveolar flooding, ventilation-perfusion mismatch, and shunt. Edema, injury, pneumonia, hemorrhage. ARDS is the low-pressure form.</p></div>
+      <div class="card"><span class="tag">Type II</span><h4>Hypercapnic</h4><p>Alveolar hypoventilation. Won’t breathe, or can’t: weak muscles or too much load.</p></div>
+      <div class="card"><span class="tag">Type III</span><h4>Atelectasis</h4><p>Perioperative collapse of dependent lung after functional residual capacity falls.</p></div>
+      <div class="card"><span class="tag">Type IV</span><h4>Metabolic demand</h4><p>Shock steals flow into the respiratory muscles. Ventilation gives that flow back.</p></div>
+    </div>
+
+    <h3 id="type-i">TYPE I: ACUTE HYPOXEMIC RESPIRATORY FAILURE</h3>
+    <p>Type I failure is alveolar flooding with ventilation-perfusion mismatch and intrapulmonary shunt. Flooding may be pulmonary edema, lung injury, pneumonia, or alveolar hemorrhage. Edema itself splits by mechanism. Elevated pulmonary microvascular pressure is heart failure and intravascular volume overload. ARDS is “low-pressure pulmonary edema” (Chap. 312).</p>
+    <aside class="callout def"><p class="callout-title">Definition</p><p>In this chapter, ARDS is acute onset (≤1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload. It often includes ventilation-perfusion mismatch and shunt physiology that requires positive end-expiratory pressure (PEEP).</p></aside>
+    <p>A new global definition for ARDS has been proposed that does not rely upon chest radiography, arterial blood gases, or use of ventilatory support with PEEP.</p>
+    <p>Type I failure shows up in sepsis, gastric aspiration, pneumonia, COVID-19 (Chap. 205), near-drowning, multiple blood transfusions, and pancreatitis. Mortality in ARDS was traditionally very high (50–70%). Changes in care have brought it closer to 30%. The COVID-19 pandemic substantially increased viral-mediated ARDS.</p>
+    <p>It is well established that mechanical ventilation of ARDS may propagate lung injury. The pressure-volume relationship is not linear (<a href="#fig-311-5">Fig. 311-5</a>). Alveoli may collapse at very low lung volumes. Animal studies have suggested that repeated stretching and overdistention of injured alveoli during ventilation can injure the lung further. That overdistention is ventilator-induced “volutrauma.”</p>
+
+    <figure class="fig" id="fig-311-5">
+      <img src="../assets/img/ch311/fig311-5.png" alt="Pressure-volume plot. Volume in mL is marked 0, 250, and 500. Pressure in cmH2O is marked 0, 15, 30, and 45. A solid curve is labeled lower inflection point and upper inflection point. A dashed curve with open circles is marked A, B, C, and D. Drawings of alveoli above the plot go from a collapsed sac to open circles and then a large overdistended circle." width="576" height="532">
+      <figcaption><b>Figure 311-5</b> Pressure-volume relationship in the lungs of a patient with acute respiratory distress syndrome (ARDS). At the lower inflection point, collapsed alveoli begin to open and lung compliance changes. At the upper deflection point, alveoli become overdistended. The shape and size of alveoli are illustrated at the top of the figure.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Volume rises only after pressure passes the lower inflection point, which is where collapsed alveoli start to open and compliance changes. Past the upper deflection point the curve flattens: more pressure buys little volume because alveoli are overdistended. The drawings above the axes show that sequence, from a collapsed sac to open alveoli to a large overfilled one. The artwork labels the upper bend “upper inflection point”; the caption’s term for the same bend is the upper deflection point. The chapter’s concern is collapse at very low volume and overdistention past that upper bend, the injury called volutrauma. Points A–D mark positions on the dashed curve, not four different diseases.</p></aside>
+    </figure>
+
+    <aside class="callout evidence"><p class="callout-title">Evidence</p><p>A multicenter, randomized, prospective trial compared a traditional ARDS strategy (large tidal volume, 12 mL/kg of ideal body weight) with a low tidal volume (6 mL/kg of ideal body weight). The trial showed a dramatic reduction in mortality in the low-tidal-volume group relative to the high-tidal-volume group: 31 vs 39.8%.</p></aside>
+    <div class="hbars" aria-label="ARDS mortality figures stated in the chapter">
+      <div class="hbar"><span class="lab">Traditional ARDS mortality, upper end of 50–70%</span><span class="track"><span class="fill" style="--v:70%"></span><span class="val">70</span></span></div>
+      <div class="hbar"><span class="lab">Mortality closer to 30% after changes in care</span><span class="track"><span class="fill" style="--v:30%"></span><span class="val">30</span></span></div>
+      <div class="hbar"><span class="lab">High tidal volume, 12 mL/kg, trial mortality</span><span class="track"><span class="fill" style="--v:39.8%"></span><span class="val">39.8</span></span></div>
+      <div class="hbar"><span class="lab">Low tidal volume, 6 mL/kg, trial mortality</span><span class="track"><span class="fill" style="--v:31%"></span><span class="val">31</span></span></div>
+    </div>
+    <p>Other studies suggest that large tidal volumes may lead to ARDS in patients who initially do not have it. Prone positioning has been shown to improve survival in severe ARDS and has been applied more broadly in many centers for COVID-19 ARDS. Select patients may benefit from neuromuscular blockade in ARDS.</p>
+    <p>In patients who have already been resuscitated from shock, a “fluid-conservative” strategy (a low central venous pressure [CVP] or pulmonary capillary wedge pressure [PCWP]) is associated with fewer days of mechanical ventilation than a “fluid-liberal” strategy (a relatively high CVP or PCWP).</p>
+    <p>There is growing interest in avoiding intubation in ARDS with masks, high-flow oxygen delivery systems, and helmets. Those devices were used more widely during the COVID pandemic, and likely more so in resource-limited settings when feasible. The balance is the concern that higher tidal volumes during spontaneous breathing on these devices could result in progression of preexisting lung injury.</p>
+
+    <div class="reveal" data-q="A patient with ARDS is set at 12 mL/kg ideal body weight because ‘they look more comfortable.’ What did the trial in this chapter find, and what is the injury called?">
+      <p>The low-tidal-volume strategy, 6 mL/kg ideal body weight, had lower mortality than 12 mL/kg: 31% versus 39.8%. The injury from repeated overdistention is ventilator-induced volutrauma. Figure 311-5 is the reason: past the upper deflection point, alveoli are overdistended. Large tidal volumes may also produce ARDS in lungs that did not start with it.</p>
+    </div>
+
+    <h3 id="type-ii">TYPE II RESPIRATORY FAILURE: HYPERCAPNEIC RESPIRATORY FAILURE</h3>
+    <p>Type II failure is alveolar hypoventilation: carbon dioxide is not eliminated. The mechanisms are impaired central nervous system (CNS) drive (“won’t breathe”), impaired strength from neuromuscular failure, and increased load on the respiratory system. The last two are grouped as “can’t breathe.”</p>
+    <div class="compare">
+      <div>
+        <h4>Won’t breathe · drive</h4>
+        <ul>
+          <li>Drug overdose</li>
+          <li>Brainstem injury</li>
+          <li>Sleep-disordered breathing</li>
+          <li>Severe hypothyroidism</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Can’t breathe · strength or load</h4>
+        <ul>
+          <li>Neuromuscular transmission: myasthenia gravis, Guillain-Barré syndrome, amyotrophic lateral sclerosis</li>
+          <li>Muscle weakness: myopathy, electrolyte derangements, fatigue</li>
+          <li>Or an increased mechanical or ventilatory load, below</li>
+        </ul>
+      </div>
+    </div>
+    <p>Load on the system splits four ways.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Resistive</span><h4>Airways</h4><p>Bronchospasm is the example.</p></div>
+      <div class="card"><span class="tag">Lung compliance</span><h4>Stiff lung</h4><p>Alveolar edema, atelectasis, and intrinsic positive end-expiratory pressure (auto-PEEP).</p></div>
+      <div class="card"><span class="tag">Chest wall</span><h4>Stiff wall</h4><p>Pneumothorax, pleural effusion, abdominal distention.</p></div>
+      <div class="card"><span class="tag">Minute ventilation</span><h4>More CO<sub>2</sub> to clear</h4><p>Pulmonary embolus with an increased dead-space fraction, and sepsis.</p></div>
+    </div>
+    <p>Treatment of hypercapnic respiratory failure is aimed at the cause of the ventilatory failure. Noninvasive positive-pressure ventilation with a tight-fitting facial or nasal mask, avoiding endotracheal intubation, may stabilize some of these patients. It has been shown to help exacerbations of chronic obstructive pulmonary disease. It has been tested less in other kinds of respiratory failure, but it may still be tried, with close monitoring, when contraindications are absent.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Do not reach for noninvasive ventilation if there is hemodynamic instability, inability to protect the airway, respiratory arrest, significant airway secretions, or significant aspiration risk. Those are the contraindications named here.</p></aside>
+
+    <h3 id="type-iii">TYPE III RESPIRATORY FAILURE: LUNG ATELECTASIS</h3>
+    <p>Type III failure is lung atelectasis. Because it is so common around surgery, it is also called perioperative respiratory failure. After general anesthesia, functional residual capacity falls and dependent lung units collapse. Treatment is frequent changes in position, chest physiotherapy, upright positioning, and control of incisional and/or abdominal pain. Noninvasive positive-pressure ventilation may also reverse regional atelectasis.</p>
+
+    <h3 id="type-iv">TYPE IV RESPIRATORY FAILURE: METABOLIC DEMANDS</h3>
+    <p>Type IV failure most often comes from hypoperfusion of respiratory muscles in shock. Normally those muscles consume &lt;5% of total cardiac output and oxygen delivery. In shock, distress is often driven by pulmonary edema (as in cardiogenic shock), lactic acidosis, and anemia, and up to 40% of cardiac output may go to the respiratory muscles. Intubation and mechanical ventilation let that share move back to vital organs while the shock is treated. Other causes of significant metabolic acidosis may also need ventilatory support while the cause of the acidosis is reversed.</p>
+    <div class="reveal" data-q="The morning after a laparotomy under general anesthesia, dependent lung is collapsed and functional residual capacity is down. Which type is this, and what treats it? What if the same patient is in shock and 40% of cardiac output is going to the respiratory muscles?">
+      <p>The postoperative collapse is type III, perioperative atelectasis. Frequent turning, chest physiotherapy, sitting up, pain control, and sometimes noninvasive ventilation are the measures in this chapter. A shock patient whose respiratory muscles are taking up to 40% of cardiac output (normally under 5%) is type IV. That patient is intubated so cardiac output can be redistributed while shock, and any metabolic acidosis, is treated. The two can coexist; they are not the same mechanism.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ventilator" data-toc="Ventilated patient">
+    <h2>CARE OF THE MECHANICALLY VENTILATED PATIENT</h2>
+    <p>Ventilated patients often need sedatives and analgesics. Opiates are the mainstay of analgesia. Once pain is controlled, further reasons to sedate are anxiolysis, subjective dyspnea, reduction of autonomic hyperactivity that may precipitate myocardial ischemia, and reduction of total O<sub>2</sub> consumption (Vo<sub>2</sub>). Nonbenzodiazepine sedatives are preferred because benzodiazepines are associated with increased delirium and worse patient outcomes.</p>
+
+    <p>The neuromuscular blocker cisatracurium is occasionally used to facilitate ventilation when dyssynchrony is profound despite optimal sedation, particularly in severe ARDS. These agents may cause prolonged weakness, a myopathy called the postparalytic syndrome. They typically are a last resort, used when aggressive sedation has failed to achieve patient–ventilator synchrony. Neuromuscular blockade produces pharmacologic paralysis without changing mental status, so sedative-induced amnesia is mandatory while they are given.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Cisatracurium does not sedate. Amnesia has to be ensured with propofol or a benzodiazepine such as lorazepam or midazolam. Outside pharmacologic paralysis, few data say that amnesia is mandatory for every intubated patient.</p></aside>
+    <p>Many of these patients have impaired hepatic and renal function, so sedatives and opiates accumulate if they run for a long time. A nursing protocol–driven approach to sedation, or daily interruption of sedative infusions paired with daily spontaneous breathing trials, has been shown to prevent excessive drug accumulation and to shorten both mechanical ventilation and ICU stay.</p>
+
+    <h3 id="liberation">Daily screen, then a spontaneous breathing trial</h3>
+    <p>(See also Chap. 313.) A thorough understanding of the pathophysiology of respiratory failure is essential, and so is recognizing when the patient is ready to be liberated from mechanical ventilation. Several studies have shown that daily spontaneous breathing trials can identify patients who are ready for extubation. Every intubated, mechanically ventilated patient should have a daily screen of respiratory function.</p>
+    <p>The screen is passed, and a spontaneous breathing trial (SBT) should follow, when oxygenation is stable (PaO<sub>2</sub>/FiO<sub>2</sub> [partial pressure of oxygen/fraction of inspired oxygen] &gt;200 and PEEP ≤5 cmH<sub>2</sub>O), cough and airway reflexes are intact, and no vasopressor or sedative is being given. If sedatives are running, the patient can also have a spontaneous awakening trial (SAT) to see whether alertness and respiratory status hold without them.</p>
+    <p>The SAT/SBT is a period of breathing through the endotracheal tube without significant ventilator support, for 30–120 min. Continuous positive airway pressure (CPAP) of 5 cmH<sub>2</sub>O, with or without low-level pressure support (for example 5 cmH<sub>2</sub>O), and an open T-piece have all been validated.</p>
+    <ol class="steps">
+      <li><b>Respiratory rate &gt;35/min for &gt;5 min</b>A brief rise that does not last more than 5 minutes does not meet this rule.</li>
+      <li><b>O<sub>2</sub> saturation &lt;90%</b>The stop threshold is under 90%, not a soft target in the mid-90s.</li>
+      <li><b>Heart rate &gt;140/min, or a 20% increase or decrease from baseline</b>Either the absolute rate or the percent change is enough.</li>
+      <li><b>Systolic blood pressure &lt;90 mmHg or &gt;180 mmHg</b>Values at 90 and at 180 are not over the line as printed.</li>
+      <li><b>Increased anxiety or diaphoresis</b>This is a clinical stop, not a number on the monitor.</li>
+    </ol>
+    <p>The trial is declared a failure and stopped if any of those five occur. If none has occurred at the end, the patient can be considered for an extubation trial. Protocol-driven care of this kind can shorten mechanical ventilation and ICU stay.</p>
+
+    <div class="widget" id="w-sbt">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Screen, then stop rules</h4></div>
+      <div class="w-body"><p class="w-note">Set oxygenation, PEEP, supports, and the trial numbers. The monitor applies the chapter’s screen and the five stop rules.</p></div>
+    </div>
+
+    <p>Despite that careful approach, up to 10% of patients develop respiratory distress after extubation and may need mechanical ventilation again. Many of those patients will need reintubation. Using noninvasive ventilation as a rescue strategy when extubation has already failed may be associated, in some patients, with worse outcomes than immediate reintubation. Some studies suggest subgroups who might benefit from noninvasive ventilation or high-flow nasal oxygen therapy right at extubation. The belief is that low levels of PEEP and/or inspiratory flow from those devices after extubation may help.</p>
+    <div class="reveal" data-q="PaO₂/FiO₂ is 240, PEEP is 5 cmH₂O, cough is intact, and no vasopressor or sedative is running. Ten minutes into the trial the heart rate is 20% above baseline and the patient is diaphoretic. What do you do?">
+      <p>The screen was passed, so the trial was appropriate. Both a 20% heart-rate change and increased diaphoresis are stop rules. Declare the trial a failure and stop it. Do not wait out the full 30–120 minutes. Passing a later trial is what leads to an extubation consideration. Even then, up to 10% develop distress after the tube is out, and noninvasive ventilation as rescue after that failure may be worse than prompt reintubation in some patients.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Approach to the Patient with Critical Illness">
+      [
+        {"q": "How is shock defined here?", "a": "Multisystem end-organ hypoperfusion. Indicators include low MAP, tachycardia, tachypnea, cool skin, altered mentation, and oliguria. The result is tissue hypoxia, often with lactic acidosis."},
+        {"q": "MAP in terms of flow and resistance?", "a": "MAP is the product of cardiac output and SVR. Pressure falls if either, or both, falls."},
+        {"q": "Cold shock versus warm shock?", "a": "Cold: narrow pulse pressure, cool extremities, delayed refill — low cardiac output. Feel the thigh, not only the fingers. Warm: wide pulse pressure, warm bounding pulses, rapid refill — high output, so the low pressure is from low SVR."},
+        {"q": "Does one low JVP prove the patient will respond to fluid?", "a": "No. Static right atrial pressure does not predict fluid responsiveness reliably. The change with spontaneous respiration is better. In the figure, right atrial pressure falls from 7 mmHg to 4 mmHg."},
+        {"q": "What else can you use to judge ongoing volume responsiveness?", "a": "A volume challenge or straight leg raise, tied to better perfusion: JVP, central venous oxygen saturation, pulse-pressure variation, IVC collapse, and left-ventricular stroke volume on echo. None is independently correlative. Combine them with judgment."},
+        {"q": "Signs the circulation is full and the heart is failing?", "a": "S3 and/or S4, raised JVP, edema, crackles. Chest film: cardiomegaly, wide vascular pedicle, Kerley B lines, pulmonary edema."},
+        {"q": "Most common high-output hypotension, and the other causes?", "a": "Sepsis. Also liver failure, severe pancreatitis, adrenal insufficiency, burns, trauma, anaphylaxis, thyrotoxicosis, and peripheral arteriovenous shunts."},
+        {"q": "When are arterial and central lines required?", "a": "Not for every patient. Peripheral vasopressors are acceptable while central access is obtained. If shock persists, place an arterial line and a central line under a sterile checklist, and remove them when they are no longer needed."},
+        {"q": "What does SOFA add up?", "a": "Six systems, each 0 to 4: respiration, coagulation, liver, cardiovascular, CNS (Glasgow coma scale), and renal. It accounts for clinical interventions, can be repeated daily, and rising scores correlate with increasing mortality."},
+        {"q": "Which SOFA change did the sepsis consensus use?", "a": "An increase of at least two points from baseline, with suspected or documented infection."},
+        {"q": "qSOFA criteria, and what they are not?", "a": "Two or more of respiratory rate ≥22, altered mental status, and systolic pressure ≤100 mmHg. They predict poor sepsis outcomes. qSOFA was not developed and is not recommended as a diagnostic screen."},
+        {"q": "What goes into an APACHE II score?", "a": "Age, admission type, chronic health, and the worst value of 12 physiologic variables in the first 24 hours. Predicted mortality also uses the need for emergency surgery and a disease-specific weight."},
+        {"q": "Creatinine and GCS rules inside APACHE II?", "a": "Double the creatinine points for acute renal failure. GCS points assigned equal 15 minus the GCS."},
+        {"q": "What are severity scores good for?", "a": "Populations, trials, epidemiology, staffing, and ICU quality over time. Bedside prediction for one patient is not clearly useful. They were derived from patients already in the ICU."},
+        {"q": "Why can respiratory muscles force an early intubation in shock?", "a": "Their share of cardiac output, normally very small, may rise 10-fold or more. Lactate from that inefficient work adds ventilatory load. The ventilator can give the flow back to other organs."},
+        {"q": "Why does MAP often fall at intubation?", "a": "Positive pressure cuts venous return, catecholamines fall as distress eases, and drugs such as propofol and opiates lower pressure. Right-heart dysfunction or pulmonary hypertension also suffers from higher right-ventricular afterload."},
+        {"q": "How does respiratory distress look?", "a": "Cannot speak full sentences, accessory muscles, paradoxical abdominal movement, rate above 40, or a falling rate despite a rising drive to breathe."},
+        {"q": "Type I respiratory failure?", "a": "Alveolar flooding with ventilation-perfusion mismatch and shunt: edema, injury, pneumonia, or hemorrhage. ARDS is low-pressure edema, onset within 1 week, bilateral opacities not fully explained by heart failure or volume overload, often needing PEEP."},
+        {"q": "What did the ARDS tidal-volume trial show?", "a": "6 mL/kg ideal body weight versus 12 mL/kg. Mortality 31% versus 39.8% in the high-tidal-volume group. The injury being avoided is volutrauma."},
+        {"q": "ARDS mortality, then and later?", "a": "Traditionally 50–70%. With changes in care, closer to 30%. COVID-19 substantially increased viral ARDS."},
+        {"q": "Fluid strategy in ARDS after shock has been resuscitated?", "a": "Fluid-conservative (low CVP or PCWP) is associated with fewer ventilator days than fluid-liberal (higher filling pressures)."},
+        {"q": "Won’t breathe versus can’t breathe?", "a": "Won’t: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism. Can’t: neuromuscular failure (myasthenia, Guillain-Barré, ALS, myopathy, electrolytes, fatigue) or an increased load."},
+        {"q": "Four kinds of respiratory load?", "a": "Resistive (bronchospasm), low lung compliance (edema, atelectasis, auto-PEEP), low chest-wall compliance (pneumothorax, effusion, abdominal distention), and high minute ventilation (pulmonary embolus with more dead space, sepsis)."},
+        {"q": "Where is noninvasive ventilation best supported, and when is it contraindicated?", "a": "Best supported in COPD exacerbations. Avoid it with hemodynamic instability, inability to protect the airway, respiratory arrest, significant secretions, or significant aspiration risk."},
+        {"q": "Type III versus type IV?", "a": "Type III is perioperative atelectasis after functional residual capacity falls. Turn, physiotherapy, sit up, control pain, sometimes noninvasive ventilation. Type IV is shock: respiratory muscles normally use under 5% of cardiac output and may use up to 40%. Ventilate so that flow returns to vital organs."},
+        {"q": "Sedation sequence, and why avoid benzodiazepines?", "a": "Opiates first for pain. Then sedation for anxiety, dyspnea, autonomic drive that may cause ischemia, and to lower Vo2. Nonbenzodiazepines are preferred because benzodiazepines are associated with more delirium and worse outcomes."},
+        {"q": "When is cisatracurium used, and what must go with it?", "a": "Last resort for profound dyssynchrony despite sedation, especially severe ARDS. It can cause the postparalytic syndrome. Paralysis does not change awareness, so amnesia with propofol, lorazepam, or midazolam is mandatory."},
+        {"q": "What is a passed SBT screen?", "a": "PaO2/FiO2 above 200, PEEP at or under 5 cmH2O, intact cough and airway reflexes, and no vasopressor or sedative. If a sedative is on, a spontaneous awakening trial can test alertness off the drug."},
+        {"q": "How long is the trial, and what stops it?", "a": "30–120 minutes on CPAP 5 with or without pressure support of about 5, or a T-piece. Stop for rate above 35 for more than 5 minutes, saturation under 90%, heart rate above 140 or a 20% change, systolic pressure under 90 or over 180, or anxiety or diaphoresis."},
+        {"q": "What happens after a careful extubation?", "a": "Up to 10% develop distress and may need ventilation again. Noninvasive ventilation as rescue after failure may be worse than immediate reintubation in some patients. Some subgroups may benefit from noninvasive ventilation or high-flow nasal oxygen at the moment of extubation."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Approach to the Patient with Critical Illness">
+      [
+        {"q": "Suspected pneumonia. SOFA today is 6 and the baseline was 3. Which statement matches this chapter?", "options": ["An increase of at least two SOFA points with suspected infection is what the sepsis consensus used as diagnostic of sepsis.", "qSOFA must be 2 or more before a SOFA rise counts.", "APACHE II above 25 is required before sepsis can be diagnosed.", "Sepsis is diagnosed only when blood cultures turn positive."], "answer": 0, "explain": "The consensus used here is a SOFA rise of at least two points from baseline plus suspected or documented infection. qSOFA is a separate risk tool, not the diagnostic definition. APACHE II estimates hospital mortality for populations. Cultures are not required when infection is only suspected."},
+        {"q": "Which set meets qSOFA’s requirement of at least two criteria?", "options": ["Respiratory rate 18, alert, systolic pressure 128 mmHg.", "Respiratory rate 26, alert, systolic pressure 88 mmHg.", "Respiratory rate 24, alert, systolic pressure 118 mmHg.", "Respiratory rate 16, confused, systolic pressure 130 mmHg."], "answer": 1, "explain": "qSOFA is two or more of rate ≥22, altered mentation, and systolic pressure ≤100. Only the second patient has two (rate and pressure). The third has only the rate, and the fourth has only altered mentation. Two points predict poor outcomes; they do not by themselves diagnose sepsis."},
+        {"q": "Acute renal failure, and the creatinine row of APACHE II scored +3 on the worst value in 24 hours. What does the chapter say to do with that row?", "options": ["Ignore creatinine because urine output is not in the APACHE table.", "Use the best creatinine of the first day instead.", "Double the creatinine point score.", "Replace the creatinine points with 5 chronic-health points."], "answer": 2, "explain": "Double the creatinine points when renal failure is acute, and keep using the worst value in the first 24 hours, not the best. Chronic-health points (0, 2, or 5) are a separate part of the total. Urine output is a SOFA renal criterion, not an APACHE II substitute for creatinine."},
+        {"q": "Hypotension, cool thighs, a narrow pulse pressure, and slow capillary refill. Best reading?", "options": ["High cardiac output with low SVR.", "Warm shock from liver failure until proved otherwise.", "A single JVP will settle whether fluid will work.", "Diminished cardiac output — cold shock."], "answer": 3, "explain": "Narrow pulse pressure plus proximal coolness and delayed refill is the chapter’s picture of low cardiac output. Warm, bounding extremities and a wide pulse pressure are the high-output, low-SVR pattern. One static JVP does not reliably predict fluid responsiveness."},
+        {"q": "Warm extremities, bounding pulses, a wide pulse pressure, and hypotension. What can you infer?", "options": ["The heart is full, so start with an inotrope and afterload reduction.", "The low pressure is from decreased SVR.", "Intravenous fluid is always contraindicated.", "Jugular venous pressure must be high."], "answer": 1, "explain": "Signs of increased cardiac output mean the low pressure is from low SVR. Sepsis is the most common cause. These patients usually still need targeted volume after a fluid bolus, then often a vasopressor. A full heart (high JVP, crackles) is the cardiogenic pattern, not this one."},
+        {"q": "Which finding does the chapter treat as the better sign that cardiac output will rise with fluid?", "options": ["Right atrial pressure falling with spontaneous inspiration, illustrated from 7 mmHg to 4 mmHg.", "One low jugular venous pressure.", "Cardiomegaly on a single chest film.", "Cool fingertips in a patient with known peripheral artery disease."], "answer": 0, "explain": "Static right atrial pressure does not predict fluid responsiveness reliably; the inspiratory fall does. Cardiomegaly and crackles suggest a full heart. Distal coolness can be vascular disease; the chapter says to palpate a proximal site such as the thigh."},
+        {"q": "Pressure falls immediately after intubation for shock. Which item is not a mechanism given in this chapter?", "options": ["Positive pressure impedes venous return.", "Endogenous catecholamines fall as respiratory distress eases.", "Propofol or an opiate used for intubation lowers pressure.", "The 6 mL/kg tidal-volume strategy is the usual cause of that immediate drop."], "answer": 3, "explain": "The immediate drop is venous return, a falling catecholamine surge, and induction drugs, plus higher right-ventricular afterload if the right heart or pulmonary pressure is already a problem. Low tidal volume is an ARDS result (31% vs 39.8% mortality), not the reason pressure falls at the moment of intubation. Anticipate the drop."},
+        {"q": "The ARDS tidal-volume trial in this chapter showed which result?", "options": ["12 mL/kg ideal body weight lowered mortality compared with 6 mL/kg.", "Mortality was the same in the two groups.", "Mortality was 31% with 6 mL/kg and 39.8% with 12 mL/kg ideal body weight.", "Benefit appeared only when PEEP was omitted."], "answer": 2, "explain": "The low-tidal-volume group had lower mortality than the traditional 12 mL/kg group, 31 versus 39.8%. The concern was overdistention, called volutrauma. PEEP is part of how this chapter describes usual ARDS support; the trial did not require PEEP to be zero."},
+        {"q": "A benzodiazepine overdose leaves the patient with almost no drive to breathe. Which label fits?", "options": ["Impaired CNS drive — “won’t breathe.”", "A resistive load from bronchospasm — “can’t breathe.”", "Perioperative atelectasis, type III.", "Type I shunt from alveolar hemorrhage."], "answer": 0, "explain": "Drug overdose, brainstem injury, sleep-disordered breathing, and severe hypothyroidism are the causes of diminished drive, colloquially “won’t breathe.” “Can’t breathe” is weak muscle or an increased load. Atelectasis after anesthesia is type III. Alveolar hemorrhage is type I hypoxemic failure."},
+        {"q": "Which patient is the wrong candidate for a trial of noninvasive ventilation, as this chapter lists the limits?", "options": ["COPD exacerbation, protecting the airway, blood pressure stable.", "Hypercapnic failure with none of the listed contraindications, watched closely.", "Respiratory arrest with copious secretions.", "COPD exacerbation, considered before any decision for intubation."], "answer": 2, "explain": "Noninvasive ventilation has been shown to help COPD exacerbations and may be tried in other hypercapnic failure when contraindications are absent. Respiratory arrest and significant secretions are two of those contraindications, along with hemodynamic instability, failure to protect the airway, and significant aspiration risk."},
+        {"q": "A spontaneous breathing trial may start when the daily screen shows which set?", "options": ["PaO2/FiO2 150, PEEP 10 cmH2O, norepinephrine running.", "PaO2/FiO2 above 200, PEEP 5 cmH2O or less, cough and airway reflexes intact, no vasopressor and no sedative.", "The patient is still deeply sedated but saturation is 99%.", "Heart rate 150 and systolic pressure 70 mmHg."], "answer": 1, "explain": "The screen is PaO2/FiO2 above 200, PEEP at or under 5 cmH2O, intact cough and airway reflexes, and no vasopressors or sedatives. Sedatives still running mean the screen is not passed; a spontaneous awakening trial is allowed instead. The first and third options fail that screen. The fourth option is also a picture that would stop a trial."},
+        {"q": "During a spontaneous breathing trial, which finding means stop?", "options": ["Respiratory rate 32 for 3 minutes.", "Oxygen saturation 92%.", "Systolic blood pressure 160 mmHg.", "Heart rate 20% above the patient’s baseline."], "answer": 3, "explain": "Stop for rate above 35 for more than 5 minutes, saturation under 90%, heart rate above 140 or a 20% rise or fall, systolic pressure under 90 or over 180, or increased anxiety or diaphoresis. A rate of 32 for 3 minutes meets neither part of the rate rule. Saturation 92% is not under 90%. Systolic pressure 160 is not over 180. A 20% heart-rate change is an explicit stop."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

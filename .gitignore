@@ -1,0 +1,24 @@
+# Build working files: page images, extracted text, status files (rebuilt by /harrison-site:part)
+.work/
+
+# Build output (assembled by the Pages workflow)
+_site/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local tooling
+.claude/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+.env

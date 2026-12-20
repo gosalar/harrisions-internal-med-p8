@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 315 · Sepsis and Septic Shock — Harrison’s 22e · Part 8</title>
+<meta name="description" content="Sepsis definitions from SIRS to Sepsis-3, the global and U.S. burden, organisms and sites, SOFA and phenotypes, and pathogenesis from PAMPs to mitochondrial failure.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch315-s1.js"></script>
+<style>
+#w-sirs .checks { display: grid; gap: 6px; }
+#w-sirs .w-choice, #w-path .w-choice { min-width: 0; }
+#w-sirs .w-choices button, #w-path .letters button { white-space: normal; max-width: 100%; }
+#w-path .letters { display: grid; grid-template-columns: repeat(auto-fit, minmax(44px, 1fr)); gap: 8px; margin: 0 0 12px; }
+#w-path .letters button { min-width: 0; text-align: center; padding: 8px 4px; }
+#w-sirs .mon-alarm, #w-path .mon-alarm { overflow-wrap: anywhere; }
+#w-sirs .w-check { min-height: 44px; align-items: center; }
+</style>
+</head>
+<body data-ch="315" data-section="ch315-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="315">
+    <p class="eyebrow">Part 8 · Chapter 315 · Page 1 of 2</p>
+    <h1>Sepsis and Septic Shock</h1>
+    <p class="authors">Sepsis and Septic Shock · Jeffrey R. Strich, Daniel S. Chertow</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~25 min</span>
+      <span class="chip">2 figures</span>
+      <span class="chip">0 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Sepsis is life-threatening organ dysfunction from a dysregulated host response, not infection plus a fever and a fast heart rate. Before the resuscitation page, an internist needs the burden, the organisms and sites, what actually tracks death, and how endothelium, clot, and mitochondria injure organs.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Distinguish the 1992 SIRS definition, severe sepsis, and septic shock from the 2016 Sepsis-3 definitions.</li>
+    <li>State the global and U.S. incidence, mortality, and cost figures, and separate community-onset from hospital-onset sepsis.</li>
+    <li>Name the leading gram-positive and gram-negative organisms, resistance shares, and primary sites in the 2009–2015 cohort.</li>
+    <li>Use age, sex, comorbidity, SOFA, and the α, β, γ, and δ phenotype mortalities without over-calling an individual outcome.</li>
+    <li>Trace sepsis from PAMPs and DAMPs through myeloid and lymphoid responses, endothelial injury, coagulopathy, and mitochondrial failure.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Sepsis-3 (2016) dropped SIRS and the term severe sepsis. Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection. Septic shock is the subset with profound circulatory, cellular, and metabolic abnormalities that raise mortality above sepsis alone.</li>
+      <li>About 48.9 million cases and 11 million deaths occur each year worldwide, one in five global deaths, 85% of them in low- and middle-income countries. In the United States, sepsis is ~6% of adult hospitalizations, overall mortality is about 15%, and septic shock mortality is up to 40%.</li>
+      <li>About 88% of cases are community onset, detected within 48 h. When a bacterial culture is positive (~53% of U.S. cases), gram-positive and gram-negative organisms split relatively evenly. In one large cohort the urinary tract was the leading primary site.</li>
+      <li>CDC mortality rises with age and is higher in men at every age band. SOFA tracks population risk across six organs and does not predict one patient. α, β, γ, and δ phenotypes carried 2%, 5%, 15%, and 32% mortality and are not yet a bedside score.</li>
+      <li>The shared injury sequence is exuberant myeloid and soluble responses, a leaky and adhesive endothelium, microvascular thrombosis with failed fibrinolysis, and cells that cannot use oxygen even when delivery looks adequate.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="definitions" data-toc="Definitions">
+    <h2>Definitions, from SIRS to Sepsis-3</h2>
+    <p>Sepsis is an infectious syndrome that results in considerable morbidity, mortality, and long-term sequelae among survivors. The name is derived from the Greek word <i>sipsi</i>, “to make rotten,” and sepsis was first described by Hippocrates in the 400s b.c. In the 1800s, Sir William Osler opined on sepsis by saying:</p>
+    <blockquote class="quote">except on few occasions, the patient appears to die from the body’s response to infection rather than from it.<cite>Sir William Osler, the 1800s</cite></blockquote>
+
+    <ol class="timeline">
+      <li><span class="when">1992</span>The first consensus definition recognized sepsis as the body’s systemic response to infection and operationalized it with SIRS criteria.</li>
+      <li><span class="when">2003</span>Sepsis-2 acknowledged clinical complexity beyond existing SIRS criteria and expanded the list of clinical and laboratory criteria used to diagnose sepsis.</li>
+      <li><span class="when">2016</span>Sepsis-3 is the current consensus definition in this chapter. It abandoned SIRS and eliminated the term severe sepsis.</li>
+    </ol>
+
+    <h3 id="sirs-1992">The 1992 criteria</h3>
+    <p>Suspected infection with two or more <dfn data-tip="Systemic inflammatory response syndrome. Four bedside criteria from the 1992 definition. Poorly specific for infection.">SIRS</dfn> criteria was classified as sepsis. The criteria were temperature &lt;36°C or &gt;38°C, heart rate &gt;90 beats/min, respiratory rate &gt;20 breaths/min or partial pressure of CO<sub>2</sub> &lt;32 mmHg, and leukocyte count &lt;4000/µL or &gt;12,000/µL or &gt;10% bands.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Temperature</span><h4>&lt;36°C or &gt;38°C</h4><p>One of the four SIRS items. Fever and hypothermia both count.</p></div>
+      <div class="card"><span class="tag">Pulse</span><h4>Heart rate &gt;90 beats/min</h4><p>A single rate cutoff. It does not require hypotension.</p></div>
+      <div class="card"><span class="tag">Breathing</span><h4>Rate &gt;20 or PaCO<sub>2</sub> &lt;32 mmHg</h4><p>Either the respiratory rate or a low partial pressure of CO<sub>2</sub> meets this one item.</p></div>
+      <div class="card"><span class="tag">Leukocytes</span><h4>&lt;4000/µL, &gt;12,000/µL, or &gt;10% bands</h4><p>Leukopenia, leukocytosis, or a bandemia. Any one of these meets the leukocyte item.</p></div>
+    </div>
+    <p>Severe sepsis required evidence of hypoperfusion or end-organ dysfunction, including oliguria, acute alteration in mental status, or lactic acidosis. Septic shock was not “low pressure during an infection” before fluids.</p>
+    <aside class="callout def"><p class="callout-title">1992 septic shock</p><p>Sepsis-induced hypotension: systolic blood pressure &lt;90 mmHg, or reduced ≥40 mmHg from baseline, absent other causes, despite adequate volume resuscitation.</p></aside>
+
+    <h3 id="sepsis-3">What Sepsis-3 changed</h3>
+    <p>Sepsis-2, established in 2003, kept the problem broader than the original SIRS list. Sepsis-3, established in 2016, abandoned SIRS criteria because they have poor specificity for distinguishing sepsis from other noninfectious inflammatory processes, and it eliminated the term severe sepsis.</p>
+    <aside class="callout def"><p class="callout-title">Sepsis-3, the current definition here</p><p>Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection. Septic shock is a subset of sepsis in which profound circulatory, cellular, and metabolic abnormalities increase mortality risk beyond sepsis alone.</p></aside>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Two SIRS criteria plus a suspected infection was enough to say “sepsis” in 1992. It is not enough for Sepsis-3. The 2016 definition asks whether organ dysfunction is life-threatening and the host response is dysregulated.</p></aside>
+    <div class="reveal" data-q="Suspected pneumonia, temperature 38.4°C, heart rate 102, respiratory rate 16, normal leukocyte count, normal mentation, no oliguria, normal lactate, and blood pressure 118/70 before fluids. Was this 1992 sepsis, and what does Sepsis-3 ask instead?">
+      <p>Yes for 1992: suspected infection plus two SIRS criteria (temperature &gt;38°C and heart rate &gt;90). It is not severe sepsis: the examples of hypoperfusion or end-organ dysfunction (oliguria, an acute mental-status change, or lactic acidosis) are absent. It is not septic shock: systolic pressure is 118 mmHg, not &lt;90 mmHg, no baseline fall is described, and adequate volume has not been given. Sepsis-3 abandoned SIRS for poor specificity against noninfectious inflammation and eliminated severe sepsis. It would ask whether there is life-threatening organ dysfunction from a dysregulated host response, not whether two inflammatory criteria are met.</p>
+    </div>
+
+    <div class="widget" id="w-sirs">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>1992 SIRS screen</h4></div>
+      <div class="w-body">
+        <p class="w-note">Cutoffs are the 1992 criteria: temperature &lt;36°C or &gt;38°C, heart rate &gt;90 beats/min, respiratory rate &gt;20 breaths/min or PaCO<sub>2</sub> &lt;32 mmHg, leukocytes &lt;4000/µL or &gt;12,000/µL or bands &gt;10%. Shock also uses systolic pressure &lt;90 mmHg or a fall ≥40 mmHg from baseline, after adequate volume, with no other cause. Sepsis-3 does not use this screen. The trace is a teaching sketch of the criterion count, not a patient wave.</p>
+      </div>
+    </div>
+    <p class="channel-pip" style="--pip: var(--trace)"><i></i> Clear: fewer than two SIRS criteria</p>
+    <p class="channel-pip" style="--pip: var(--warn)"><i></i> Warning: 1992 sepsis, or SIRS without suspected infection</p>
+    <p class="channel-pip" style="--pip: var(--alarm)"><i></i> Alarm: severe sepsis, or septic shock after volume with no other cause of hypotension</p>
+  </section>
+
+  <section class="sec" id="epidemiology" data-toc="Epidemiology">
+    <h2>EPIDEMIOLOGY</h2>
+    <p>The burden is global, most of the deaths are not in high-income hospitals, and the U.S. share of adult admissions has been stable rather than surging.</p>
+    <p>Each year, an estimated 48.9 million sepsis cases occur globally, and 1.7 million cases occur in the United States. Data from &gt;400 U.S. academic, community, and federal hospitals indicate that sepsis occurs in ~6% of hospitalized adults, with stable incidence over time (<a href="#fig-315-1">Fig. 315-1</a>). Approximately 11 million sepsis deaths occur globally each year, accounting for one in five total global deaths, with 85% occurring in low- and middle-income countries. An estimated 350,000 sepsis deaths or discharges to hospice occur annually in the United States, with an estimated 15% overall mortality among U.S. hospitalized adults with sepsis (<a href="#fig-315-1">Fig. 315-1</a>) and up to 40% mortality in patients with septic shock.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">48.9M</span><span class="l">Estimated global cases each year</span></div>
+      <div class="stat"><span class="n">11M</span><span class="l">Global deaths, one in five of all deaths</span></div>
+      <div class="stat"><span class="n">85%</span><span class="l">Of those deaths, in low- and middle-income countries</span></div>
+      <div class="stat"><span class="n">~6%</span><span class="l">Of U.S. adult hospitalizations</span></div>
+      <div class="stat"><span class="n">15%</span><span class="l">Overall mortality, U.S. hospitalized adults with sepsis</span></div>
+      <div class="stat"><span class="n">40%</span><span class="l">Mortality up to this level in septic shock</span></div>
+    </div>
+    <p>Data from the U.S. Centers for Medicare and Medicaid Services indicate the aggregate cost for inpatient hospital and skilled nursing facility sepsis admissions was an estimated $13.4 billion dollars in 2018. A retrospective evaluation of sepsis costs in U.S. hospitals during 2010–2016 suggests a cost of $16,324 and $38,298 per sepsis and septic shock admission, respectively.</p>
+    <aside class="callout evidence"><p class="callout-title">Two different U.S. price tags</p><p>The $13.4 billion dollars figure is a 2018 aggregate for inpatient hospital plus skilled nursing facility admissions. The $16,324 and $38,298 figures are per-admission hospital costs for sepsis and septic shock across 2010–2016. They are not two estimates of the same number.</p></aside>
+
+    <figure class="fig" id="fig-315-1">
+      <img src="../assets/img/ch315/fig315-1.png" alt="Line chart of sepsis incidence and mortality by year from 2009 to 2014. The percent axis runs from 0 to 25. A red line with square markers, Sepsis incidence, stays near 6 percent. A blue line with square markers, Sepsis mortality, declines from the high teens toward 15 percent. A shaded band surrounds each line. Unlabeled orange columns fill the background of each year." width="804" height="565">
+      <figcaption><b>Figure 315-1</b> Sepsis incidence and mortality. Sepsis incidence and mortality. Sepsis incidence is expressed as a proportion of sepsis cases among 7,801,624 adult hospitalizations across 409 U.S. hospitals from 2009–2014. Mortality is the proportion of sepsis deaths among sepsis cases.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Incidence (red squares) is sepsis cases divided by all adult hospitalizations in that year, not a population rate. It stays near the chapter’s ~6%. Mortality (blue squares) is deaths among sepsis cases, not among all hospitalizations, which is why it can sit near 15% while incidence sits near 6%. Read from the figure, not printed in the caption: the incidence line stays near 6% (≈ 5.5–6.5%, read from Figure 315-1), and mortality falls from ≈ 19% in 2009 to ≈ 15% in 2014 (read from Figure 315-1), in line with the chapter’s estimated 15% overall U.S. hospital mortality. A shaded band surrounds each line. The orange columns fill each year from 0 to 25 behind the series; they are not a third labeled series.</p></aside>
+    </figure>
+    <div class="reveal" data-q="Of the 11 million global sepsis deaths each year, where do most occur, and how does U.S. septic-shock mortality compare with overall mortality among hospitalized adults with sepsis?">
+      <p>85% of global sepsis deaths occur in low- and middle-income countries. The 11 million deaths are one in five total global deaths. Among U.S. hospitalized adults with sepsis, overall mortality is about 15%, and about 350,000 deaths or discharges to hospice occur each year. Mortality in septic shock is up to 40%, not 15%.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogens" data-toc="Pathogens and sites">
+    <h2>PATHOGENS AND SITES OF INFECTION</h2>
+    <p>Most sepsis is already present on arrival. When a bacterium grows, gram-positive and gram-negative isolates are about equally common, and the urinary tract leads both as a primary site and as a culture source.</p>
+    <p>Approximately 88% of sepsis cases are community onset, defined as being detected within 48 h of hospitalization, whereas an estimated 12% are hospital onset, detected after 48 h of hospitalization. While viruses, fungi, and other pathogens may induce sepsis, the role of bacterial infection is best described. An estimated 53% of sepsis cases in the United States are bacterial culture positive, with a relatively even split between gram-positive and gram-negative organisms.</p>
+    <aside class="callout evidence"><p class="callout-title">Community-onset, culture-positive cohort</p><p>A retrospective cohort of 17,430 adult community-onset culture-positive sepsis cases from 104 U.S. hospitals during 2009 to 2015. These percentages are that cohort, not every sepsis admission in the country.</p></aside>
+    <div class="compare">
+      <div>
+        <h4>Gram-positive</h4>
+        <ul>
+          <li>Most prevalent: <i>Staphylococcus aureus</i>, <i>Streptococcus</i> spp., and <i>Enterococcus</i> spp.</li>
+          <li>13.6% were antibiotic-resistant, including methicillin-resistant <i>S. aureus</i> (MRSA) and vancomycin-resistant enterococci (VRE).</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Gram-negative</h4>
+        <ul>
+          <li>Most frequent: <i>Escherichia coli</i>, <i>Klebsiella</i> spp., and <i>Pseudomonas aeruginosa</i>.</li>
+          <li>13.2% were resistant to ceftriaxone, extended-spectrum β-lactams, or carbapenems.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 id="sites">Primary site and where bacteria were isolated</h3>
+    <p>The most frequently reported anatomic site of primary infection was the urinary tract (48.9%), followed by the respiratory tract (32.9%), an intraabdominal site (13.6%), and skin or soft tissue (10.3%). Bacteria were most frequently isolated from urine (52.1%), blood (40.0%), and the respiratory tract (16.7%).</p>
+    <div class="hbars" aria-label="Primary site of infection in the cohort">
+      <div class="hbar"><span class="lab">Urinary tract</span><span class="track"><span class="fill" style="--v:48.9%"></span><span class="val">48.9%</span></span></div>
+      <div class="hbar"><span class="lab">Respiratory tract</span><span class="track"><span class="fill" style="--v:32.9%"></span><span class="val">32.9%</span></span></div>
+      <div class="hbar"><span class="lab">Intraabdominal</span><span class="track"><span class="fill" style="--v:13.6%"></span><span class="val">13.6%</span></span></div>
+      <div class="hbar"><span class="lab">Skin or soft tissue</span><span class="track"><span class="fill" style="--v:10.3%"></span><span class="val">10.3%</span></span></div>
+    </div>
+    <div class="hbars" aria-label="Site of bacterial isolation">
+      <div class="hbar"><span class="lab">Urine</span><span class="track"><span class="fill" style="--v:52.1%"></span><span class="val">52.1%</span></span></div>
+      <div class="hbar"><span class="lab">Blood</span><span class="track"><span class="fill" style="--v:40%"></span><span class="val">40.0%</span></span></div>
+      <div class="hbar"><span class="lab">Respiratory tract</span><span class="track"><span class="fill" style="--v:16.7%"></span><span class="val">16.7%</span></span></div>
+    </div>
+    <p>Patients with hospital-onset sepsis differ from community-onset sepsis patients in that they more often have comorbidities and experience intraabdominal infections and bacteremia with <i>Enterococcus</i>, <i>Candida</i>, and <i>Pseudomonas</i>. Patients with hospital-onset sepsis also experience higher intensive care unit (ICU) admission rates, longer hospital length of stay, and increased mortality.</p>
+    <aside class="callout pearl"><p class="callout-title">Clinical pearl</p><p>Hospital onset is a clock time, after 48 h, not “any culture drawn in an ICU.” The organisms that show up more often are <i>Enterococcus</i>, <i>Candida</i>, and <i>Pseudomonas</i>, often with intraabdominal infection and bacteremia, and the stay is longer and more often fatal.</p></aside>
+    <div class="reveal" data-q="In the 17,430-patient community-onset culture-positive cohort, which anatomic site was the most common primary infection, and from which specimen were bacteria most often isolated?">
+      <p>The urinary tract was the most frequent primary site at 48.9%, then the respiratory tract 32.9%, an intraabdominal site 13.6%, and skin or soft tissue 10.3%. Bacteria were most often isolated from urine (52.1%), then blood (40.0%), then the respiratory tract (16.7%). The 13.6% antibiotic-resistant share among the leading gram-positive isolates is a different 13.6% from the intraabdominal site share.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="risk" data-toc="Risk and prognosis">
+    <h2>RISK AND PROGNOSTIC FACTORS</h2>
+    <p>Death rises steeply with age and is higher in men at every band. A score that sorts populations still does not tell one family how this patient will do.</p>
+    <p>U.S. Centers for Disease Control and Prevention (CDC) data from 2021 show that sepsis mortality increases with age and is higher among men than women in all age groups: 232.7 versus 173.0 (65–74 years), 477.3 versus 349.8 (75–84 years), and 1037.8 versus 755.5 (≥85 years) deaths per 100,000 population, respectively.</p>
+    <div class="table-block">
+      <p class="table-cap"><span class="t-label">CDC 2021</span><span class="t-title">Sepsis deaths per 100,000 population, men versus women</span></p>
+      <table class="data">
+        <thead>
+          <tr><th scope="col">Age</th><th scope="col">Men</th><th scope="col">Women</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">65–74 years</th><td>232.7</td><td>173.0</td></tr>
+          <tr><th scope="row">75–84 years</th><td>477.3</td><td>349.8</td></tr>
+          <tr><th scope="row">≥85 years</th><td>1037.8</td><td>755.5</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">The first number in each book pair is the men’s rate. These are population death rates, not case-fatality percentages.</p>
+    </div>
+    <p>Preexisting medical conditions including diabetes and obesity; neurologic, respiratory, or cardiac conditions; renal or hepatic insufficiency; and cancer or other immunosuppressing conditions increase sepsis mortality risk. Recent hospital admission for any reason has also been associated with threefold increased risk of developing sepsis in the following 90 days.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>“Threefold” here is the risk of developing sepsis in the next 90 days after any hospitalization, not a threefold increase in mortality once sepsis is already present. The comorbidity list is what raises mortality risk.</p></aside>
+
+    <h3 id="sofa">SOFA, phenotypes, and endotypes</h3>
+    <p>Multiple composite illness severity scoring systems have been applied to hospitalized septic patients to predict outcome or to guide stratification or post-hoc analyses in clinical trials or observational studies of sepsis. For example, the Sequential Organ Failure Assessment (SOFA) score quantifies dysfunction in six organ systems. Elevated SOFA scores are associated with increased sepsis mortality at the population level but cannot accurately predict outcomes of individual patients.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Neurologic</span><h4>Glasgow Coma Scale</h4><p>The neurologic item uses the Glasgow Coma Scale score.</p></div>
+      <div class="card"><span class="tag">Cardiovascular</span><h4>Mean arterial pressure or vasopressors</h4><p>Mean arterial blood pressure, or use of vasoactive agents.</p></div>
+      <div class="card"><span class="tag">Respiratory</span><h4>Pao<sub>2</sub>/Fio<sub>2</sub> or a ventilator</h4><p>The ratio of arterial blood partial pressure of oxygen (Pao<sub>2</sub>) to fraction of inspired oxygen (Fio<sub>2</sub>), or use of mechanical ventilation.</p></div>
+      <div class="card"><span class="tag">Hepatic</span><h4>Bilirubin</h4><p>Serum bilirubin levels.</p></div>
+      <div class="card"><span class="tag">Renal</span><h4>Creatinine</h4><p>Serum creatinine levels.</p></div>
+      <div class="card"><span class="tag">Coagulation</span><h4>Platelets</h4><p>Blood platelet levels.</p></div>
+    </div>
+    <p>Improved stratification of sepsis patients based on clinical “phenotype,” determined by clustering of clinical variables using machine learning tools to better predict outcome, has been proposed. In a retrospective analysis of &gt;45,000 patients who met Sepsis-3 criteria, statistical, machine learning, and simulation tools were applied to clinical data obtained within 6 h of emergency room presentation to identify α, β, γ, and δ phenotypes, with associated 2%, 5%, 15%, and 32% mortality rates, respectively.</p>
+    <p>Beyond using immediately available clinical data to identify sepsis phenotypes, integration of transcriptional and proteomic data to define sepsis “endotypes” has also been attempted. While these approaches hold promise to guide improved clinical trial design and patient care, additional research is needed to contextualize and operationalize them across patients and pathogens.</p>
+    <div class="reveal" data-q="A SOFA score on admission is high. What can you tell the family, and which phenotype carried the 32% mortality?">
+      <p>Elevated SOFA scores are associated with increased sepsis mortality at the population level, but the score cannot accurately predict this patient’s outcome. The six items are Glasgow Coma Scale, mean arterial blood pressure or vasoactive agents, Pao<sub>2</sub>/Fio<sub>2</sub> or mechanical ventilation, serum bilirubin, serum creatinine, and platelets. Among the phenotypes from data within 6 h of emergency presentation, δ had 32% mortality, γ 15%, β 5%, and α 2%. They are not an operational bedside score.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis">
+    <h2>PATHOGENESIS</h2>
+    <p>The host-pathogen interaction is heterogeneous. A working sequence still repeats: recognition, an unbalanced systemic response, a leaky clotted microcirculation, and cells that fail even when oxygen arrives.</p>
+    <p>Heterogeneity comes from patient demographic and clinical factors and from pathogen type and virulence, so the pathophysiology and molecular pathogenesis vary across hosts and pathogens. The framework below is the set of commonalities. During local infection, a prototypical physiologic response is pathogen recognition followed by balanced inflammatory, anti-inflammatory, and repair responses, with pathogen clearance and minimal disruption of systemic homeostasis. During sepsis, pathogen components and exuberant cellular and soluble immune responses contribute to systemic illness and end-organ injury and dysfunction (<a href="#fig-315-2">Fig. 315-2</a>). Pathogen components and host responses may also impair or delay adaptive immunity and tissue repair.</p>
+    <div class="compare">
+      <div>
+        <h4>Local infection</h4>
+        <ul>
+          <li>Recognition, then balanced inflammatory, anti-inflammatory, and repair responses.</li>
+          <li>Pathogen clearance with minimal disruption of systemic homeostasis.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sepsis</h4>
+        <ul>
+          <li>Pathogen components plus exuberant cellular and soluble responses become systemic.</li>
+          <li>End-organ injury. Adaptive immunity and tissue repair may be impaired or delayed.</li>
+        </ul>
+      </div>
+    </div>
+    <p>Pathologic responses are mediated by myeloid lineage cells (neutrophils, monocytes, macrophages, and dendritic cells), lymphoid lineage cells (natural killer [NK] cells and lymphocytes), parenchymal cells (endothelial and epithelial cells), and soluble mediators (cytokines, chemokines, nitric oxide, histamine, prostaglandin, and bradykinin). Activated leukocytes adhere to endothelium, migrate into tissue, and perform end-effector functions, including reactive oxygen species (ROS) generation, that contribute to tissue injury. Activation of endothelial cells, platelets, the clotting cascade, and the complement system contributes to a prothrombotic state. When platelets and clotting factors are consumed, hemorrhage risk increases.</p>
+    <p>The pathophysiologic picture is systemic vasodilation, capillary leakage with interstitial fluid accumulation, and microvascular thrombosis. Together those impair oxygen delivery, uptake, and utilization, and they drive cellular injury and end-organ dysfunction.</p>
+
+    <figure class="fig" id="fig-315-2">
+      <img src="../assets/img/ch315/fig315-2.png" alt="Schematic of a blood vessel, interstitium, and tissue divided into panels A through H. Labels show pathogens and phagocytosis; PAMPs, DAMPs, cytokines, and chemokines on monocyte and neutrophil pattern-recognition receptors; clotting with tissue factor, fibrin, von Willebrand factor, antithrombin, and PAI-1; complement with C3a, C5a, and the membrane attack complex; adhesion molecules, glycocalyx loss, and VE-cadherin; NETs, platelet thrombi, nitric oxide vasodilation, edema, and reduced oxygen diffusion; neutrophil reactive oxygen species, M1 macrophages, exhausted lymphocytes, and mitochondrial dysfunction." width="1402" height="1550">
+      <figcaption><b>Figure 315-2</b> Sepsis pathogenesis. (A) Invading pathogens and tissue-resident and recruited leukocyte responses induce localized cell damage. (B) Systemic damage is mediated by pathogen-associated molecular patterns (PAMPs), damage-associated molecular patterns (DAMPs), cytokines, and chemokines that activate pattern recognition receptors (PRRs) on circulating monocytes and neutrophils. (C) Increasing tissue factor (TF) on endothelium and leukocytes triggers the clotting cascade and fibrin generation. Adherent neutrophils release extracellular traps (NETs) and microthrombi form, composed of leukocytes, fibrin, and platelet aggregates, bound together by von Willebrand factor (vWF). Antithrombin levels are decreased, promoting clot formation, and plasminogen activator inhibitor-1 (PAI-1) levels are increased, impairing clot breakdown. (D) Complement activation generates C3a and C5a, which activate platelets and myeloid cells. The C5b-9 membrane attack complex (MAC) promotes endothelial injury. (E) Activated and injured endothelium increase intercellular adhesion molecules (ICAMs) and vascular cell adhesion molecule (VCAM)-1 expression, glycocalyx breakdown, apoptosis, and loss of intercellular vascular endothelial (VE)-cadherin and tight junctions contributing to interstitial edema, decreased oxygen diffusion, and leukocyte migration. (F) Activated neutrophils degranulate and release reactive oxygen species (ROS) and NETs, and monocytes differentiate into proinflammatory (M1) macrophages, contributing to cellular injury and dysfunction. Activated myeloid cells also suppress lymphocyte function, through exhaustion, apoptosis, and decreased proliferation. (G) Arterial vasodilation, partially mediated by excess nitric oxide, contributes to tissue hypoperfusion and ischemia. (H) With or without adequate oxygen delivery, cellular mitochondrial and metabolic functions are disrupted during sepsis.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read A through H as one sequence, not eight separate diseases. A is local damage. B is the systemic signal (PAMPs, DAMPs, cytokines, chemokines on PRRs). C and D build microthrombi and complement injury. E is the leak (ICAMs, VCAM-1, glycocalyx, VE-cadherin). F is neutrophil and M1 injury plus lymphocyte suppression. G is nitric oxide vasodilation. H is mitochondrial failure with or without enough oxygen. The same words return in the sections below.</p></aside>
+    </figure>
+
+    <div class="widget" id="w-path">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Pathogenesis panels A–H</h4></div>
+      <div class="w-body">
+        <p class="w-note">Each letter is the matching panel of Figure 315-2. The wave only marks which panel is open. Alarm color on C, G, and H means clot, vasodilation, or mitochondrial failure, and the sentence says which.</p>
+      </div>
+    </div>
+    <p class="channel-pip" style="--pip: var(--trace)"><i></i> Path channel: panel letter from Figure 315-2</p>
+    <p class="channel-pip" style="--pip: var(--alarm)"><i></i> Alarm on C, G, or H: microthrombi, nitric oxide vasodilation, or mitochondrial failure</p>
+
+    <div class="reveal" data-q="Local infection can clear a pathogen without systemic collapse. What does the chapter say is different once the illness is sepsis?">
+      <p>Pathogen components and exuberant cellular and soluble immune responses become a systemic illness and cause end-organ injury. The same components and responses may impair or delay adaptive immunity and tissue repair. The balanced inflammatory, anti-inflammatory, and repair response of local infection, with minimal disruption of homeostasis, is no longer the picture. Vasodilation, capillary leak, and microvascular thrombosis then impair oxygen delivery, uptake, and utilization. Consumed platelets and clotting factors also raise hemorrhage risk.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="triggers" data-toc="Immune triggers">
+    <h2>TRIGGERS OF HOST IMMUNE RESPONSES</h2>
+    <p>The same receptors fire for molecules on the microbe and for debris from the host’s own damaged cells. That is why sterile injury and infection can look alike downstream.</p>
+    <p>Host responses are initiated by pathogen components termed <dfn data-tip="Pathogen-associated molecular patterns: microbial molecules such as LPS, cell-wall pieces, and pathogen nucleic acids.">pathogen-associated molecular patterns (PAMPs)</dfn> and propagated by host factors termed <dfn data-tip="Damage-associated molecular patterns: host molecules released from injured cells, including histones, high mobility group box 1 proteins, S100 proteins, oxidized phospholipids, DNA, and ATP.">damage-associated molecular patterns (DAMPs)</dfn>. PAMPs and DAMPs interact with innate and adaptive immune cells and parenchymal cells early in sepsis and amplify the response.</p>
+    <div class="compare">
+      <div>
+        <h4>PAMPs, from the pathogen</h4>
+        <ul>
+          <li>Bacterial lipopolysaccharide (LPS) or other bacterial cell-wall or membrane components.</li>
+          <li>Pathogen nucleic acids, including single- or double-stranded RNA.</li>
+          <li>Other pathogen-related molecules.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>DAMPs, from injured cells</h4>
+        <ul>
+          <li>Proteins, lipids, nucleic acids, and other released components.</li>
+          <li>Histones, high mobility group box 1 proteins, S100 proteins, oxidized phospholipids, double-stranded DNA, and adenosine triphosphate.</li>
+        </ul>
+      </div>
+    </div>
+    <p>PAMPs and DAMPs are recognized by extra- or intracellular receptors, termed pattern recognition receptors (PRRs). Recognition by those receptors on innate immune cells such as neutrophils, monocytes, and macrophages activates inflammatory pathways, triggers release of proinflammatory cytokines and chemokines, and increases surface expression of vascular adhesion molecules.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">TLR</span><h4>Toll-like receptors</h4><p>10 have been described in humans.</p></div>
+      <div class="card"><span class="tag">CLR</span><h4>C-type lectin receptors</h4><p>Implicated in sepsis signaling with the other PRR families.</p></div>
+      <div class="card"><span class="tag">RAGE</span><h4>Advanced glycation end products</h4><p>Receptors for advanced glycation end products.</p></div>
+      <div class="card"><span class="tag">RIG-I</span><h4>RIG-I-like receptors</h4><p>Retinoic acid–inducible gene-I-like receptors.</p></div>
+      <div class="card"><span class="tag">NOD</span><h4>NOD-like receptors</h4><p>Nucleotide-binding oligomerization domain-like receptors.</p></div>
+    </div>
+    <div class="reveal" data-q="A crush injury with no bacteria and a gram-negative bacteremia can light up the same receptors. What are the two ligand families, and which receptor family has 10 members in humans?">
+      <p>PAMPs come from the pathogen (LPS and other wall or membrane components, pathogen nucleic acids including single- or double-stranded RNA, and other pathogen-related molecules). DAMPs come from injured cells (histones, high mobility group box 1 proteins, S100 proteins, oxidized phospholipids, double-stranded DNA, and ATP). Both bind PRRs. Toll-like receptors, of which 10 have been described in humans, are one PRR family, along with C-type lectin receptors, RAGE, RIG-I-like receptors, and NOD-like receptors.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="myeloid" data-toc="Myeloid responses">
+    <h2>MYELOID RESPONSES</h2>
+    <p>Neutrophils and monocytes are the early defense and, in the same steps, the early injury. A subset of them later turns lymphocytes off.</p>
+
+    <h3 id="neutrophils">Neutrophils and NETs</h3>
+    <p>Neutrophils, monocytes, and macrophages provide early innate defense against invading pathogens but also promote inflammation and cellular injury and, in some cases, limit adaptive immunity. Differentiated mature neutrophils are the most abundant circulating leukocytes in healthy individuals.</p>
+    <ol class="steps">
+      <li><b>Stick</b>On activation during sepsis, neutrophils upregulate surface adhesion molecule expression (for example CD11b) to bind endothelium.</li>
+      <li><b>Cast NETs in the vessel</b>Within the microvasculature, neutrophils release neutrophil extracellular traps, web-like structures of DNA decorated with antimicrobial proteins such as cathepsin-G, myeloperoxidase, and neutrophil elastase, to limit dissemination of invading pathogens. The traps also interact with activated platelets, endothelial cells, and fibrin to form microvascular thromboses.</li>
+      <li><b>Enter the tissue</b>Migrated neutrophils use phagocytosis, degranulation, ROS generation, NET formation, and proinflammatory cytokine and chemokine release. Granule components degrade extracellular matrix, while ROS oxidize proteins and lipids and contribute to cellular injury and dysfunction. Soluble inflammatory mediators further recruit immune cells to sites of infection and worsen inflammation and injury.</li>
+      <li><b>Emergency granulopoiesis</b>Mediators such as interleukin (IL) 6, granulocyte-macrophage colony-stimulating factor, and granulocyte colony-stimulating factor trigger release of immature neutrophils from the bone marrow. That process, emergency granulopoiesis, is associated with poor outcomes in septic patients.</li>
+    </ol>
+
+    <h3 id="monocytes">Monocytes, macrophages, and suppressor cells</h3>
+    <p>Monocytes circulate in healthy individuals for up to 7 days after release from the bone marrow. Three main populations are defined by CD14 and CD16 surface expression. Classical monocytes account for 85% of circulating monocytes in healthy individuals but rapidly migrate into infected tissues during sepsis, which causes transient monocytopenia and raises the proportion of circulating nonclassical and intermediate monocytes. Nonclassical monocytes are more terminally differentiated blood-resident monocytes thought to patrol the endothelium during sepsis.</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Classical</div><div class="back">CD14+, CD16–. About 85% of circulating monocytes in health. They leave the blood for infected tissue.</div></div>
+      <div class="flip"><div class="front">Intermediate</div><div class="back">CD14+, CD16+. Their share of the circulating pool rises when classical monocytes have left.</div></div>
+      <div class="flip"><div class="front">Nonclassical</div><div class="back">CD14<sup>low</sup>CD16+. Terminally differentiated. Thought to patrol the endothelium during sepsis.</div></div>
+    </div>
+    <p>Monocytes that migrate into tissues are exposed to PAMPs, DAMPs, cytokines, and other mediators, which stimulates them to differentiate into dendritic cells or macrophages. Dendritic cells are phenotypically and transcriptionally diverse professional antigen-presenting cells with a broad PRR and cytokine secretion repertoire. They contribute to pathogen clearance and inflammation and bridge innate and adaptive immunity through antigen presentation and lymphocyte activation.</p>
+    <p>Macrophages that originate from bone marrow–derived monocytes are distinct from tissue-resident macrophages, which derive from embryonic progenitors. Depending on conditions in the tissue, bone marrow–derived monocytes polarize to proinflammatory (M1) or anti-inflammatory, reparative (M2) macrophages.</p>
+    <div class="compare">
+      <div>
+        <h4>M1, proinflammatory</h4>
+        <ul>
+          <li>Phagocytosis, extracellular trap formation, ROS, and inflammatory cytokines, for example IL-1β, IL-6, and tumor necrosis factor (TNF)-α.</li>
+          <li>The same effector functions contribute to tissue injury.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>M2, reparative</h4>
+        <ul>
+          <li>Anti-inflammatory and reparative polarization, when the tissue environment drives it.</li>
+          <li>Not the population the chapter credits with the early tissue injury.</li>
+        </ul>
+      </div>
+    </div>
+    <p>Macrophages also process and present antigens on surface major histocompatibility complex (MHC) II molecules, required for antigen-specific effector and memory B- and T-cell responses. Pathogens can break that link by downregulating MHC surface expression or by interrupting antigen processing or presentation with pathogen proteins and other components.</p>
+    <p>While myeloid cells typically drive inflammation, a subset of pathologically activated myeloid cells in tissues, termed myeloid-derived suppressor cells, functionally suppress NK-cell, T-cell, and B-cell function and contribute to immunosuppression.</p>
+    <div class="reveal" data-q="NETs are built to trap bacteria. How do they injure the microcirculation, and which mediators pull immature neutrophils out of the marrow?">
+      <p>NETs are DNA webs carrying cathepsin-G, myeloperoxidase, and neutrophil elastase. In the microvasculature they limit dissemination, then interact with activated platelets, endothelium, and fibrin to form microvascular thromboses. Granule contents degrade matrix and ROS oxidize proteins and lipids. IL-6, granulocyte-macrophage colony-stimulating factor, and granulocyte colony-stimulating factor trigger emergency granulopoiesis. Release of those immature neutrophils is associated with poor outcomes.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="lymphoid" data-toc="Lymphoid responses">
+    <h2>LYMPHOID RESPONSES</h2>
+    <p>Lymphocytes clear the current pathogen and, when they die or exhaust, leave the survivor open to the next infection.</p>
+
+    <h3 id="nk-cells">NK cells do both jobs</h3>
+    <p>NK cells are a heterogenous group of innate lymphocytes. They migrate to sites of infection, contribute to pathogen clearance, and mediate inflammatory responses. Activating and inhibitory surface receptors modulate their activity. NK-cell PRRs recognize PAMPs including LPS, peptidoglycan, and double-stranded RNA. NK-cell cytokine receptors recognize inflammatory cytokines including type 1 interferons (IFN) and IL-12.</p>
+    <div class="compare">
+      <div>
+        <h4>Proinflammatory NK output</h4>
+        <ul>
+          <li>IFN-γ and IL-32 activate myeloid cells in a positive feedback loop.</li>
+          <li>Direct killing of infected cells that have downregulated MHC class I, through perforin and granzyme.</li>
+          <li>In human sepsis, circulating NK cells with increased CD69 (activation) and higher plasma IFN-γ and granzyme A and B support this role.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anti-inflammatory NK output</h4>
+        <ul>
+          <li>NK cells also release IL-10, which suppresses myeloid cell–mediated inflammatory responses.</li>
+          <li>The same cell line is not purely an accelerant.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 id="b-and-t">B cells and T cells</h3>
+    <p>B- and T-cell responses are essential for recognizing and clearing pathogens. B cells produce antibodies against foreign antigens and form antigen-specific memory cells. CD8+ T cells lyse infected cells that present foreign antigens with MHC surface molecules and form memory cells. CD4+ (T<sub>H</sub>1) cells activate CD8+ T cells and support memory T-cell formation. CD4+ (T<sub>H</sub>2) cells contribute to B-cell class switching. CD4+ (T<sub>H</sub>17) cells protect against extracellular fungal and bacterial infections.</p>
+    <p>B- and T-cell dysfunction impairs adaptive immunity and predisposes survivors to subsequent infections. Contributing factors are death of lymphocytes in the circulation and in tissue, cellular exhaustion, decreased proliferation, and apoptosis-refractory regulatory T cells, all of which can inhibit inflammatory responses. Functional T-cell exhaustion means impaired cytokine production and diminished cytotoxic activity. Exhausted B cells show diminished antibody production.</p>
+    <div class="reveal" data-q="NK cells both inflame and dampen. Which mediators show each role, and what does T-cell exhaustion look like functionally?">
+      <p>Proinflammatory: IFN-γ and IL-32 activate myeloid cells, and perforin plus granzyme kill cells that have downregulated MHC class I. Human studies show CD69-high circulating NK cells and higher plasma IFN-γ and granzyme A and B. Anti-inflammatory: IL-10 suppresses myeloid inflammation. NK cells see LPS, peptidoglycan, and double-stranded RNA, and they respond to type 1 interferons and IL-12. Exhausted T cells produce fewer cytokines and kill less. Exhausted B cells make less antibody. Apoptosis-refractory regulatory T cells can inhibit inflammatory responses, and lymphocyte death plus decreased proliferation leave survivors prone to later infection.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="endothelial" data-toc="Endothelium">
+    <h2>ENDOTHELIAL ACTIVATION</h2>
+    <p>The vessel wall stops being a selective barrier and becomes adhesive, procoagulant, leaky, and vasodilated. Tissue hypoxia follows even when the feeding artery is open.</p>
+    <p>During homeostasis, endothelial cells line blood vessels and regulate vascular tone and the exchange of cells, fluid, and molecules between blood and tissue. The endothelial glycocalyx, a network of proteoglycans, glycoproteins, glycolipids, glycosaminoglycans, and bound plasma proteins, lines the luminal surface and maintains those homeostatic functions.</p>
+    <p>During sepsis, PAMPs and DAMPs activate endothelial cells and change structure and function. Glycocalyx breakdown disrupts blood flow and mediates proadhesive, procoagulant, and proinflammatory properties.</p>
+    <ul>
+      <li>Surface adhesion molecules rise, including intercellular adhesion molecules (ICAMs) and vascular cell adhesion molecule (VCAM)-1, coordinating leukocyte adhesion, rolling, and diapedesis.</li>
+      <li>Clotting is promoted by increased tissue factor (TF) expression and platelet adhesion. Fibrinolysis is impaired by increased plasminogen activator inhibitor (PAI)-1 release, among other factors.</li>
+      <li>Activated endothelium produces proinflammatory cytokines, including IL-1β, IL-6, and IFN-α, adding local and systemic inflammation.</li>
+      <li>Beyond glycocalyx breakdown, barrier function fails through endothelial apoptosis and loss of intercellular adherence (vascular endothelial [VE]-cadherin) and tight junctions.</li>
+      <li>Loss of the barrier causes interstitial fluid accumulation, increased interstitial pressure, and tissue hypoperfusion.</li>
+      <li>Altered endothelial nitric oxide (NO) metabolism contributes to systemic vasodilation and cellular injury.</li>
+    </ul>
+    <div class="reveal" data-q="Why can tissue be hypoxic when the artery is still patent?">
+      <p>Glycocalyx breakdown, endothelial apoptosis, and loss of VE-cadherin and tight junctions let fluid into the interstitium, raise interstitial pressure, and lengthen the oxygen diffusion distance. Nitric oxide metabolism changes drive systemic vasodilation. ICAMs and VCAM-1 pull leukocytes across. TF and platelet adhesion promote clot, and PAI-1 impairs fibrinolysis, so the microcirculation obstructs. The artery can be open while the exchange surface has failed.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="coagulopathy" data-toc="Coagulopathy">
+    <h2>COAGULOPATHY</h2>
+    <p>Sepsis builds fibrin-rich microthrombi and then, once factors and platelets are used up, bleeds. Clot formation is accelerated and clot breakdown is slowed at the same time.</p>
+    <p>The coagulation system, composed of plasma proteins, platelets, and the endothelium, normally maintains vascular integrity. During sepsis, PAMPs and DAMPs interact with those components, with innate immune cells, and with complement to promote thrombus formation and impair clot breakdown.</p>
+    <ol class="steps">
+      <li><b>Extrinsic cascade</b>Increased TF on activated leukocytes and endothelium triggers the extrinsic clotting cascade. Thrombin converts fibrinogen to fibrin.</li>
+      <li><b>Platelet capture</b>Endothelial injury exposes von Willebrand factor (vWF) on subendothelial surfaces. vWF binds platelets via glycoprotein Ib receptors. Platelets bind fibrinogen via glycoprotein IIb/IIIa receptors.</li>
+      <li><b>More vWF</b>Activated platelets and endothelium release additional vWF from intracellular stores (Weibel-Palade bodies in endothelial cells). Multimers aggregate platelets at the endothelial surface.</li>
+      <li><b>The mesh</b>Activated monocytes and neutrophils bind those platelet aggregates. Neutrophils release NETs. The result is a meshwork of fibrin-rich microthrombi.</li>
+      <li><b>Brakes fail</b>Antithrombin, tissue factor pathway inhibitor, and activated protein C are impaired. Antifibrinolytic activity rises, including PAI and thrombin-activatable fibrinolysis inhibitor, so clot breakdown is limited.</li>
+      <li><b>Then bleeding</b>When clotting factors and platelets are consumed, spontaneous and provoked hemorrhage can occur.</li>
+    </ol>
+    <p>The complement system, composed of &gt;50 soluble or membrane bound proteins, also contributes to microthrombi. During sepsis all three pathways (classical, alternative, and lectin) become activated. Release of C3a and C5a anaphylatoxins further activates platelets and myeloid cells. Assembly of the membrane attack complex (MAC), composed of C5b-9, promotes endothelial injury.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Thrombosis and hemorrhage are one consumptive sequence, not two unrelated complications. Falling antithrombin, tissue factor pathway inhibitor, and activated protein C, plus rising PAI and thrombin-activatable fibrinolysis inhibitor, favor clot that is not cleared. Consumed platelets and factors then allow bleeding.</p></aside>
+    <div class="reveal" data-q="A patient is forming microvascular clot and then oozing from venipuncture sites. Which platelet receptors bind vWF and fibrinogen, and which anticoagulant molecules are impaired?">
+      <p>vWF binds platelets through glycoprotein Ib. Platelets bind fibrinogen through glycoprotein IIb/IIIa. Extra vWF comes from Weibel-Palade bodies. NETs plus fibrin complete the mesh. Antithrombin, tissue factor pathway inhibitor, and activated protein C are impaired. PAI and thrombin-activatable fibrinolysis inhibitor limit breakdown. All three complement pathways activate. C3a and C5a activate platelets and myeloid cells, and C5b-9 MAC injures endothelium. Hemorrhage follows when factors and platelets are consumed.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="cellular" data-toc="Cellular injury">
+    <h2>CELLULAR INJURY AND DYSFUNCTION</h2>
+    <p>A hallmark of sepsis is multiorgan cellular injury and dysfunction. Organs fail because oxygen does not arrive and because cells cannot use oxygen even when it does.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Pressure</span><h4>Not enough driving pressure</h4><p>Arterial hypotension from systemic vasodilation, myocardial depression, and hypovolemia.</p></div>
+      <div class="card"><span class="tag">Distance</span><h4>A longer path for oxygen</h4><p>Interstitial edema from vascular leakage increases the oxygen diffusion distance.</p></div>
+      <div class="card"><span class="tag">Microcirculation</span><h4>Dysfunction, in part</h4><p>Microcirculatory dysfunction, in part from endothelial activation, injury, and microvascular thrombosis.</p></div>
+    </div>
+    <p>Those three contribute to inadequate oxygen delivery and to cellular injury and dysfunction. Cell death or dysfunction can also come from direct interactions with PAMPs, DAMPs, activated leukocytes, and their mediators: cytokines, chemokines, toxic granules, ROS, and reactive nitrogen species (RNS). The RNS named here are peroxynitrite, nitrogen dioxide, and dinitrogen trioxide. ROS and RNS contribute to protein and lipid oxidation and to DNA damage of proximate cells.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Even with adequate oxygen delivery, mitochondrial and metabolic function is disrupted. That includes ATP generation through glycolysis and oxidative phosphorylation, ion homeostasis (Na<sup>+</sup>, K<sup>+</sup>, and Ca<sup>2+</sup>), and regulation of cell death pathways. This is panel H of <a href="#fig-315-2">Fig. 315-2</a>: failure with or without enough oxygen.</p></aside>
+    <div class="reveal" data-q="Blood pressure is restored and arterial oxygen content looks adequate, but cells are still failing. What does the chapter say is disrupted inside the cell, separate from delivery?">
+      <p>Mitochondrial and metabolic functions fail even when oxygen delivery is adequate: ATP generation through glycolysis and oxidative phosphorylation, homeostasis of Na<sup>+</sup>, K<sup>+</sup>, and Ca<sup>2+</sup>, and regulation of cell death pathways. Delivery itself fails by three routes: hypotension from vasodilation, myocardial depression, and hypovolemia; a longer diffusion distance from edema; and microcirculatory dysfunction, in part from endothelial activation, injury, and microvascular thrombosis. Direct hits from PAMPs, DAMPs, leukocytes, cytokines, chemokines, toxic granules, ROS, and RNS (peroxynitrite, nitrogen dioxide, and dinitrogen trioxide) oxidize proteins and lipids and damage DNA of nearby cells.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Sepsis and Septic Shock">
+      [
+        {"q": "What is the Sepsis-3 definition of sepsis, and of septic shock?", "a": "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection. Septic shock is a subset in which profound circulatory, cellular, and metabolic abnormalities increase mortality beyond sepsis alone."},
+        {"q": "What did Sepsis-3 abandon, and which term did it eliminate?", "a": "It abandoned SIRS criteria because they poorly distinguish sepsis from other noninfectious inflammation, and it eliminated the term severe sepsis. It is the 2016 definition this chapter treats as current."},
+        {"q": "List the four 1992 SIRS criteria.", "a": "Temperature <36°C or >38°C; heart rate >90 beats/min; respiratory rate >20 breaths/min or PaCO2 <32 mmHg; leukocytes <4000/µL or >12,000/µL or >10% bands."},
+        {"q": "How did 1992 define sepsis, severe sepsis, and septic shock?", "a": "Suspected infection plus two or more SIRS criteria was sepsis. Severe sepsis added hypoperfusion or end-organ dysfunction (oliguria, acute mental-status change, or lactic acidosis). Shock was sepsis-induced hypotension (systolic <90 mmHg or a fall ≥40 mmHg from baseline), absent other causes, despite adequate volume."},
+        {"q": "What did Sepsis-2 (2003) change?", "a": "It acknowledged clinical complexity beyond existing SIRS criteria and expanded the clinical and laboratory list used to diagnose sepsis. It is not the current definition in this chapter."},
+        {"q": "What global burden does the chapter print?", "a": "About 48.9 million cases and 11 million deaths a year, one in five of all global deaths, with 85% of those deaths in low- and middle-income countries."},
+        {"q": "What U.S. incidence, mortality, and hospice figure does the chapter print?", "a": "1.7 million cases a year and sepsis in ~6% of adult hospitalizations, stable over time. About 350,000 deaths or discharges to hospice, ~15% overall mortality, and up to 40% mortality in septic shock."},
+        {"q": "What are the two cost figures, and what does each count?", "a": "CMS: an estimated $13.4 billion dollars in 2018 for inpatient hospital plus skilled nursing facility sepsis admissions. A 2010–2016 hospital evaluation: $16,324 per sepsis admission and $38,298 per septic shock admission."},
+        {"q": "How are community-onset and hospital-onset sepsis defined, and how common is each?", "a": "Community onset is about 88%, detected within 48 h of hospitalization. Hospital onset is about 12%, detected after 48 h."},
+        {"q": "How do hospital-onset patients differ?", "a": "They more often have comorbidities, intraabdominal infection, and bacteremia with Enterococcus, Candida, and Pseudomonas, plus higher ICU admission rates, longer stay, and higher mortality."},
+        {"q": "What share of U.S. sepsis is bacterial culture positive, and how do the Gram stains split?", "a": "About 53% are bacterial culture positive, with a relatively even split between gram-positive and gram-negative organisms. Viruses, fungi, and other pathogens may also induce sepsis; bacteria are the best described."},
+        {"q": "Name the leading isolates and resistance shares in the 17,430-patient cohort.", "a": "Gram-positive: S. aureus, Streptococcus spp., Enterococcus spp., of which 13.6% were resistant, including MRSA and VRE. Gram-negative: E. coli, Klebsiella spp., P. aeruginosa, of which 13.2% were resistant to ceftriaxone, extended-spectrum β-lactams, or carbapenems. The cohort was 104 U.S. hospitals, 2009 to 2015, adult community-onset culture-positive sepsis."},
+        {"q": "Primary sites and isolation sites in that cohort?", "a": "Primary site: urinary tract 48.9%, respiratory tract 32.9%, intraabdominal 13.6%, skin or soft tissue 10.3%. Isolation: urine 52.1%, blood 40.0%, respiratory tract 16.7%."},
+        {"q": "CDC 2021 sepsis mortality by age and sex?", "a": "Higher in men, and rising with age, as deaths per 100,000: 65–74 years, 232.7 vs 173.0; 75–84, 477.3 vs 349.8; ≥85, 1037.8 vs 755.5."},
+        {"q": "Which conditions raise sepsis mortality, and what does a recent admission do?", "a": "Diabetes and obesity; neurologic, respiratory, or cardiac conditions; renal or hepatic insufficiency; and cancer or other immunosuppression raise mortality. Any recent hospitalization is associated with a threefold higher risk of developing sepsis in the next 90 days."},
+        {"q": "What does SOFA include, and what can it not do?", "a": "Six systems: Glasgow Coma Scale; mean arterial blood pressure or vasoactive agents; Pao2/Fio2 or mechanical ventilation; serum bilirubin; serum creatinine; platelets. Higher scores associate with mortality in populations but cannot accurately predict an individual patient."},
+        {"q": "What mortality did the α, β, γ, and δ phenotypes carry?", "a": "In >45,000 patients who met Sepsis-3 criteria, data within 6 h of emergency presentation clustered into α, β, γ, and δ phenotypes with 2%, 5%, 15%, and 32% mortality. Endotypes from transcriptional and proteomic data are also not ready to operationalize."},
+        {"q": "Give examples of PAMPs and of DAMPs.", "a": "PAMPs: LPS and other bacterial wall or membrane components, pathogen nucleic acids including single- or double-stranded RNA, and other pathogen-related molecules. DAMPs: histones, high mobility group box 1 proteins, S100 proteins, oxidized phospholipids, double-stranded DNA, and ATP."},
+        {"q": "Which PRR families does the chapter name, and how many TLRs are described in humans?", "a": "Toll-like receptors (10 in humans), C-type lectin receptors, receptors for advanced glycation end products (RAGE), retinoic acid–inducible gene-I-like receptors (RIG-I), and nucleotide-binding oligomerization domain-like (NOD) receptors."},
+        {"q": "What is in a NET, and what is emergency granulopoiesis?", "a": "NETs are DNA webs with cathepsin-G, myeloperoxidase, and neutrophil elastase. They limit dissemination and form microvascular thrombi with platelets, endothelium, and fibrin. IL-6, GM-CSF, and G-CSF release immature neutrophils from marrow, a process associated with poor outcomes."},
+        {"q": "Name the three monocyte populations and the 85% fact.", "a": "Classical CD14+ CD16− are about 85% in health and leave for infected tissue, causing transient monocytopenia. Intermediate are CD14+ CD16+. Nonclassical CD14low CD16+ are thought to patrol endothelium. Monocytes can circulate up to 7 days, then become dendritic cells or macrophages."},
+        {"q": "How do M1 macrophages both help and harm, and what do myeloid-derived suppressor cells do?", "a": "M1 cells clear pathogens by phagocytosis, extracellular traps, ROS, and IL-1β, IL-6, and TNF-α, and those same functions injure tissue. M2 cells are anti-inflammatory and reparative. Myeloid-derived suppressor cells suppress NK, T, and B cells. Pathogens can also downregulate MHC II or interrupt antigen presentation."},
+        {"q": "How do NK cells both promote and suppress inflammation?", "a": "They release IFN-γ and IL-32, which activate myeloid cells, and they kill MHC class I–low cells with perforin and granzyme. They also release IL-10, which suppresses myeloid inflammation. Triggers include LPS, peptidoglycan, double-stranded RNA, type 1 interferons, and IL-12. CD69 and granzyme A and B mark the proinflammatory side in human studies."},
+        {"q": "What do the CD4 subsets do, and how does adaptive immunity fail in sepsis?", "a": "TH1 cells activate CD8+ T cells and support memory. TH2 cells help B-cell class switching. TH17 cells protect against extracellular fungi and bacteria. Failure includes lymphocyte death, exhaustion, decreased proliferation, and apoptosis-refractory regulatory T cells. Exhausted T cells make fewer cytokines and kill less. Exhausted B cells make less antibody. Survivors are predisposed to later infection."},
+        {"q": "What does endothelial activation do to barrier, clot, and tone?", "a": "Glycocalyx breakdown; more ICAMs and VCAM-1 (adhesion, rolling, diapedesis); more TF and platelet adhesion; more PAI-1; cytokines IL-1β, IL-6, and IFN-α; apoptosis and loss of VE-cadherin and tight junctions, causing edema, higher interstitial pressure, and hypoperfusion; altered nitric oxide causing vasodilation and cell injury."},
+        {"q": "Why can sepsis both clot the microcirculation and then bleed?", "a": "TF drives thrombin to convert fibrinogen to fibrin. vWF binds glycoprotein Ib; fibrinogen binds glycoprotein IIb/IIIa. NETs complete fibrin-rich microthrombi. Antithrombin, tissue factor pathway inhibitor, and activated protein C are impaired. PAI and thrombin-activatable fibrinolysis inhibitor limit breakdown. All three complement pathways activate; C5b-9 injures endothelium. Consumed factors and platelets allow spontaneous or provoked hemorrhage."},
+        {"q": "Cells fail even after oxygen delivery is restored. What is disrupted?", "a": "Mitochondrial ATP generation by glycolysis and oxidative phosphorylation, Na+, K+, and Ca2+ homeostasis, and regulation of cell death. Separate delivery failures are hypotension (vasodilation, myocardial depression, hypovolemia), edema increasing diffusion distance, and microvascular thrombosis. ROS and RNS (peroxynitrite, nitrogen dioxide, dinitrogen trioxide) oxidize proteins and lipids and damage DNA."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Sepsis and Septic Shock">
+      [
+        {"q": "A 68-year-old with suspected pyelonephritis has temperature 38.6°C, heart rate 108, respiratory rate 18, leukocytes 9,000/µL, normal lactate, and normal mentation. Blood pressure is 118/70 before any fluid. By the 1992 consensus definition, what is this?", "options": ["Septic shock", "Severe sepsis", "Sepsis", "Not sepsis, because all four SIRS criteria are required"], "answer": 2, "explain": "Two SIRS criteria (temperature >38°C and heart rate >90) plus suspected infection was 1992 sepsis. Severe sepsis needed hypoperfusion or organ dysfunction such as oliguria, an acute mental-status change, or lactic acidosis, which is not described. Shock needed sepsis-induced hypotension (systolic <90 mmHg or a ≥40 mmHg fall) despite adequate volume. Two criteria are enough; all four are not required. Sepsis-3 would not make this call from SIRS alone."},
+        {"q": "Which statement matches Sepsis-3 (2016), the definition this chapter calls current?", "options": ["Sepsis is life-threatening organ dysfunction from a dysregulated host response, and the term severe sepsis was dropped", "Sepsis remains two or more SIRS criteria plus suspected infection", "Septic shock is any systolic pressure <90 mmHg during an infection, before fluids", "Sepsis-2 in 2003 is the definition this chapter calls current"], "answer": 0, "explain": "Sepsis-3 abandoned SIRS because of poor specificity against noninfectious inflammation and eliminated severe sepsis. Shock is the subset with profound circulatory, cellular, and metabolic abnormalities that raise mortality above sepsis alone, not a bare pressure cutoff before resuscitation. Sepsis-2 expanded criteria but is not the current definition here."},
+        {"q": "Which burden statement is the one printed in this chapter?", "options": ["Most of the 11 million global sepsis deaths occur in high-income countries", "U.S. septic-shock mortality is about 15%, the same as all hospitalized sepsis", "Uncomplicated sepsis admissions cost about $38,298 in the 2010–2016 evaluation", "About 85% of global sepsis deaths are in low- and middle-income countries, and U.S. septic-shock mortality is up to 40%"], "answer": 3, "explain": "Eleven million deaths are one in five global deaths, and 85% are in low- and middle-income countries. Overall U.S. hospitalized sepsis mortality is about 15%; shock is up to 40%. The $38,298 figure is per septic-shock admission; sepsis admissions were about $16,324. The $13.4 billion dollars CMS figure is the 2018 hospital plus skilled nursing aggregate."},
+        {"q": "Hospital-onset sepsis, compared with community-onset sepsis, is best described as:", "options": ["Detected within 48 hours, mostly urinary, and lower mortality", "Detected after 48 hours, with more comorbidities, intraabdominal infection, and Enterococcus, Candida, and Pseudomonas bacteremia, plus higher mortality", "Defined as any culture drawn in an ICU, regardless of timing", "About 88% of sepsis cases"], "answer": 1, "explain": "About 12% of cases are hospital onset, detected after 48 h. Those patients more often have comorbidities, intraabdominal infections, and bacteremia with Enterococcus, Candida, and Pseudomonas, and they have higher ICU admission rates, longer stay, and higher mortality. The 88% figure is community onset, within 48 h."},
+        {"q": "In the 17,430 adult community-onset culture-positive cases (104 U.S. hospitals, 2009 to 2015), which pairing is correct?", "options": ["The most common primary site was the respiratory tract, and the leading gram-negative isolate was Enterococcus", "13.6% of the gram-negative isolates were resistant to ceftriaxone, extended-spectrum β-lactams, or carbapenems", "The urinary tract was the most frequent primary site (48.9%), and 13.6% of the leading gram-positive isolates were antibiotic-resistant", "Bacteria were isolated from blood more often than from urine"], "answer": 2, "explain": "Primary sites were urinary tract 48.9%, respiratory tract 32.9%, intraabdominal 13.6%, and skin or soft tissue 10.3%. Gram-positive leaders were S. aureus, Streptococcus, and Enterococcus, 13.6% resistant (MRSA, VRE). Gram-negative leaders were E. coli, Klebsiella, and P. aeruginosa, and 13.2%, not 13.6%, were resistant to ceftriaxone, extended-spectrum β-lactams, or carbapenems. Isolation sites were urine 52.1%, blood 40.0%, and respiratory tract 16.7%."},
+        {"q": "SOFA on ICU admission is high. What can you honestly say?", "options": ["At the population level, higher SOFA scores associate with higher sepsis mortality, but this score does not accurately predict this patient’s outcome", "The score uses only blood pressure, so a high value means septic shock", "This chapter’s Sepsis-3 wording requires a SOFA cutoff to diagnose sepsis", "A high score means the α phenotype, which had 32% mortality"], "answer": 0, "explain": "SOFA quantifies six systems: Glasgow Coma Scale, mean arterial pressure or vasopressors, Pao2/Fio2 or ventilation, bilirubin, creatinine, and platelets. The mortality association is population-level, not individual prediction. It is not a blood-pressure-only score, and this chapter’s Sepsis-3 sentence does not require a SOFA cutoff. The 32% mortality was the δ phenotype; α was 2%."},
+        {"q": "Which ligand–receptor statement matches the chapter?", "options": ["DAMPs are bacterial lipopolysaccharide and are recognized only by RIG-I", "Ten C-type lectin receptors have been described in humans, and toll-like receptors are not involved", "PAMPs are histones and high mobility group box 1 proteins released from injured host cells", "PAMPs and DAMPs bind pattern-recognition receptors, including toll-like receptors, of which 10 have been described in humans"], "answer": 3, "explain": "PAMPs are pathogen components (LPS, other wall or membrane pieces, pathogen nucleic acids). DAMPs are host molecules from damaged cells (histones, high mobility group box 1, S100, oxidized phospholipids, double-stranded DNA, ATP). PRRs include toll-like receptors (10 in humans), C-type lectin receptors, RAGE, RIG-I-like receptors, and NOD-like receptors."},
+        {"q": "Neutrophil extracellular traps in sepsis are best described as:", "options": ["Anti-inflammatory lipid mediators that raise antithrombin", "DNA webs bearing cathepsin-G, myeloperoxidase, and neutrophil elastase that help trap pathogens but also form microvascular thrombi with platelets, endothelium, and fibrin", "The same cells as myeloid-derived suppressor cells", "Structures released only by M2 macrophages to repair tissue"], "answer": 1, "explain": "That NET composition and the thrombosis link are the chapter’s. Myeloid-derived suppressor cells are a separate subset that suppresses NK, T, and B cells. M2 macrophages are reparative. Antithrombin falls in sepsis; NETs do not raise it. Emergency granulopoiesis (IL-6, GM-CSF, G-CSF) is a different neutrophil fact and is associated with poor outcomes."},
+        {"q": "Microvascular clot and then oozing from venipuncture sites. Which mechanism pair fits?", "options": ["Antithrombin and activated protein C are increased, so clot cannot form, and PAI is decreased", "Only the lectin complement pathway activates, and the membrane attack complex repairs endothelium", "Tissue-factor-driven fibrin, NETs, and falling antithrombin, tissue factor pathway inhibitor, and activated protein C favor microthrombi, while consumed platelets and factors allow hemorrhage", "Glycoprotein IIb/IIIa binds von Willebrand factor, and glycoprotein Ib binds fibrinogen"], "answer": 2, "explain": "Increased tissue factor starts the extrinsic cascade and thrombin converts fibrinogen to fibrin. von Willebrand factor binds platelets via glycoprotein Ib; fibrinogen binds via glycoprotein IIb/IIIa, the reverse of the swapped option. Antithrombin, tissue factor pathway inhibitor, and activated protein C are impaired; PAI and thrombin-activatable fibrinolysis inhibitor limit breakdown. All three complement pathways activate, and C5b-9 injures endothelium rather than repairing it."},
+        {"q": "Oxygen delivery has been restored, but cells can still fail because:", "options": ["Mitochondrial ATP generation, Na+, K+, and Ca2+ homeostasis, and cell-death regulation are disrupted even when oxygen delivery is adequate", "Sepsis injures cells only when arterial oxygen content is low", "M2 macrophages stop oxidative phosphorylation in every organ as their normal repair program", "The 1992 definition requires ongoing SIRS criteria for any mitochondrial effect"], "answer": 0, "explain": "Panel H and the cellular-injury section state that mitochondrial and metabolic failure occurs with or without adequate oxygen delivery. Delivery failure (vasodilation, myocardial depression, hypovolemia, edema, microthrombi) is a separate path. ROS and RNS (peroxynitrite, nitrogen dioxide, dinitrogen trioxide) still damage nearby cells. M2 cells are described as reparative, not as the cause of the mitochondrial lesion."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

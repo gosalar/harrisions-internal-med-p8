@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 318 · Nervous System Disorders in Critical Care — Harrison’s 22e · Part 8</title>
+<meta name="description" content="How to protect the brain in the ICU: edema, autoregulation, ICP and CPP targets, secondary insults, and the diffuse encephalopathies after arrest, sepsis, sodium shifts, and thiamine deficiency.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch318-s1.js"></script>
+<style>
+#w-na .na-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
+#w-na .na-grid label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14.5px; color: var(--ink); min-width: 0; }
+#w-prognosis fieldset, #w-insults fieldset { border: 1px solid var(--line); border-radius: 10px; margin: 0 0 12px; padding: 8px 10px 10px; min-width: 0; }
+#w-prognosis legend, #w-insults legend { padding: 0 6px; font: 700 12px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+#w-axis .w-stem, #w-icp .w-stem { margin: 0 0 10px; font-weight: 600; color: var(--ink); }
+#w-icp .w-choices, #w-axis .w-choices { flex-direction: column; align-items: stretch; }
+#w-icp .w-choices button, #w-axis .w-choices button { width: 100%; max-width: 100%; white-space: normal; }
+</style>
+</head>
+<body data-ch="318" data-section="ch318-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="318">
+    <p class="eyebrow">Part 8 · Chapter 318 · Page 1 of 2</p>
+    <h1>Nervous System Disorders in Critical Care</h1>
+    <p class="authors">Nervous System Disorders in Critical Care · J. Claude Hemphill, III, Wade S. Smith, S. Andrew Josephson, Daryl R. Gress</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~45 min</span>
+      <span class="chip">5 figures</span>
+      <span class="chip">2 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Life-threatening neurologic illness in the ICU is either a primary hit anywhere on the neuraxis or the brain’s share of a systemic failure, and the work is to stop the second hit. This page is how you separate diffuse from focal causes, hold ICP and CPP to the printed targets, and decide what can still be salvaged after cardiac arrest, a sodium shift, or thiamine deficiency.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Distinguish vasogenic from cytotoxic edema and say why clinically significant edema is usually both.</li>
+    <li>Calculate CPP as MAP minus ICP and apply the targets ICP &lt;20 mmHg and CPP ≥60 mmHg.</li>
+    <li>Separate a diffuse, usually metabolic, encephalopathy from a focal structural lesion and choose the first imaging study.</li>
+    <li>Pick the next ICP treatment from the mechanism, including when dexamethasone is used and when it is avoided.</li>
+    <li>Name the secondary-insult thresholds for systolic pressure, oxygen saturation, fever, and glucose, and why a quiet exam does not clear them.</li>
+    <li>Prognosticate after hypoxic-ischemic injury with more than one sign, and recognize osmotic demyelination and Wernicke’s disease from incomplete pictures.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Neurologic critical care preserves tissue. Encephalopathy means diffuse, global, or multifocal dysfunction, and severe acute encephalopathies share primary plus secondary injury.</li>
+      <li>CPP = MAP − ICP. Hold ICP under 20 mmHg and CPP at or above 60 mmHg. Autoregulation keeps flow fairly constant until the extremes; injury can make flow pressure-dependent throughout.</li>
+      <li>The first question in coma is diffuse versus focal. Prominent focal signs, or coma of unknown cause, go to urgent CT. Antibiotics are not delayed when bacterial meningitis is suspected.</li>
+      <li>Secondary insults are often silent: systolic pressure under 90 mmHg for as little as 10 minutes, saturation under 90%, fever, and glucose not kept under 10.0 mmol/L (180 mg/dL).</li>
+      <li>After cardiac arrest, read the exam, SSEP, EEG, NSE, and imaging together, and give time. Hypothermia, sedatives, and metabolic disturbance confound the signs. Hold a constant temperature between 32 and 37.5°C and avoid fever.</li>
+      <li>Correct severe hyponatremia by no more than 8 mmol/L in 24 h and 15 mmol/L in 48 h. Treat Wernicke’s disease on suspicion: only one-third present with the full triad.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Two injuries">
+    <h2>Any level of the neuraxis</h2>
+    <p>Name where the illness sits, then stop the second injury. The map of places and syndromes is Table 318-1, just below the ischemic cascade.</p>
+    <p>Life-threatening neurologic illness may be caused by a primary disorder affecting any region of the neuraxis or may occur as a consequence of a systemic disorder such as hepatic failure, multisystem organ failure, or cardiac arrest (Table 318-1).</p>
+    <p class="channel-pip" style="--pip: var(--alarm)"><i></i>Secondary injury to prevent: ischemia, hemorrhage, edema, herniation, elevated ICP</p>
+    <p>Neurologic critical care focuses on preservation of neurologic tissue and prevention of secondary brain injury caused by ischemia, hemorrhage, edema, herniation, and elevated intracranial pressure (ICP).</p>
+    <aside class="callout def">
+      <p class="callout-title">Encephalopathy</p>
+      <p>Encephalopathy is a general term describing brain dysfunction that is diffuse, global, or multifocal. Severe acute encephalopathies represent a group of various disorders due to different neurologic or systemic etiologies but that share the common themes of primary and secondary brain injury.</p>
+    </aside>
+    <div class="reveal" data-q="Hepatic failure and a hemispheric hemorrhage are different diseases. What do severe acute encephalopathies still share, and which five processes is neurologic critical care built to prevent?">
+      <p>They share the themes of primary and secondary brain injury, whatever the neurologic or systemic etiology. The work is preservation of neurologic tissue and prevention of secondary injury from ischemia, hemorrhage, edema, herniation, and elevated ICP. Encephalopathy means the dysfunction is diffuse, global, or multifocal.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathophysiology">
+    <h2>PATHOPHYSIOLOGY</h2>
+    <p>Four mechanisms decide whether tissue survives: which edema you are looking at, whether the ischemic cascade is still reversible, whether autoregulation still holds, and how little extra volume the skull will allow.</p>
+    <h3 id="brain-edema">Brain Edema</h3>
+    <p>Swelling, or edema, of brain tissue occurs with many types of brain injury. The two principal types of edema are vasogenic and cytotoxic. Open each before you treat “edema” as one thing.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Vasogenic">
+        <p>Vasogenic edema refers to the influx of fluid and solutes into the brain through an incompetent blood-brain barrier (BBB). In the normal cerebral vasculature, endothelial tight junctions associated with astrocytes create an impermeable barrier (the BBB), through which access into the brain interstitium is dependent upon specific transport mechanisms. The BBB may be compromised in ischemia, trauma, infection, and metabolic derangements, and typically develops rapidly following injury.</p>
+      </div>
+      <div class="tab" data-label="Cytotoxic">
+        <p>Cytotoxic edema results from cellular swelling, membrane breakdown, and ultimately cell death.</p>
+      </div>
+      <div class="tab" data-label="Both, and the harm">
+        <p>Clinically significant brain edema usually represents a combination of vasogenic and cytotoxic components. Edema can lead to increased ICP as well as tissue shifts and brain displacement or herniation from focal processes (Chap. 30). These tissue shifts can cause injury by mechanical distention and compression in addition to the ischemia of impaired perfusion consequent to the elevated ICP.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A metastasis opens the barrier. Hypoxia swells the cell from the inside. Which edema is which, and what do you usually find in a clinically important case?">
+      <p>Vasogenic edema is fluid and solute crossing an incompetent blood-brain barrier. The normal barrier is endothelial tight junctions plus astrocytes; entry otherwise depends on specific transporters. It fails in ischemia, trauma, infection, and metabolic derangements, and it typically fails rapidly. Cytotoxic edema is cellular swelling, membrane breakdown, and cell death. Clinically significant edema is usually both, and either can raise ICP and shift or herniate tissue (Chap. 30), injuring by stretch and compression as well as by ischemia from the high pressure.</p>
+    </div>
+    <h3 id="ischemic-cascade">Ischemic Cascade and Cellular Injury</h3>
+    <p>Substrate failure starts a pathway you can still interrupt in the penumbra. The same pathway ends in necrosis in ischemic stroke, global ischemia, and traumatic brain injury. Walk it in order.</p>
+    <ol class="steps">
+      <li><b>Oxygen and glucose fail</b> When delivery of substrates, principally oxygen and glucose, is inadequate to sustain cellular function, a series of interrelated biochemical reactions known as the ischemic cascade is initiated (see Fig. 437-2).</li>
+      <li><b>Glutamate opens the cell</b> The release of excitatory amino acids, especially glutamate, leads to influx of calcium and sodium ions, which disrupt cellular homeostasis.</li>
+      <li><b>Calcium injures the membrane</b> An increased intracellular calcium concentration may activate proteases and lipases, which then lead to lipid peroxidation and free radical–mediated cell membrane injury.</li>
+      <li><b>Necrosis</b> Cytotoxic edema ensues, and ultimately necrotic cell death and tissue infarction occur. This pathway to irreversible cell death is common to ischemic stroke, global cerebral ischemia, and traumatic brain injury.</li>
+      <li><b>Penumbra can still be saved</b> <dfn data-tip="Ischemic tissue that has not yet undergone irreversible infarction, and may be salvageable if ischemia is reversed.">Penumbra</dfn> refers to areas of ischemic brain tissue that have not yet undergone irreversible infarction, implying that these regions are potentially salvageable if ischemia can be reversed.</li>
+      <li><b>Secondary insults feed the cascade</b> Factors that may exacerbate ischemic brain injury include systemic hypotension and hypoxia, which further reduce substrate delivery to vulnerable brain tissue, and fever, seizures, and hyperglycemia, which can increase cellular metabolism, outstripping compensatory processes. Clinically, these events are known as secondary brain insults because they lead to exacerbation of the primary brain injury. Prevention, identification, and treatment of secondary brain insults are fundamental goals of management.</li>
+    </ol>
+    <aside class="callout pitfall">
+      <p class="callout-title">Apoptosis is a different death</p>
+      <p>An alternative pathway of cellular injury is apoptosis. This process implies programmed cell death, which may occur in the setting of ischemic stroke, global cerebral ischemia, traumatic brain injury, and possibly intracerebral hemorrhage. Apoptotic cell death can be distinguished histologically from the necrotic cell death of ischemia and is mediated through a different set of biochemical pathways; apoptotic cell death occurs without cerebral edema and therefore is often not seen on brain imaging. At present, interventions for prevention and treatment of apoptotic cell death remain less well defined than those for ischemia.</p>
+    </aside>
+    <div class="reveal" data-q="Hypotension, hypoxia, fever, seizures, and hyperglycemia do not start the infarct. Why does the chapter still call preventing them a fundamental goal?">
+      <p>They are secondary brain insults. Hypotension and hypoxia cut oxygen and glucose delivery to vulnerable tissue, including penumbra that has not yet infarcted. Fever, seizures, and hyperglycemia raise metabolism until it outruns compensation. They exacerbate the primary injury even when the exam does not obviously worsen. Apoptosis is a separate, programmed death, often without edema and often invisible on imaging, and its treatments are less defined than those for ischemia.</p>
+    </div>
+    <div class="table-block" id="table-318-1">
+      <p class="table-cap"><span class="t-label">Table 318-1</span><span class="t-title">Neurologic Disorders in Critical Illness</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>LOCALIZATION ALONG NEUROAXIS</th>
+      <th>SYNDROME</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr class="group"><th colspan="2">Central Nervous System</th></tr>
+      <tr>
+      <td rowspan="21">Brain: Cerebral hemispheres</td>
+      <td>Global encephalopathy</td>
+      </tr>
+      <tr><td style="padding-left:1.5em">Delirium</td></tr>
+      <tr><td style="padding-left:1.5em">Sepsis</td></tr>
+      <tr><td style="padding-left:1.5em">Organ failure—hepatic, renal</td></tr>
+      <tr><td style="padding-left:1.5em">Medication related—sedatives, hypnotics, analgesics, H<sub>2</sub> blockers, antihypertensives</td></tr>
+      <tr><td style="padding-left:1.5em">Drug overdose</td></tr>
+      <tr><td style="padding-left:1.5em">Electrolyte disturbance—hyponatremia, hypoglycemia</td></tr>
+      <tr><td style="padding-left:1.5em">Hypotension/hypoperfusion</td></tr>
+      <tr><td style="padding-left:1.5em">Hypoxia</td></tr>
+      <tr><td style="padding-left:1.5em">Meningitis</td></tr>
+      <tr><td style="padding-left:1.5em">Subarachnoid hemorrhage</td></tr>
+      <tr><td style="padding-left:1.5em">Wernicke’s disease</td></tr>
+      <tr><td style="padding-left:1.5em">Seizure—postictal or nonconvulsive status epilepticus</td></tr>
+      <tr><td style="padding-left:1.5em">Hypertensive encephalopathy</td></tr>
+      <tr><td style="padding-left:1.5em">Hypothyroidism—myxedema</td></tr>
+      <tr><td>Focal deficits</td></tr>
+      <tr><td style="padding-left:1.5em">Ischemic stroke</td></tr>
+      <tr><td style="padding-left:1.5em">Tumor</td></tr>
+      <tr><td style="padding-left:1.5em">Abscess, subdural empyema</td></tr>
+      <tr><td style="padding-left:1.5em">Intraparenchymal hemorrhage</td></tr>
+      <tr><td style="padding-left:1.5em">Subdural/epidural hematoma</td></tr>
+      <tr>
+      <td rowspan="4">Brainstem/cerebellum</td>
+      <td>Mass effect and compression</td>
+      </tr>
+      <tr><td>Basilar artery thrombosis</td></tr>
+      <tr><td>Intraparenchymal hemorrhage</td></tr>
+      <tr><td>Central pontine myelinolysis</td></tr>
+      <tr>
+      <td rowspan="7">Spinal cord</td>
+      <td>Mass effect and compression</td>
+      </tr>
+      <tr><td style="padding-left:1.5em">Disk herniation</td></tr>
+      <tr><td style="padding-left:1.5em">Epidural hematoma</td></tr>
+      <tr><td style="padding-left:1.5em">Epidural abscess</td></tr>
+      <tr><td>Ischemia—hypotension/embolic</td></tr>
+      <tr><td>Trauma</td></tr>
+      <tr><td>Myelitis</td></tr>
+      <tr class="group"><th colspan="2">Peripheral Nervous System</th></tr>
+      <tr>
+      <td>Peripheral nerve</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td rowspan="4" style="padding-left:1.5em">Axonal</td>
+      <td>Critical illness polyneuropathy</td>
+      </tr>
+      <tr><td>Neuromuscular blocking agent complications</td></tr>
+      <tr><td>Metabolic disturbances, uremia, hyperglycemia</td></tr>
+      <tr><td>Medication effects—chemotherapeutic, antiretroviral</td></tr>
+      <tr>
+      <td rowspan="2" style="padding-left:1.5em">Demyelinating</td>
+      <td>Guillain-Barré syndrome</td>
+      </tr>
+      <tr><td>Chronic inflammatory demyelinating polyneuropathy</td></tr>
+      <tr>
+      <td rowspan="3">Neuromuscular junction</td>
+      <td>Prolonged effect of neuromuscular blockade</td>
+      </tr>
+      <tr><td>Medication effects—aminoglycosides</td></tr>
+      <tr><td>Myasthenia gravis, Lambert-Eaton syndrome, botulism</td></tr>
+      <tr>
+      <td rowspan="6">Muscle</td>
+      <td>Critical illness myopathy</td>
+      </tr>
+      <tr><td style="padding-left:1.5em">Cachectic myopathy</td></tr>
+      <tr><td style="padding-left:1.5em">Acute necrotizing myopathy</td></tr>
+      <tr><td style="padding-left:1.5em">Thick-filament myopathy</td></tr>
+      <tr><td>Electrolyte disturbances—hypokalemia/hyperkalemia, hypophosphatemia</td></tr>
+      <tr><td>Rhabdomyolysis</td></tr>
+      </tbody>
+      </table>
+    </div>
+    <div class="widget" id="w-axis">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Where on the neuraxis?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <h3 id="autoregulation">Cerebral Perfusion and Autoregulation</h3>
+    <p>Brain tissue requires constant perfusion in order to ensure adequate delivery of substrate. The hemodynamic response of the brain has the capacity to preserve perfusion across a wide range of systemic blood pressures.</p>
+    <aside class="callout def">
+      <p class="callout-title">CPP</p>
+      <p><dfn data-tip="Mean systemic arterial pressure minus intracranial pressure. Driving pressure across the brain’s capillaries.">Cerebral perfusion pressure (CPP)</dfn>, defined as the mean systemic arterial pressure (MAP) minus the ICP, provides the driving force for circulation across the capillary beds of the brain.</p>
+    </aside>
+    <p>Autoregulation refers to the physiologic response whereby cerebral blood flow (CBF) is regulated via alterations in cerebrovascular resistance in order to maintain perfusion over wide physiologic changes such as neuronal activation or changes in hemodynamic function. If systemic blood pressure drops, cerebral perfusion is preserved through vasodilation of arterioles in the brain; likewise, arteriolar vasoconstriction occurs at high systemic pressures to prevent hyperperfusion, resulting in fairly constant perfusion across a wide range of systemic blood pressures (Fig. 318-1).</p>
+    <figure class="fig" id="fig-318-1">
+      <img src="../assets/img/ch318/fig318-1.png" alt="Two graphs plot cerebral blood flow (mL/100 g/min) against mean arterial pressure (mmHg), with a row of arterioles above each curve. In A, flow rises from the marked 0 to a plateau on the marked 55 line between the 50 and 150 mmHg ticks, then rises again; the arterioles are collapsed at the left, widely open, then smaller, then open again at the right. In B, a dotted line rises steadily across the 50 and 150 mmHg ticks (only 55 is marked on the flow axis), and the arterioles enlarge from a collapsed vessel at the left to a widely dilated vessel at the right." width="1062" height="1003">
+      <figcaption><b>Figure 318-1</b> Pressure autoregulation of cerebral blood flow. In the normal state where autoregulation is intact <i>A</i>, cerebral perfusion is constant over a wide range of systemic blood pressures (BP). This is mediated by dilation and constriction of small cerebral arterioles (<i>round circles</i>). Below the BP threshold for maximal dilation, cerebral blood flow becomes pressure-dependent and decreases, whereas above the threshold for maximum constriction, cerebral blood flow increases with increasing systemic BP. In severe brain injury, autoregulatory mechanisms may be impaired and cerebral blood flow becomes pressure-dependent throughout (<i>B</i>). At the extremes of BP, there may be vascular collapse (very low BP) or forced vasodilation (very high BP).</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A is the intact curve: flow sits on the marked 55 line between the 50 and 150 mmHg ticks while the arterioles open, then narrow. Outside that flat portion the line rises or falls with pressure, and the end vessels are collapsed or forced open. Panel B is severe injury: the dotted line climbs the whole way and the vessels only enlarge. Those 50 and 150 labels are axis ticks in the artwork, not a threshold printed in the text. The text’s point is the shape.</p></aside>
+    </figure>
+    <div class="compare">
+      <div>
+        <h4>Intact (panel A)</h4>
+        <p>At the extreme limits of MAP or CPP (high or low), flow becomes directly related to perfusion pressure. Between those extremes, dilation and constriction keep flow fairly constant. These autoregulatory changes occur in the microcirculation and are mediated by vessels below the resolution of those seen on angiography.</p>
+      </div>
+      <div>
+        <h4>Injured (panel B)</h4>
+        <p>Cerebral autoregulation is a complex process critical to the normal homeostatic functioning of the brain, and this process may be disordered focally and unpredictably in disease states such as traumatic brain injury and severe focal cerebral ischemia. When it is, as in panel B, flow may be pressure-dependent throughout.</p>
+      </div>
+    </div>
+    <p>CBF is also strongly influenced by pH and Paco<sub>2</sub>. CBF increases with hypercapnia and acidosis and decreases with hypocapnia and alkalosis because of pH-related changes in cerebral vascular resistance. This forms the basis for the use of hyperventilation to lower ICP, and this effect on ICP is mediated through a decrease in both CBF and intracranial blood volume.</p>
+    <div class="reveal" data-q="MAP is 90 mmHg and ICP is 24 mmHg. What is CPP, which printed goal is missed, and what do the arterioles do if pressure then falls and autoregulation is intact?">
+      <p>CPP = MAP − ICP = 66 mmHg. ICP is not under 20 mmHg; CPP still meets ≥60 mmHg. If pressure falls and autoregulation is intact, arterioles dilate so flow stays fairly constant. Only at the extreme high or low end does flow track pressure. Hypercapnia and acidosis raise CBF; hypocapnia and alkalosis lower it, which is why hyperventilation can lower ICP, by cutting both flow and intracranial blood volume.</p>
+    </div>
+    <div class="widget" id="w-cpp">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>CPP channel</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <h3 id="csf-icp">Cerebrospinal Fluid (CSF) and ICP</h3>
+    <p>The cranial contents consist essentially of brain, CSF, and blood. CSF is produced principally in the choroid plexus of each lateral ventricle, exits the brain via the foramens of Luschka and Magendie, and flows over the cortex to be absorbed into the venous system along the superior sagittal sinus.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">~150 mL</span><span class="l">CSF in the ventricles and around the adult brain and cord</span></div>
+      <div class="stat"><span class="n">~150 mL</span><span class="l">cerebral blood volume, with almost no room left in the skull</span></div>
+    </div>
+    <p>In adults, ~150 mL of CSF are contained within the ventricles and surrounding the brain and spinal cord; the cerebral blood volume is also ~150 mL. The bony skull offers excellent protection for the brain but allows little tolerance for additional volume.</p>
+    <ol class="steps">
+      <li><b>Extra volume becomes pressure.</b>  Significant increases in volume eventually result in increased ICP. Obstruction of CSF outflow, edema of cerebral tissue, or increases in volume from tumor or hematoma may increase ICP.</li>
+      <li><b>Pressure cuts flow.</b>  Elevated ICP diminishes cerebral perfusion and can lead to tissue ischemia.</li>
+      <li><b>Ischemia dilates vessels.</b>  Ischemia in turn may lead to vasodilation via autoregulatory mechanisms designed to restore cerebral perfusion.</li>
+      <li><b>Dilation raises pressure again.</b>  However, vasodilation also increases cerebral blood volume, which in turn then increases ICP, lowers CPP, and provokes further ischemia.</li>
+      <li><b>Where you see the loop.</b>  This vicious cycle is commonly seen in traumatic brain injury, massive intracerebral hemorrhage, and large hemispheric infarcts with significant tissue shifts.</li>
+    </ol>
+    <div class="reveal" data-q="Ischemia is supposed to dilate vessels and save flow. Why can that response make ICP worse?">
+      <p>Vasodilation restores flow only by increasing cerebral blood volume. Inside a skull that cannot expand, that extra blood raises ICP, which lowers CPP and causes more ischemia. The loop is typical of traumatic brain injury, massive intracerebral hemorrhage, and large hemispheric infarcts with shift. The two ~150 mL compartments, CSF and blood, are why a little extra volume matters.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="approach-to-the-patient" data-toc="Approach">
+    <h2>APPROACH TO THE PATIENT</h2>
+    <h3 id="severe-brain-dysfunction">Severe Brain Dysfunction</h3>
+    <p>Critically ill patients with severe central nervous system (CNS) dysfunction require rapid evaluation and intervention in order to limit primary and secondary brain injury. Initial neurologic evaluation should be performed concurrent with stabilization of basic respiratory, cardiac, and hemodynamic parameters.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">The exam is partly hidden</p>
+      <p>Significant barriers may exist to neurologic assessment in the critical care unit, including endotracheal intubation and the use of sedative or paralytic agents to facilitate procedures. Do not wait for a perfect exam before you stabilize respiration, circulation, and blood pressure.</p>
+    </aside>
+    <p>An impaired level of consciousness is common in critically ill patients. The essential first task in assessment is to determine whether the cause of dysfunction is related to a diffuse, usually metabolic, process or whether a focal, usually structural, process is implicated. Examples of diffuse processes include metabolic encephalopathies related to organ failure, drug overdose, or hypoxia-ischemia. Focal processes include ischemic and hemorrhagic stroke and traumatic brain injury, especially with intracranial hematomas. Because these two categories of disorders have fundamentally different causes, treatments, and prognoses, the initial focus is on making this distinction rapidly and accurately. The approach to the comatose patient is discussed in Chap. 30; etiologies are listed in Table 30-1.</p>
+    <div class="compare">
+      <div>
+        <h4>Diffuse, usually metabolic</h4>
+        <ul>
+          <li>Organ failure, drug overdose, hypoxia-ischemia</li>
+          <li>Different cause, treatment, and prognosis from a structural lesion</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Focal, usually structural</h4>
+        <ul>
+          <li>Ischemic or hemorrhagic stroke</li>
+          <li>Traumatic brain injury, especially intracranial hematomas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="Coma after a drug overdose, versus coma with a new hemiparesis after trauma. Which distinction are you making, and why does it have to be fast?">
+      <p>Diffuse, usually metabolic, versus focal, usually structural. Overdose is the diffuse example; traumatic hematoma is the focal one. The two groups do not share causes, treatments, or prognoses. Coma itself is covered in Chap. 30, with etiologies in Table 30-1. Intubation, sedation, and paralysis can hide the signs, so the exam runs at the same time as cardiopulmonary stabilization.</p>
+    </div>
+    <p>Minor focal deficits may be present on the neurologic examination in patients with metabolic encephalopathies. However, the finding of prominent focal signs such as pupillary asymmetry, hemiparesis, gaze palsy, or visual field deficit should suggest the possibility of a structural lesion.</p>
+    <aside class="callout key">
+      <p class="callout-title">Who goes to the scanner now</p>
+      <p>All patients with a decreased level of consciousness associated with focal findings should undergo an urgent neuroimaging procedure, as should all patients with coma of unknown etiology.</p>
+    </aside>
+    <div class="tabs">
+      <div class="tab" data-label="CT first">
+        <p>Computed tomography (CT) scanning is usually the most appropriate initial study because it can be performed quickly in critically ill patients and demonstrates hemorrhage, hydrocephalus, and intracranial tissue shifts well.</p>
+        <p>Any suggestion of trauma from the history or examination should alert the examiner to the possibility of cervical spine injury and prompt an imaging evaluation using CT or MRI.</p>
+      </div>
+      <div class="tab" data-label="MRI and vessels">
+        <p>Magnetic resonance imaging (MRI) may provide more specific information in some situations, such as acute ischemic stroke (diffusion-weighted imaging [DWI]). Neurovascular imaging using CT or MRI angiography or venography is increasingly available and may suggest arterial occlusion or cerebral venous thrombosis.</p>
+      </div>
+      <div class="tab" data-label="EEG">
+        <p>Other diagnostic studies are best used in specific circumstances, usually when neuroimaging studies fail to reveal a structural lesion and the etiology of the altered mental state remains uncertain. Electroencephalography (EEG) can be important in the evaluation of critically ill patients with severe brain dysfunction. The EEG of metabolic encephalopathy typically reveals generalized slowing. One of the most important uses of EEG is to help exclude inapparent seizures, especially nonconvulsive status epilepticus. Untreated continuous or frequently recurrent seizures may cause neuronal injury, making the diagnosis and treatment of seizures crucial in this patient group.</p>
+        <p>EEG and LP are most useful when the mechanism of the altered level of consciousness is uncertain; they are not routinely performed for diagnosis in clear-cut cases of stroke or traumatic brain injury.</p>
+      </div>
+      <div class="tab" data-label="LP and labs">
+        <p>Lumbar puncture (LP) may be necessary to exclude infectious or inflammatory processes, and an elevated opening pressure may be an important clue to cerebral venous sinus thrombosis. In patients with coma or profound encephalopathy, it is preferable to perform a neuroimaging study prior to LP. If bacterial meningitis is suspected, an LP may be performed urgently, but most often, it is prudent to administer antibiotics empirically before the diagnostic studies are completed.</p>
+        <p>Standard laboratory evaluation of critically ill patients should include assessment of serum electrolytes (especially sodium and calcium), glucose, renal and hepatic function, complete blood count, and coagulation. Serum or urine toxicology screens should be performed in patients with encephalopathy of unknown cause.</p>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Extensor posturing is not always a seizure</p>
+      <p>Acute brainstem ischemia due to basilar artery thrombosis may cause brief episodes of spontaneous extensor posturing superficially resembling generalized seizures. Coma of sudden onset, accompanied by these movements and cranial nerve abnormalities, necessitates emergency imaging. A noncontrast CT scan of the brain may reveal a hyperdense basilar artery indicating thrombus in the vessel, and subsequent CT or MR angiography can assess basilar artery patency.</p>
+    </aside>
+    <div class="reveal" data-q="Sudden coma, brief extensor posturing, and cranial-nerve signs. What is the emergency you must not call a seizure and walk away from, and what does the first CT look for?">
+      <p>Basilar artery thrombosis. The posturing can look like a generalized seizure. Noncontrast CT may show a hyperdense basilar artery; CT or MR angiography then checks whether the artery is still open. Separately: prominent focal signs, or coma of unknown cause, get urgent imaging, usually CT first. Image before lumbar puncture in coma, and do not wait to give antibiotics if bacterial meningitis is likely.</p>
+    </div>
+
+    <h3 id="icp-monitor">Who needs an ICP monitor</h3>
+    <p>Monitoring of ICP can be an important tool in selected patients. In general, patients who should be considered for ICP monitoring are those with primary neurologic disorders, such as stroke or traumatic brain injury, who are at significant risk for secondary brain injury due to elevated ICP and decreased CPP. Included are patients with the following: severe traumatic brain injury (Glasgow Coma Scale [GCS] score ≤8 [see Table 454-1]); large tissue shifts from supratentorial ischemic or hemorrhagic stroke; or hydrocephalus from subarachnoid hemorrhage (SAH), intraventricular hemorrhage, or posterior fossa stroke.</p>
+    <p>An additional disorder in which ICP monitoring can add important information is fulminant hepatic failure, in which elevated ICP may be treated with barbiturates or, eventually, liver transplantation. In general, ventriculostomy is preferable to ICP monitoring devices that are placed in the brain parenchyma, because ventriculostomy allows CSF drainage as a method of treating elevated ICP. However, parenchymal ICP monitoring is most appropriate for patients with diffuse edema and small ventricles (which may make ventriculostomy placement more difficult) or any degree of coagulopathy (in which ventriculostomy carries a higher risk of hemorrhagic complications) (Fig. 318-2).</p>
+    <figure class="fig" id="fig-318-2">
+      <img src="../assets/img/ch318/fig318-2.png" alt="A coronal diagram of the head labels a ventriculostomy catheter in the lateral ventricle, a brain-tissue oxygen probe, and a fiberoptic intraparenchymal ICP monitor. Bolts secure the oxygen probe and the ICP monitor through the skull." width="751" height="523">
+      <figcaption><b>Figure 318-2</b> Intracranial pressure (ICP) and brain tissue oxygen monitoring. A ventriculostomy allows for drainage of cerebrospinal fluid to treat elevated ICP. Fiberoptic ICP and brain tissue oxygen monitors are usually secured using a screw-like skull bolt. Cerebral blood flow and microdialysis probes (not shown) may be placed in a manner similar to the brain tissue oxygen probe.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Three devices, three jobs. The ventriculostomy sits in the lateral ventricle and can drain CSF, which is why it is preferred when the ventricles can be cannulated safely. The fiberoptic ICP monitor and the brain-tissue oxygen probe are bolted through the skull into the parenchyma. Cerebral blood flow and microdialysis probes are not drawn; the caption places them like the oxygen probe. Use the parenchymal ICP bolt when ventricles are small or coagulation is abnormal.</p></aside>
+    </figure>
+    <div class="reveal" data-q="Diffuse edema, slit ventricles, and an INR that will not correct. Ventriculostomy or a parenchymal monitor, and why?">
+      <p>Parenchymal. Ventriculostomy is generally preferable because it treats pressure by draining CSF, but small ventricles make placement harder and any coagulopathy raises the risk of hemorrhage along the track. The same figure shows the bolt-secured fiberoptic monitor beside the ventricular catheter. Fulminant hepatic failure is the extra, non-primary, indication: pressure there may be treated with barbiturates or, eventually, transplantation. The primary-neurologic list is GCS ≤8 after severe TBI, large supratentorial shift from ischemic or hemorrhagic stroke, and hydrocephalus from SAH, intraventricular hemorrhage, or posterior fossa stroke.</p>
+    </div>
+
+    <h3 id="elevated-icp">TREATMENT OF ELEVATED ICP</h3>
+    <p>Elevated ICP may occur in a wide range of disorders, including head trauma, intracerebral hemorrhage, SAH with hydrocephalus, and fulminant hepatic failure. Because CSF and blood volume can be redistributed initially, by the time elevated ICP occurs, intracranial compliance is severely impaired. At this point, any small increase in the volume of CSF, intravascular blood, edema, or a mass lesion may result in a significant increase in ICP and a decrease in cerebral perfusion. This is a fundamental mechanism of secondary ischemic brain injury and constitutes an emergency that requires immediate attention. In general, ICP should be maintained at &lt;20 mmHg and CPP should be maintained at ≥60 mmHg.</p>
+    <p>Match the step to the mechanism. The order in the table can change when the cause is obvious, and repeat the head CT if a mass could be removed.</p>
+    <div class="table-block" id="table-318-2">
+      <p class="table-cap"><span class="t-label">Table 318-2</span><span class="t-title">Stepwise Approach to Treatment of Elevated Intracranial Pressure (ICP)<sup>a</sup></span></p>
+      <table class="data">
+      <tbody>
+      <tr><td>Insert ICP monitor—ventriculostomy versus parenchymal device</td></tr>
+      <tr><td>General goals: maintain ICP &lt;20 mmHg and CPP ≥60 mmHg. For ICP &gt;20–25 mmHg for &gt;5 min:</td></tr>
+      <tr><td>1. Elevate head of the bed; midline head position</td></tr>
+      <tr><td>2. Drain CSF via ventriculostomy (if in place)</td></tr>
+      <tr><td>3. Osmotherapy—mannitol 25–100 g q4h as needed (maintain serum osmolality &lt;320 mosmol) or hypertonic saline (30 mL, 23.4% NaCl bolus)</td></tr>
+      <tr><td>4. Glucocorticoids—dexamethasone 4 mg q6h for vasogenic edema from tumor, abscess (avoid glucocorticoids in head trauma, ischemic and hemorrhagic stroke)</td></tr>
+      <tr><td>5. Sedation (e.g., morphine, propofol, or midazolam); add neuromuscular paralysis if necessary (patient will require endotracheal intubation and mechanical ventilation at this point, if not before)</td></tr>
+      <tr><td>6. Hyperventilation—to Paco<sub>2</sub> 30–35 mmHg (short-term use or skip this step)</td></tr>
+      <tr><td>7. Pressor therapy—phenylephrine, dopamine, or norepinephrine to maintain adequate MAP to ensure CPP ≥60 mmHg (maintain euvolemia to minimize deleterious systemic effects of pressors). May adjust target CPP in individual patients based on autoregulation status.</td></tr>
+      <tr><td>8. Consider second-tier therapies for refractory elevated ICP</td></tr>
+      <tr><td style="padding-left:1.5em">a. Decompressive craniectomy</td></tr>
+      <tr><td style="padding-left:1.5em">b. High-dose barbiturate therapy (“pentobarb coma”)</td></tr>
+      <tr><td style="padding-left:1.5em">c. Hypothermia to 33°C</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Throughout ICP treatment algorithm, consider repeat head computed tomography to identify mass lesions amenable to surgical evacuation. May alter order of steps based on directed treatment to specific cause of elevated ICP. <i>Abbreviations:</i> CPP, cerebral perfusion pressure; CSF, cerebrospinal fluid; MAP, mean arterial pressure; Paco<sub>2</sub>, arterial partial pressure of carbon dioxide.</p>
+    </div>
+    <div class="widget" id="w-icp">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Next step for this ICP</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <p>Interventions to lower ICP are ideally based on the underlying mechanism responsible for the elevated ICP (Table 318-2). For example, in hydrocephalus from SAH, the principal cause of elevated ICP is impairment of CSF drainage. In this setting, ventricular drainage of CSF is likely to be sufficient and most appropriate. In head trauma and stroke, cytotoxic edema may be most responsible, and the use of osmotic agents such as mannitol or hypertonic saline becomes an appropriate early step.</p>
+    <aside class="callout pearl">
+      <p class="callout-title">A pressor can lower ICP</p>
+      <p>As described above, elevated ICP may cause tissue ischemia, and, if cerebral autoregulation is intact, the resulting vasodilation can lead to a cycle of worsening ischemia. Paradoxically, administration of vasopressor agents to increase MAP may actually lower ICP by improving perfusion, thereby allowing autoregulatory vasoconstriction as ischemia is relieved and ultimately decreasing intracranial blood volume.</p>
+    </aside>
+    <p>Early signs of elevated ICP include drowsiness and a diminished level of consciousness. Neuroimaging studies may reveal evidence of edema and mass effect. Hypotonic IV fluids should be avoided, and elevation of the head of the bed is recommended. Patients must be carefully observed for risk of aspiration and compromise of the airway as the level of alertness declines.</p>
+    <p>Coma and unilateral pupillary changes are late signs and require immediate intervention. Emergent treatment of elevated ICP is most quickly achieved by intubation and hyperventilation, which causes vasoconstriction and reduces cerebral blood volume. To avoid provoking or worsening cerebral ischemia, hyperventilation, if used at all, is best administered only for short periods of time until a more definitive treatment can be instituted. Furthermore, the effects of hyperventilation on ICP are short-lived, often lasting only for several hours because of the buffering capacity of the cerebral interstitium, and rebound elevations of ICP may accompany abrupt discontinuation of hyperventilation.</p>
+    <p>As the level of consciousness declines to coma, the ability to follow the neurologic status of the patient by examination lessens and measurement of ICP assumes greater importance. If a ventriculostomy device is in place, direct drainage of CSF to reduce ICP is possible. Finally, high-dose barbiturates, decompressive hemicraniectomy, and hypothermia are sometimes used for refractory elevations of ICP, although these have significant side effects and only decompressive hemicraniectomy has been shown to improve outcome in select patients.</p>
+    <div class="reveal" data-q="Hydrocephalus after subarachnoid hemorrhage, with a ventriculostomy already in. ICP 28 mmHg. What is the principal treatment, and why is a long hyperventilation run the wrong substitute?">
+      <p>Drain CSF. The cause is failed CSF drainage, so ventricular drainage is likely to be enough. Hyperventilation, if used at all, is brief, to a Paco₂ of 30–35 mmHg, or it is skipped. The effect often lasts only several hours because the interstitium buffers pH, and stopping abruptly can rebound the pressure. It also risks ischemia. In trauma or stroke, think osmotic agents early for cytotoxic edema. Dexamethasone 4 mg every 6 h is for vasogenic edema from tumor or abscess, not for trauma or ischemic or hemorrhagic stroke. Only decompressive hemicraniectomy, among the refractory options, has been shown to improve outcome in select patients.</p>
+    </div>
+
+    <h3 id="secondary-insults">SECONDARY BRAIN INSULTS</h3>
+    <p>Patients with primary brain injuries, whether due to trauma or stroke, are at risk for ongoing secondary ischemic brain injury. Because secondary brain injury can be a major determinant of a poor outcome, strategies for minimizing secondary brain insults are an integral part of the critical care of all patients.</p>
+    <p>Although elevated ICP may lead to secondary ischemia, most secondary brain injury is mediated through other clinical events that exacerbate the ischemic cascade already initiated by the primary brain injury. Episodes of secondary brain insults are usually not associated with apparent neurologic worsening. Rather, they lead to cumulative injury limiting eventual recovery, which manifests as a higher mortality rate or worsened long-term functional outcome. Thus, close monitoring of vital signs is important, as is early intervention to prevent secondary ischemia.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Pressure</span><h4>SBP &lt;90 mmHg</h4><p>Significant hypotensive events as short as 10 min adversely influence outcome after traumatic brain injury. Perfusion still matters when no ICP monitor is in place.</p></div>
+      <div class="card"><span class="tag">Oxygen</span><h4>SpO₂ &lt;90%</h4><p>Hypoxia causes secondary injury, particularly in combination with hypotension.</p></div>
+      <div class="card"><span class="tag">Metabolism</span><h4>Fever and glucose</h4><p>Both worsen experimental ischemia and clinical outcome after stroke and head trauma. Aim for normothermia. Keep glucose &lt;10.0 mmol/L (&lt;180 mg/dL), and do not trade that for hypoglycemia.</p></div>
+    </div>
+    <p>Avoiding hypotension and hypoxia is critical, as significant hypotensive events (systolic blood pressure &lt;90 mmHg) as short as 10 min in duration have been shown to adversely influence outcome after traumatic brain injury. Even in patients with stroke or head trauma who do not require ICP monitoring, close attention to adequate cerebral perfusion is warranted. Hypoxia (pulse oximetry saturation &lt;90%), particularly in combination with hypotension, also leads to secondary brain injury. Likewise, fever and hyperglycemia both worsen experimental ischemia and have been associated with worsened clinical outcome after stroke and head trauma. Aggressive control of fever with a goal of normothermia is warranted but may be difficult to achieve with antipyretic medications and cooling blankets. The value of newer surface or intravascular temperature control devices for the management of refractory fever is under investigation. The use of IV insulin infusion is encouraged for control of hyperglycemia because this allows better regulation of serum glucose levels than SC insulin. A reasonable goal is to maintain the serum glucose level at &lt;10.0 mmol/L (&lt;180 mg/dL), although episodes of hypoglycemia appear equally detrimental and the optimal targets remain uncertain. New cerebral monitoring tools that allow continuous evaluation of brain tissue oxygen tension, CBF, cortical spreading depolarizations, and cerebral metabolism (via microdialysis) may further improve the management of secondary brain injury.</p>
+    <div class="widget" id="w-insults">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Secondary-insult channel</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <div class="reveal" data-q="After TBI the exam is unchanged, but systolic pressure was 85 mmHg for 12 minutes and the saturation was 88%. Why is that still a brain injury?">
+      <p>Secondary insults usually do not announce themselves with a new deficit. They add cumulative injury and show up later as higher mortality or worse function. Systolic pressure under 90 mmHg for as little as 10 minutes worsens outcome after traumatic brain injury, and hypoxia under 90% is particularly harmful when hypotension is present too. The same logic covers fever and hyperglycemia. Glucose is kept under 10.0 mmol/L (180 mg/dL) with IV insulin rather than subcutaneous insulin, without pretending hypoglycemia is safe. Even patients who never get an ICP monitor need this attention to perfusion.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="critical-care-disorders-of-the-cns">
+    <h2 data-toc="CNS disorders">CRITICAL CARE DISORDERS OF THE CNS</h2>
+    <p>What follows are the diffuse and global CNS problems of critical care. A new focal sign still sends you back to urgent imaging.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Global</span><h4>Hypoxic-ischemic injury</h4><p>Arrest, shock, or a poison that stops the respiratory chain. <a href="#hypoxic-ischemic-brain-injury">Open this disorder</a>.</p></div>
+      <div class="card"><span class="tag">Emboli</span><h4>After bypass</h4><p>Encephalopathy, stroke, or a later cognitive deficit. <a href="#postcardiac-bypass-brain-injury">Open this disorder</a>.</p></div>
+      <div class="card"><span class="tag">Metabolic</span><h4>Metabolic encephalopathies</h4><p>Drugs, CO<sub>2</sub>, liver failure, glucose, sodium. <a href="#metabolic-encephalopathies">Open this disorder</a>.</p></div>
+      <div class="card"><span class="tag">Sepsis</span><h4>Sepsis-associated</h4><p>A diffuse syndrome that is not just organ-failure chemistry. <a href="#sepsis-associated-encephalopathy">Open this disorder</a>.</p></div>
+      <div class="card"><span class="tag">Sodium</span><h4>Osmotic demyelination</h4><p>Too-fast correction of hyponatremia. <a href="#osmotic-demyelination-syndrome-central">Open this disorder</a>.</p></div>
+      <div class="card"><span class="tag">Thiamine</span><h4>Wernicke’s disease</h4><p>Preventable. The full triad is often absent. <a href="#wernicke-s-disease">Open this disorder</a>.</p></div>
+    </div>
+    <div class="reveal" data-q="You are inside this list of diffuse syndromes and the patient develops a hemiparesis and one large pupil. Which rule from the approach section still wins?">
+      <p>Prominent focal signs suggest a structural lesion. Decreased consciousness with focal findings, and coma of unknown cause, get urgent neuroimaging, usually CT first. Do not file every ICU coma under “metabolic” until that distinction is made.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="hypoxic-ischemic-brain-injury">
+    <h2 data-toc="Hypoxic-ischemic">HYPOXIC-ISCHEMIC BRAIN INJURY</h2>
+    <p>This occurs from lack of delivery of oxygen to the brain because of extreme hypotension (hypoxia-ischemia) or hypoxia due to respiratory failure. Causes include myocardial infarction, cardiac arrest, shock, asphyxiation, paralysis of respiration, and carbon monoxide or cyanide poisoning. In some circumstances, hypoxia may predominate. Carbon monoxide and cyanide poisoning are sometimes termed histotoxic hypoxia because they cause a direct impairment of the respiratory chain.</p>
+    <h3 id="hibi-clinical">Clinical Manifestations</h3>
+    <div class="compare">
+      <div>
+        <h4>Pure hypoxia</h4>
+        <p>Mild degrees of pure hypoxia, such as occur at high altitudes, cause impaired judgment, inattentiveness, motor incoordination, and, at times, euphoria. The brain is more tolerant to pure hypoxia than it is to hypoxia-ischemia. For example, a Pao<sub>2</sub> as low as 20 mmHg (2.7 kPa) can be well tolerated if it develops gradually and normal blood pressure is maintained, whereas short durations of very low or absent cerebral circulation may result in permanent impairment.</p>
+      </div>
+      <div>
+        <h4>Hypoxia-ischemia</h4>
+        <p>However, with hypoxia-ischemia, such as occurs with circulatory arrest, consciousness is lost within seconds. If circulation is restored within 3–5 min, full recovery may occur, but if hypoxia-ischemia lasts beyond 3–5 min, some degree of permanent cerebral damage often results. Except in extreme cases, it may be difficult to judge the precise degree of hypoxia-ischemia, and some patients make a relatively full recovery after even 10 min or more of global cerebral ischemia.</p>
+      </div>
+    </div>
+    <p>Clinical examination at different time points after a hypoxic-ischemic insult (especially cardiac arrest) is useful in assessing prognosis for long-term neurologic outcome. The prognosis is better for patients with intact brainstem function, as indicated by normal pupillary light responses and intact oculocephalic (doll’s eyes), oculovestibular (caloric), and corneal reflexes. Absence of these reflexes and the presence of persistently dilated pupils that do not react to light are concerning prognostic signs.</p>
+    <p>A lower likelihood of a favorable outcome from hypoxic-ischemic brain injury is suggested by an absent pupillary light reflex or extensor or absent motor response to pain 5–7 days following the injury, excluding patients with metabolic disturbances and those treated with high-dose sedative medications or hypothermia, which confound interpretation of these signs. Electrophysiologically, the bilateral absence of the N20 component of the somatosensory evoked potential (SSEP) after several days also conveys a poor prognosis. Also, the presence of a burst-suppression pattern of myoclonic status epilepticus on EEG (Fig. 318-3) or a nonreactive EEG is associated with a lower likelihood of good functional outcome. A very elevated serum level (&gt;60 μg/L) of the biochemical marker neuron-specific enolase (NSE) obtained during first 1–3 days following injury is indicative of brain damage after resuscitation from cardiac arrest and is associated with worse outcome.</p>
+    <figure class="fig" id="fig-318-3">
+      <img src="../assets/img/ch318/fig318-3.png" alt="A multichannel EEG on a pale yellow background shows bursts of high-amplitude sharp activity separated by flatter suppressed segments. Channels are labeled from Fp1–F3 through Cz–Pz, with blue LOC and ROC traces, a red vertical line near the left, a small blue marker at the top, and a red ECG trace along the bottom." width="1434" height="873">
+      <figcaption><b>Figure 318-3</b> Electroencephalography (EEG) after cardiac arrest. A burst-suppression pattern is seen in a comatose patient with severe hypoxic-ischemic encephalopathy after cardiac arrest. In this patient, each burst on EEG was associated with a whole-body jerking movement leading to the clinical and electrophysiologic diagnosis of myoclonic status epilepticus.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read left to right: high-amplitude bursts, then flatter suppression. In this tracing each burst was a whole-body jerk, which is how the pattern plus the movement became myoclonic status epilepticus. A nonreactive EEG is grouped with it as a lower likelihood of a good functional outcome.</p></aside>
+    </figure>
+    <p>Current approaches to prognostication after cardiac arrest encourage the use of a multimodal approach that includes these diagnostic tests, along with CT or MRI neuroimaging, in conjunction with clinical neurologic assessment. The administration of mild hypothermia after cardiac arrest (see “Treatment”) may affect the time points when these clinical and electrophysiologic predictors become reliable in identifying patients with a very low likelihood of clinically meaningful recovery. For example, the false-positive rate for incorrect prediction of poor neurologic outcome may be as high as 21% (95% confidence interval [CI] 8–43%) for patients treated with mild hypothermia who exhibit 3-day motor function no better than extensor posturing. Thus, sufficient time from injury is important to ensure accuracy of prognostic assessment and to avoid the self-fulfilling prophecy of poor outcome when withdrawal of life-sustaining therapy is undertaken in a patient who has the potential for recovery. The minimum observation period to ensure accuracy of prognostication remains unclarified, but some patients may awaken after a week or longer.</p>
+    <p>Long-term consequences of hypoxic-ischemic encephalopathy include persistent coma or an unresponsive wakeful state (Chap. 30), dementia (Chap. 31), visual agnosia (Chap. 32), parkinsonism, choreoathetosis, cerebellar ataxia, myoclonus, seizures, and an amnestic state, which may be a consequence of selective damage to the hippocampus.</p>
+    <div class="widget" id="w-prognosis">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Post-arrest prognosis channel</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <div class="reveal" data-q="Three days after mild hypothermia, the best motor response is extensor posturing. Why is it unsafe to withdraw support on that sign alone?">
+      <p>The false-positive rate for predicting a poor outcome from that 3-day motor finding after mild hypothermia may be as high as 21% (95% CI 8–43%). Metabolic disturbance, high-dose sedatives, and hypothermia confound the bedside signs. The absent pupil or extensor/absent motor response is read at 5–7 days, and only after those confounders are out. Bilateral loss of the N20, burst-suppression myoclonic status or a nonreactive EEG, and NSE above 60 μg/L in the first 1–3 days all point the same direction, but the chapter wants them together with CT or MRI. Some patients awaken after a week or longer. Stopping support early is the self-fulfilling prophecy.</p>
+    </div>
+    <h3 id="hibi-pathology">Pathology</h3>
+    <p>Principal histologic findings are extensive multifocal or diffuse laminar cortical injury (Fig. 318-4), with frequent involvement of the deep gray nuclei and hippocampus. The hippocampal CA1 neurons are vulnerable to even brief episodes of hypoxia-ischemia, perhaps explaining why selective persistent memory deficits may occur after brief cardiac arrest. Scattered small areas of infarction or neuronal loss may be present in the basal ganglia, hypothalamus, or brainstem. In some cases, extensive bilateral thalamic scarring may affect pathways that mediate arousal, and this pathology may be responsible for the unresponsive wakeful state (previously known as the vegetative state).</p>
+    <figure class="fig" id="fig-318-4">
+      <img src="../assets/img/ch318/fig318-4.png" alt="An axial diffusion-weighted MRI shows bright signal along the cerebral cortex and in the deep gray nuclei on both sides." width="540" height="637">
+      <figcaption><b>Figure 318-4</b> Hypoxic-ischemic brain injury after cardiac arrest. Diffusion-weighted magnetic resonance imaging shows reduced diffusion (bright signal) throughout the cerebral cortex as well as in the caudate, globus pallidus, and thalamus bilaterally.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Bright signal on this diffusion-weighted image is reduced diffusion. It is not one arterial territory: cortex plus caudate, globus pallidus, and thalamus are bright on both sides. That is the imaging face of laminar cortical injury and deep gray involvement. Selective CA1 injury can instead leave a memory deficit after a brief arrest, and bilateral thalamic scarring can leave an unresponsive wakeful state.</p></aside>
+    </figure>
+    <p>A specific form of hypoxic-ischemic brain injury, so-called watershed infarcts, occurs at the distal territories between the major cerebral arteries and can cause cognitive deficits, including visual agnosia, and weakness that is greater in proximal than in distal muscle groups.</p>
+    <h3>Diagnosis</h3>
+    <p>Diagnosis is based on the history of a hypoxic-ischemic event such as cardiac arrest. Blood pressure &lt;70 mmHg systolic or Pao<sub>2</sub> &lt;40 mmHg is usually necessary, although both absolute levels and duration of exposure are important determinants of cellular injury. Carbon monoxide intoxication can be confirmed by measurement of carboxyhemoglobin and is suggested by a cherry red color of the venous blood and skin, although the latter is an inconsistent clinical finding.</p>
+  </section>
+
+  <section class="sec" id="treatment">
+    <h2 data-toc="Treatment">TREATMENT</h2>
+    <h3>Hypoxic-Ischemic Brain Injury</h3>
+    <p>Treatment should be directed at restoration of normal cardiorespiratory function. This includes securing a clear airway, ensuring adequate oxygenation and ventilation, and restoring cerebral perfusion, whether by cardiopulmonary resuscitation, fluid, pressors, or cardiac pacing. Open the trial history before you pick a number: the early signal and the later neutral trials are both in the chapter, and fever is the one thing every path forbids.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Earlier trials</span><h4>33°C for 12–24 h</h4><p>Improved functional outcome in patients still comatose after resuscitation. Some trials were out-of-hospital shockable rhythms; others included in-hospital arrest and nonshockable rhythms.</p></div>
+      <div class="card"><span class="tag">Later trials</span><h4>33°C not found beneficial</h4><p>High rates of bystander CPR and primary cardiac causes. TTM at 33 or 36°C was similar. Treating fever at ≥37.8°C was similar to hypothermia at 33°C.</p></div>
+      <div class="card"><span class="tag">What to set</span><h4>32–37.5°C, constant</h4><p>For patients with no meaningful response to verbal commands after ROSC. The authors’ practice is 33 or 36°C. Avoid fever in every case. Hypothermia can cause coagulopathy and infection.</p></div>
+    </div>
+    <ol class="steps">
+      <li><b>Experimental cooling, then the early trials.</b> Hypothermia may target the neuronal cell injury cascade and has substantial neuroprotective properties in experimental models of brain injury. Several clinical trials found that mild hypothermia (33°C) administered for 12–24 h improved functional outcome in patients who remained comatose after resuscitation from cardiac arrest. These trials varied in the patients included, with some involving out-of-hospital arrest with a shockable cardiac rhythm and others including in-hospital arrest and focusing on those with nonshockable rhythms.</li>
+      <li><b>Two later trials did not find 33°C beneficial.</b> Two larger subsequent clinical trials that included patients with high rates of bystander cardiopulmonary resuscitation and primary cardiac causes of arrest did not find hypothermia to 33°C as beneficial. In one, targeted temperature management (TTM) to 33 or 36°C resulted in similar outcomes, while in another, early treatment of fever (temperature ≥37.8°C) resulted in similar outcomes to those of patients treated with hypothermia to 33°C.</li>
+      <li><b>Hold one temperature. Do not allow fever.</b> Given these heterogeneous findings from clinical trials, there exists variability in how clinicians treat patients with hypoxic-ischemic brain injury from cardiac arrest. Current guidelines recommend selecting and maintaining a constant temperature between 32 and 37.5°C during postarrest temperature control for patients who have no meaningful response to verbal commands after return of spontaneous circulation (ROSC). It is our current practice to target either 33 or 36°C. Fever should be avoided in all cases. Potential complications of hypothermia include systemic coagulopathy and an increased risk of infection.</li>
+    </ol>
+    <div class="reveal" data-q="Two later trials did not find 33°C better than 36°C or better than treating fever. What temperature do you still choose, and what do you never allow?">
+      <p>Guidelines say to select and maintain one constant temperature between 32 and 37.5°C during postarrest temperature control when there is no meaningful response to verbal commands after ROSC. This chapter’s practice is either 33 or 36°C. Fever is avoided in all cases. The earlier positive trials and the later neutral ones are why practice varies. Coagulopathy and infection are the complications to watch if you cool.</p>
+    </div>
+    <p>Additional clinical trials have been conducted to assess whether targeting specific physiologic parameters that may impact cerebral blood flow and oxygen delivery after ROSC can improve outcome. A factorial design clinical trial tested both a higher mean arterial blood pressure target (77 vs 63 mmHg) and a higher partial pressure of oxygen target (98–105 vs 68–75 mmHg) and found no differences in clinical outcome. Likewise, targeting early mild hypercapnia (Paco<sub>2</sub> 50–55 vs 35–45 mmHg) did not improve outcome in a separate clinical trial.</p>
+    <div class="compare">
+      <div>
+        <h4>MAP and oxygen</h4>
+        <p>A factorial trial tested a higher mean arterial pressure target (77 vs 63 mmHg) and a higher oxygen target (98–105 vs 68–75 mmHg). No difference in clinical outcome.</p>
+      </div>
+      <div>
+        <h4>Carbon dioxide</h4>
+        <p>Early mild hypercapnia (Paco<sub>2</sub> 50–55 vs 35–45 mmHg) did not improve outcome in a separate trial.</p>
+      </div>
+    </div>
+    <p>Anticonvulsants may be needed to control seizures, although these are not usually given prophylactically. Myoclonic status epilepticus within 24 h after a primary circulatory arrest generally portends a poor prognosis, even if seizures are controlled. A clinical trial of complete suppression of rhythmic and periodic EEG activity for 48 h did not result in improved patient outcomes compared with standard care that included TTM, and therefore, this strategy should likely not be practiced. Posthypoxic myoclonus may respond to oral administration of clonazepam at doses of 1.5–10 mg daily or valproate at doses of 300–1200 mg daily in divided doses. Severe acute carbon monoxide intoxication may be treated with hyperbaric oxygen. Carbon monoxide and cyanide intoxication can also cause a delayed encephalopathy. Little clinical impairment is evident when the patient first regains consciousness, but a parkinsonian syndrome characterized by akinesia and rigidity without tremor may develop. Symptoms can worsen over months, accompanied by increasing evidence of damage in the basal ganglia as seen on both CT and MRI.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Suppression is not the goal</p>
+      <p>Seizures are treated, not prevented with routine prophylaxis. Myoclonic status within 24 h of a primary circulatory arrest still portends a poor prognosis even when the seizures stop. Completely suppressing rhythmic and periodic EEG activity for 48 h did not beat standard care that included TTM.</p>
+    </aside>
+    <div class="reveal" data-q="Myoclonus after cardiac arrest. Which drug doses does the chapter give, and which EEG strategy should you not adopt?">
+      <p>Posthypoxic myoclonus may respond to clonazepam 1.5–10 mg daily or valproate 300–1200 mg daily in divided doses. Anticonvulsants are not usually prophylactic. A strategy of complete suppression of rhythmic and periodic EEG activity for 48 h did not improve outcomes compared with standard care that included TTM, and should likely not be practiced. Myoclonic status within 24 h of circulatory arrest portends a poor prognosis even if the seizures are controlled. Severe acute carbon monoxide poisoning may be treated with hyperbaric oxygen. Carbon monoxide and cyanide can also cause a delayed syndrome: little impairment when the patient first wakes, then akinesia and rigidity without tremor, worsening over months, with basal-ganglia injury on CT and MRI.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="postcardiac-bypass-brain-injury" data-toc="After bypass">
+    <h2>POSTCARDIAC BYPASS BRAIN INJURY</h2>
+    <p>CNS injuries following open heart or coronary artery bypass grafting (CABG) surgery are common and include acute encephalopathy, stroke, and a chronic syndrome of cognitive impairment. Hypoperfusion and embolic disease are frequently involved in the pathogenesis of these syndromes, although multiple mechanisms may be involved in these critically ill patients who are at risk for various metabolic and polypharmaceutical complications.</p>
+    <p>The frequency of hypoxic injury secondary to inadequate blood flow intraoperatively has been markedly decreased by modern surgical and anesthetic techniques. Despite these advances, some patients still experience neurologic complications from cerebral hypoperfusion or suffer focal ischemia from carotid or focal intracranial stenoses in the setting of regional hypoperfusion. Postoperative infarcts in the border zones between vascular territories are often attributed to systemic hypotension, although these infarcts can also result from embolic disease.</p>
+    <p>Embolic disease is likely the predominant mechanism of cerebral injury during cardiac surgery as evidenced by diffusion-weighted MRI and intraoperative transcranial Doppler ultrasound studies. Thrombus in the heart itself as well as atheromas in the aortic arch can become dislodged during cardiac surgeries, releasing a shower of particulate matter into the cerebral circulation. Cross-clamping of the aorta, manipulation of the heart, extracorporeal circulation techniques (“bypass”), arrhythmias such as atrial fibrillation, and introduction of air through suctioning have all been implicated as potential sources of emboli. This shower of microemboli results in a number of clinical syndromes.</p>
+    <div class="tabs">
+      <div class="tab" data-label="One large embolus">
+        <p>Occasionally, a single large embolus leads to an isolated large-vessel stroke that presents with obvious clinical focal deficits.</p>
+      </div>
+      <div class="tab" data-label="Many tiny emboli">
+        <p>When there is a high burden of very small emboli, an acute encephalopathy can occur postoperatively, presenting as either a hyperactive or hypoactive confusional state, the latter of which is frequently and incorrectly ascribed to depression or a sedative-induced delirium.</p>
+      </div>
+      <div class="tab" data-label="A lighter burden">
+        <p>When the burden of microemboli is lower, no acute syndrome is recognized, but the patient may suffer a chronic cognitive deficit.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="The day after CABG the patient is quiet, withdrawn, and slow, and someone calls it depression. What mechanism does this chapter say is easy to miss?">
+      <p>A high burden of very small emboli can produce a hypoactive confusional state that is frequently and incorrectly ascribed to depression or sedative delirium. The same shower can instead be hyperactive. One large embolus is the obvious focal stroke. A lighter burden may leave no acute syndrome and still a chronic cognitive deficit. Emboli, not just hypotension, are the predominant mechanism, including border-zone infarcts that are often blamed on low pressure alone. Sources include aortic-arch atheroma, cardiac thrombus, cross-clamping, manipulating the heart, bypass itself, atrial fibrillation, and air from suctioning.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="metabolic-encephalopathies" data-toc="Metabolic">
+    <h2>METABOLIC ENCEPHALOPATHIES</h2>
+    <p>Altered mental states, variously described as confusion, delirium, disorientation, and encephalopathy, are present in many patients with severe illness in an intensive care unit (ICU). Older patients are particularly vulnerable to delirium (Chap. 29), a confusional state characterized by disordered perception, frequent hallucinations, delusions, and sleep disturbance. This is often attributed to medication effects, sleep deprivation, pain, and anxiety.</p>
+    <p>The presence of delirium is associated with a worse outcome in critically ill patients, even in those without an identifiable CNS pathology such as stroke or brain trauma. In these patients, the cause of delirium is often multifactorial, resulting from organ dysfunction, sepsis, and especially the use of medications given to treat pain, agitation, or anxiety. Critically ill patients are often treated with a variety of sedative and analgesic medications, including opiates, benzodiazepines, neuroleptics, and sedative-anesthetic medications, such as propofol.</p>
+    <aside class="callout pearl">
+      <p class="callout-title">Sedate less, and choose the drug</p>
+      <p>In critically ill patients requiring sedation, use of the centrally acting α<sub>2</sub> agonist dexmedetomidine may reduce delirium and shorten the duration of mechanical ventilation compared to the use of benzodiazepines such as lorazepam or midazolam. The presence of family members in the ICU may also help to calm and orient agitated patients, and in severe cases, low doses of neuroleptics (e.g., haloperidol 0.5–1 mg) can be useful. Current strategies focus on limiting the use of sedative medications when this can be done safely.</p>
+    </aside>
+    <p>In the ICU setting, several metabolic causes of an altered level of consciousness predominate. Open the one that fits the blood gas, the liver, the glucose, or the eyes.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Carbon dioxide">
+        <p>Hypercarbic encephalopathy can present with headache, confusion, stupor, or coma. Hypoventilation syndrome occurs most frequently in patients with a history of chronic CO<sub>2</sub> retention who are receiving oxygen therapy for emphysema or chronic pulmonary disease (Chap. 307). The elevated Paco<sub>2</sub> leading to CO<sub>2</sub> narcosis may have a direct anesthetic effect, and cerebral vasodilation from increased Paco<sub>2</sub> can lead to increased ICP.</p>
+      </div>
+      <div class="tab" data-label="Liver">
+        <p>Hepatic encephalopathy is suggested by asterixis and can occur in chronic liver failure or acute fulminant hepatic failure.</p>
+      </div>
+      <div class="tab" data-label="Glucose and sodium">
+        <p>Both hyperglycemia and hypoglycemia can cause encephalopathy, as can hypernatremia and hyponatremia.</p>
+      </div>
+      <div class="tab" data-label="Wernicke pattern">
+        <p>Confusion, impairment of eye movements, and gait ataxia are the hallmarks of acute Wernicke’s disease (see below).</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A ventilated patient is delirious on a midazolam infusion. What substitution may shorten both the delirium and the ventilation, and what haloperidol dose is the one printed here?">
+      <p>Dexmedetomidine, a central α<sub>2</sub> agonist, may reduce delirium and shorten mechanical ventilation compared with lorazepam or midazolam. Haloperidol, when a neuroleptic is needed, is 0.5–1 mg. Family at the bedside helps orientation. The strategy is to limit sedation when that is safe. Delirium still marks a worse outcome even when there is no stroke or brain trauma, and the cause is usually several things at once: organs, sepsis, and the drugs given for pain, agitation, or anxiety.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="sepsis-associated-encephalopathy" data-toc="Sepsis encephalopathy">
+    <h2>SEPSIS-ASSOCIATED ENCEPHALOPATHY</h2>
+    <h3 id="sepsis-pathogenesis">Pathogenesis</h3>
+    <p>The brain finding has a name, and it is not just the labs of multiorgan failure. Open both before you call every septic coma “metabolic.”</p>
+    <div class="tabs">
+      <div class="tab" data-label="Where it starts">
+        <p>In patients with sepsis, the systemic response to infectious agents leads to the release of circulating inflammatory mediators that appear to contribute to encephalopathy. Critical illness, in association with the systemic inflammatory response syndrome (SIRS), can lead to multisystem organ failure. This syndrome can occur in the setting of apparent sepsis, severe burns, or trauma, even without clear identification of an infectious agent. Many patients with critical illness, sepsis, or SIRS develop encephalopathy without obvious explanation. This condition is broadly termed sepsis-associated encephalopathy.</p>
+      </div>
+      <div class="tab" data-label="Not the labs">
+        <p>Although the specific mediators leading to neurologic dysfunction remain uncertain, it is clear that the encephalopathy is not simply the result of metabolic derangements of multiorgan failure. The cytokines tumor necrosis factor, interleukin (IL) 1, IL-2, and IL-6 are thought to play a role in this syndrome.</p>
+      </div>
+    </div>
+    <h3 id="sepsis-diagnosis">Diagnosis</h3>
+    <p>Read the exam, then the exclusion, then what the mortality number actually means.</p>
+    <div class="tabs">
+      <div class="tab" data-label="The exam">
+        <p>Sepsis-associated encephalopathy presents clinically as a diffuse dysfunction of the brain without prominent focal findings. Confusion, disorientation, agitation, and fluctuations in level of alertness are typical. In more profound cases, especially with hemodynamic compromise, the decrease in level of alertness can be more prominent, at times resulting in coma. Hyperreflexia and frontal release signs such as a grasp or snout reflex (Chap. 32) can be seen. Abnormal movements such as myoclonus, tremor, or asterixis can occur.</p>
+      </div>
+      <div class="tab" data-label="Exclusion">
+        <p>Sepsis-associated encephalopathy is quite common, occurring in the majority of patients with sepsis and multisystem organ failure. Diagnosis is often difficult because of the multiple potential causes of neurologic dysfunction in critically ill patients and requires exclusion of structural, metabolic, toxic, and infectious (e.g., meningitis or encephalitis) causes.</p>
+      </div>
+      <div class="tab" data-label="The 50%">
+        <p>The mortality rate of patients with sepsis-associated encephalopathy severe enough to produce coma approaches 50%, although this principally reflects the severity of the underlying critical illness and is generally not a direct result of the encephalopathy. Patients dying from severe sepsis or septic shock may have elevated levels of the serum brain injury biomarker S-100β and neuropathologic findings of neuronal apoptosis and cerebral ischemic injury.</p>
+      </div>
+      <div class="tab" data-label="Survivors">
+        <p>Successful treatment of the underlying critical illness almost always results in substantial improvement of the encephalopathy. However, although severe disability to the level of chronic unresponsive wakeful or minimally conscious states is uncommon, long-term cognitive dysfunction clinically similar to dementia is being increasingly recognized in some survivors, especially in older patients.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Coma from sepsis-associated encephalopathy carries a mortality that approaches 50%. Is that death from the brain disease itself, and what do survivors actually look like?">
+      <p>No. The mortality principally reflects how severe the underlying critical illness is, not a direct result of the encephalopathy. Treat the illness and the encephalopathy almost always improves substantially. Chronic unresponsive wakeful or minimally conscious states are uncommon. What is increasingly recognized, especially in older survivors, is longer-term cognitive dysfunction that looks like dementia. The syndrome is diffuse, without prominent focal signs, and you only diagnose it by excluding structural, metabolic, toxic, and infectious causes such as meningitis or encephalitis. It is not just the chemistry of multiorgan failure. TNF, IL-1, IL-2, and IL-6 are the cytokines thought to participate. Dying patients may show a high S-100β plus neuronal apoptosis and ischemic injury.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="osmotic-demyelination-syndrome-central" data-toc="Osmotic demyelination">
+    <h2>OSMOTIC DEMYELINATION SYNDROME (CENTRAL PONTINE MYELINOLYSIS)</h2>
+    <p>This disorder often presents in a devastating fashion as quadriplegia and pseudobulbar palsy, although less severe presentations may occur. Predisposing factors include severe underlying medical illness or nutritional deficiency; most cases are associated with rapid correction of hyponatremia or with hyperosmolar states, and clinical symptoms are usually identified a few days after sodium correction. Previously termed central pontine myelinolysis, the more accurate term osmotic demyelination syndrome is now preferred.</p>
+    <p>The pathology consists of demyelination without inflammation in the base of the pons, with relative sparing of axons and nerve cells. MRI is useful in establishing the diagnosis (Fig. 318-5) and may also identify partial forms that present as confusion, dysarthria, and/or disturbances of conjugate gaze without quadriplegia. Occasional cases present with lesions outside of the brainstem.</p>
+    <figure class="fig" id="fig-318-5">
+      <img src="../assets/img/ch318/fig318-5.png" alt="An axial T2-weighted MRI shows the orbits at the top and a symmetric bright signal in the central pons, with darker signal anterolaterally in the pons." width="529" height="623">
+      <figcaption><b>Figure 318-5</b> Osmotic demyelination syndrome. Axial T2-weighted magnetic resonance scan through the pons reveals a symmetric area of abnormal pontine high signal intensity that characteristically involves transverse pontine fibers and spares the descending corticospinal tracts. <i>(Image courtesy of Dr. Jared Narvid, Department of Radiology &amp; Biomedical Imaging, University of California, San Francisco.)</i></figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>The bright T2 signal is central in the pons and follows the transverse pontine fibers. The darker signal anterolaterally is the spared descending corticospinal tracts. Partial clinical forms, confusion, dysarthria, or a conjugate-gaze disturbance without quadriplegia, can share this look. A lesion outside the brainstem would not be on this slice, and the chapter says those occasional cases exist.</p></aside>
+    </figure>
+    <p>Therapy for the restoration of severe hyponatremia should aim for gradual correction, i.e., by ≤8 mmol/L (8 meq/L) within 24 h and 15 mmol/L (15 meq/L) within 48 h.</p>
+    <div class="widget" id="w-na">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Sodium correction ceiling</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <div class="reveal" data-q="Sodium was 108 mmol/L yesterday and is 120 mmol/L now, 20 hours later. Have you kept the chapter’s ceiling, and what syndrome are you trying not to cause?">
+      <p>No. The rise is 12 mmol/L inside 24 h. The printed limit is ≤8 mmol/L (8 meq/L) within 24 h and 15 mmol/L (15 meq/L) within 48 h. Most cases of osmotic demyelination follow rapid correction of hyponatremia or a hyperosmolar state, on top of severe medical illness or nutritional deficiency. Symptoms usually show up a few days later. The devastating form is quadriplegia and pseudobulbar palsy. MRI can also show partial forms: confusion, dysarthria, or a conjugate-gaze problem without quadriplegia, and occasional lesions sit outside the brainstem. The old name, central pontine myelinolysis, is the one the table still prints under brainstem syndromes.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="wernicke-s-disease" data-toc="Wernicke’s">
+    <h2>WERNICKE’S DISEASE</h2>
+    <p>Wernicke’s disease is a common and preventable disorder due to a deficiency of thiamine (Chap. 344). In the United States, alcoholics account for most cases, but patients with malnutrition due to hyperemesis, starvation, renal dialysis, cancer, HIV/AIDS, or rarely gastric surgery are also at risk.</p>
+    <p>The characteristic clinical triad is ophthalmoplegia, ataxia, and global confusion. However, only one-third of patients with acute Wernicke’s disease present with the classic clinical triad. Most patients are profoundly disoriented, indifferent, and inattentive, although rarely they have an agitated delirium related to ethanol withdrawal. If the disease is not treated, stupor, coma, and death may ensue.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Eyes</span><h4>Often bilateral</h4><p>Horizontal nystagmus on lateral gaze, lateral rectus palsy (usually bilateral), conjugate gaze palsies, and rarely ptosis. The pupils are usually spared, but they may become miotic with advanced disease.</p></div>
+      <div class="card"><span class="tag">Gait</span><h4>Three inputs</h4><p>Gait ataxia probably results from a combination of polyneuropathy, cerebellar involvement, and vestibular paresis.</p></div>
+      <div class="card"><span class="tag">Mind</span><h4>Not always the triad</h4><p>Only one-third arrive with ophthalmoplegia, ataxia, and global confusion together. Most are disoriented, indifferent, and inattentive.</p></div>
+    </div>
+    <p>Ocular motor abnormalities include horizontal nystagmus on lateral gaze, lateral rectus palsy (usually bilateral), conjugate gaze palsies, and rarely ptosis. Gait ataxia probably results from a combination of polyneuropathy, cerebellar involvement, and vestibular paresis. The pupils are usually spared, but they may become miotic with advanced disease.</p>
+    <p>Wernicke’s disease is usually associated with other manifestations of nutritional disease, such as polyneuropathy. Rarely, amblyopia or myelopathy occurs. Tachycardia and postural hypotension may be related to impaired function of the autonomic nervous system or to the coexistence of cardiovascular beriberi.</p>
+    <ol class="steps">
+      <li><b>Eyes first.</b>  Patients who recover show improvement in ocular palsies within hours after the administration of thiamine, but horizontal nystagmus may persist.</li>
+      <li><b>Gait later.</b>  Ataxia improves more slowly than the ocular motor abnormalities. Approximately half recover incompletely and are left with a slow, shuffling, wide-based gait and an inability to tandem walk.</li>
+      <li><b>Attention, then memory.</b>  Apathy, drowsiness, and confusion improve more gradually. As these symptoms recede, an amnestic state with impairment in recent memory and learning may become more apparent (Korsakoff’s psychosis). Korsakoff’s psychosis is frequently persistent; the residual mental state is characterized by gaps in memory, confabulation, and disordered temporal sequencing.</li>
+    </ol>
+    <h3 id="wernicke-pathology">Pathology</h3>
+    <p>Periventricular lesions surround the third ventricle, aqueduct, and fourth ventricle, with petechial hemorrhages in occasional acute cases and atrophy of the mammillary bodies in most chronic cases. There is frequently endothelial proliferation, demyelination, and some neuronal loss. These changes may be detected by MRI (<a href="ch318-s2.html#fig-318-6">Fig. 318-6</a>). The amnestic defect is related to lesions in the dorsal medial nuclei of the thalamus.</p>
+    <h3 id="wernicke-pathogenesis">Pathogenesis</h3>
+    <p>Thiamine is a cofactor of several enzymes, including transketolase, pyruvate dehydrogenase, and α-ketoglutarate dehydrogenase. Thiamine deficiency produces a diffuse decrease in cerebral glucose utilization and results in mitochondrial damage. Glutamate accumulates due to impairment of α-ketoglutarate dehydrogenase activity and, in combination with the energy deficiency, may result in excitotoxic cell damage.</p>
+    <div class="reveal" data-q="Confusion and ataxia, but no eye-movement finding. Can this still be Wernicke’s disease, and what should improve within hours of thiamine if you were right?">
+      <p>Yes. Only one-third of patients with acute Wernicke’s disease present with the full triad of ophthalmoplegia, ataxia, and global confusion. Risk is not only alcohol: hyperemesis, starvation, dialysis, cancer, HIV/AIDS, and rarely gastric surgery. Ocular palsies improve within hours of thiamine; horizontal nystagmus may persist. Ataxia is slower, and about half keep a slow, shuffling, wide-based gait and cannot tandem walk. As confusion lifts, Korsakoff’s psychosis, a persistent amnesia with confabulation and disordered time, may become obvious. Untreated disease can go on to stupor, coma, and death. Pupils are usually spared until late, when they may be miotic.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Nervous System Disorders in Critical Care">
+[
+  {
+    "q": "What is cerebral perfusion pressure?",
+    "a": "CPP is mean systemic arterial pressure (MAP) minus ICP. It is the driving pressure across the brain’s capillary beds."
+  },
+  {
+    "q": "What ICP and CPP does this chapter tell you to hold?",
+    "a": "ICP under 20 mmHg and CPP at or above 60 mmHg. The table treats ICP that stays above 20–25 mmHg for more than 5 minutes."
+  },
+  {
+    "q": "Vasogenic edema versus cytotoxic edema?",
+    "a": "Vasogenic edema is fluid and solute crossing an incompetent blood-brain barrier. Cytotoxic edema is cellular swelling, membrane breakdown, and cell death. Clinically important edema is usually both."
+  },
+  {
+    "q": "What is the ischemic penumbra?",
+    "a": "Brain tissue that is ischemic but not yet irreversibly infarcted, so it may still be salvageable if blood flow is restored."
+  },
+  {
+    "q": "Which events are secondary brain insults?",
+    "a": "Hypotension and hypoxia cut substrate delivery. Fever, seizures, and hyperglycemia raise metabolism. Preventing, finding, and treating them is a fundamental goal."
+  },
+  {
+    "q": "How is apoptotic cell death different on a scan?",
+    "a": "It can occur without cerebral edema and is often not seen on imaging. Treatments are less defined than for ischemia. It may occur in stroke, global ischemia, trauma, and possibly intracerebral hemorrhage."
+  },
+  {
+    "q": "What does PaCO2 do to cerebral blood flow?",
+    "a": "Flow rises with hypercapnia and acidosis and falls with hypocapnia and alkalosis. Hyperventilation lowers ICP by cutting both flow and intracranial blood volume."
+  },
+  {
+    "q": "How much CSF and blood sit inside an adult skull?",
+    "a": "About 150 mL of CSF in and around the brain and cord, and about 150 mL of cerebral blood. There is little room for extra volume."
+  },
+  {
+    "q": "Why can helpful vasodilation make ICP worse?",
+    "a": "It increases cerebral blood volume, which raises ICP, lowers CPP, and causes more ischemia. The loop is typical of TBI, massive intracerebral hemorrhage, and large hemispheric infarcts with shift."
+  },
+  {
+    "q": "What is the first distinction in impaired consciousness?",
+    "a": "Diffuse, usually metabolic (organ failure, overdose, hypoxia-ischemia) versus focal, usually structural (ischemic or hemorrhagic stroke, trauma, especially hematoma)."
+  },
+  {
+    "q": "When is CT the first imaging test?",
+    "a": "Decreased consciousness with focal signs, and coma of unknown cause. CT is fast and shows hemorrhage, hydrocephalus, and shift. Image the cervical spine if trauma is possible."
+  },
+  {
+    "q": "What can basilar thrombosis look like?",
+    "a": "Brief spontaneous extensor posturing that resembles a seizure. Sudden coma plus cranial-nerve signs needs emergency imaging for a hyperdense basilar artery, then angiography."
+  },
+  {
+    "q": "Antibiotics and lumbar puncture in suspected bacterial meningitis?",
+    "a": "Most often give antibiotics empirically before the studies are finished. In coma or profound encephalopathy, image before the LP when you can."
+  },
+  {
+    "q": "Who should be considered for an ICP monitor?",
+    "a": "Severe TBI with GCS ≤8, large supratentorial shift from ischemic or hemorrhagic stroke, hydrocephalus from SAH, intraventricular hemorrhage, or posterior fossa stroke, and fulminant hepatic failure."
+  },
+  {
+    "q": "Ventriculostomy or a parenchymal bolt?",
+    "a": "Ventriculostomy is preferred because it drains CSF. Use a parenchymal monitor when edema has made the ventricles small, or when there is any coagulopathy."
+  },
+  {
+    "q": "Mannitol dose and the lab cap?",
+    "a": "25–100 g every 4 hours as needed, keeping serum osmolality under 320 mosmol. The alternative bolus is 30 mL of 23.4% saline."
+  },
+  {
+    "q": "When is dexamethasone used for raised ICP?",
+    "a": "4 mg every 6 hours for vasogenic edema from tumor or abscess. Avoid glucocorticoids in head trauma and in ischemic and hemorrhagic stroke."
+  },
+  {
+    "q": "What is the hyperventilation step, and the catch?",
+    "a": "PaCO2 30–35 mmHg, short-term, or skip it. The effect often lasts only several hours, and stopping abruptly can rebound ICP. It can also worsen ischemia."
+  },
+  {
+    "q": "Which refractory ICP option has outcome evidence here?",
+    "a": "Only decompressive hemicraniectomy has been shown to improve outcome in select patients. Barbiturate coma and hypothermia to 33°C have important side effects."
+  },
+  {
+    "q": "Which secondary insults matter even if the exam is unchanged?",
+    "a": "Systolic pressure under 90 mmHg for as little as 10 minutes, saturation under 90% (worse with hypotension), fever, and glucose not kept under 10.0 mmol/L (180 mg/dL). Hypoglycemia is also harmful."
+  },
+  {
+    "q": "Pure hypoxia at a PaO2 of 20 mmHg versus no blood flow?",
+    "a": "A PaO2 of 20 mmHg (2.7 kPa) can be tolerated if it falls gradually and blood pressure stays normal. The brain tolerates pure hypoxia better than hypoxia-ischemia. Circulation back within 3–5 minutes may allow full recovery."
+  },
+  {
+    "q": "Bedside signs at 5–7 days that lower the chance of a good outcome?",
+    "a": "An absent pupillary light reflex, or an extensor or absent motor response to pain, once metabolic disturbance, high-dose sedation, and hypothermia are excluded."
+  },
+  {
+    "q": "Why is day-3 extensor posturing after hypothermia a trap?",
+    "a": "The false-positive rate for calling a poor outcome may be as high as 21% (95% CI 8–43%). Some patients awaken after a week or longer."
+  },
+  {
+    "q": "What do a missing N20 and a high NSE mean?",
+    "a": "Bilateral absence of the N20 after several days conveys a poor prognosis. NSE above 60 μg/L in the first 1–3 days indicates brain damage after resuscitation and tracks with worse outcome. Read them with the exam and imaging."
+  },
+  {
+    "q": "What temperature does this chapter use after cardiac arrest?",
+    "a": "Hold one constant temperature between 32 and 37.5°C if commands are not followed after ROSC. This chapter targets 33 or 36°C. Avoid fever. Hypothermia risks coagulopathy and infection."
+  },
+  {
+    "q": "Did a higher MAP or a higher PaO2 after ROSC help?",
+    "a": "No. MAP 77 versus 63 mmHg and PaO2 98–105 versus 68–75 mmHg showed no outcome difference. Mild hypercapnia, PaCO2 50–55 versus 35–45, also did not help."
+  },
+  {
+    "q": "Doses for posthypoxic myoclonus, and the EEG strategy to skip?",
+    "a": "Clonazepam 1.5–10 mg daily or valproate 300–1200 mg daily in divided doses. Complete suppression of rhythmic and periodic EEG activity for 48 hours did not beat care that included TTM."
+  },
+  {
+    "q": "Which sedative may shorten delirium and ventilation?",
+    "a": "Dexmedetomidine, compared with lorazepam or midazolam. If a neuroleptic is needed, haloperidol 0.5–1 mg. Limit sedation when it is safe, and let family help with orientation."
+  },
+  {
+    "q": "What does ~50% mortality in septic coma actually reflect?",
+    "a": "The severity of the underlying illness, not the encephalopathy itself. Treating the illness usually improves the brain. Chronic unresponsive wakefulness is uncommon. A dementia-like deficit is increasingly seen, especially in older survivors."
+  },
+  {
+    "q": "How fast may you correct severe hyponatremia?",
+    "a": "No more than 8 mmol/L (8 meq/L) in 24 hours and 15 mmol/L (15 meq/L) in 48 hours. Faster correction, or a hyperosmolar state, is the usual setting of osmotic demyelination."
+  },
+  {
+    "q": "How often is the full Wernicke triad present?",
+    "a": "Only about one-third have ophthalmoplegia, ataxia, and global confusion together. Eye palsies can improve within hours of thiamine. Ataxia is slower, and about half keep a wide-based gait."
+  },
+  {
+    "q": "Which enzymes need thiamine?",
+    "a": "Transketolase, pyruvate dehydrogenase, and α-ketoglutarate dehydrogenase. Deficiency lowers cerebral glucose use, injures mitochondria, and lets glutamate accumulate."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Nervous System Disorders in Critical Care">
+[
+  {
+    "q": "MAP is 88 mmHg and ICP is 22 mmHg. What is the CPP, and which printed goal is already missed?",
+    "options": [
+      "CPP is 110 mmHg, and both goals are met",
+      "CPP is 66 mmHg; ICP is not under 20 mmHg",
+      "CPP is 22 mmHg; the only goal is a normal MAP",
+      "CPP is 88 mmHg; ICP is ignored once MAP is known"
+    ],
+    "answer": 1,
+    "explain": "CPP = MAP − ICP = 66 mmHg, which still meets ≥60. Adding the two numbers (110) is the usual slip. ICP of 22 is not under the goal of <20 mmHg, so the pressure goal is already missed even though CPP is acceptable."
+  },
+  {
+    "q": "Subarachnoid hemorrhage with hydrocephalus. A ventriculostomy is in. ICP has been 28 mmHg for 8 minutes. What is the principal next step?",
+    "options": [
+      "Dexamethasone 4 mg every 6 hours as the main treatment",
+      "Decompressive craniectomy before anything else",
+      "Hyperventilate to a PaCO2 of 25 mmHg for the rest of the day",
+      "Drain CSF through the ventriculostomy"
+    ],
+    "answer": 3,
+    "explain": "The cause is failed CSF drainage, so ventricular drainage is likely to be sufficient. Dexamethasone is for vasogenic edema from tumor or abscess. Craniectomy is a second-tier option for refractory pressure. Hyperventilation, if used at all, is brief and only to 30–35 mmHg, or it is skipped."
+  },
+  {
+    "q": "Severe head trauma, cytotoxic edema, no ventriculostomy. Which statement matches the chapter?",
+    "options": [
+      "Mannitol 25–100 g every 4 h (osmolality under 320 mosmol) or 30 mL of 23.4% saline is an appropriate early step, and dexamethasone is avoided",
+      "Dexamethasone is first-line because traumatic edema is vasogenic",
+      "Hypotonic IV fluid is the preferred replacement",
+      "Pentobarbital coma comes before osmotherapy"
+    ],
+    "answer": 0,
+    "explain": "In trauma and stroke, osmotic agents are an early step for cytotoxic edema, after head-up midline positioning when no drain is in place. Glucocorticoids are avoided in head trauma and in ischemic and hemorrhagic stroke. Hypotonic fluid is avoided. Barbiturate coma is for refractory pressure, not the first move."
+  },
+  {
+    "q": "Diffuse cerebral edema, very small ventricles, and a coagulopathy. Which monitor fits?",
+    "options": [
+      "Ventriculostomy, because drainage is always safer",
+      "No monitor; coagulopathy is an absolute bar to any device",
+      "A parenchymal ICP monitor",
+      "Lumbar drainage as the first ICP treatment"
+    ],
+    "answer": 2,
+    "explain": "Ventriculostomy is generally preferred because it can drain CSF, but small ventricles make it hard to place and any coagulopathy raises the bleeding risk. A parenchymal monitor is the chapter’s choice in that pair of situations. Lumbar drainage is not the step this chapter gives for diffuse edema."
+  },
+  {
+    "q": "After traumatic brain injury the exam never changed, but systolic pressure was 85 mmHg for 12 minutes and saturation was 88%. What is true?",
+    "options": [
+      "Only an ICP above 40 mmHg counts as a secondary insult",
+      "Both the pressure and the saturation cross printed thresholds, and together they are especially harmful",
+      "Saturation under 90% matters only if it lasts an hour",
+      "Glucose must be driven under 7 mmol/L or this chapter calls the care a failure"
+    ],
+    "answer": 1,
+    "explain": "Systolic pressure under 90 mmHg for as little as 10 minutes worsens outcome after TBI, and hypoxia under 90% is particularly harmful when hypotension is also present. These episodes often do not change the exam. The glucose ceiling is under 10.0 mmol/L (180 mg/dL), not 7, and hypoglycemia is also harmful."
+  },
+  {
+    "q": "Three days after mild hypothermia, the best motor response is extensor posturing. What should you do with that sign?",
+    "options": [
+      "Withdraw support; motor findings are fully reliable at 72 hours",
+      "Treat it as decisive only if the pupils happen to be reactive",
+      "Do not decide from it alone: the false-positive rate for a poor outcome may be as high as 21% (95% CI 8–43%)",
+      "Ignore it unless NSE is already above 60 μg/L"
+    ],
+    "answer": 2,
+    "explain": "That exact 3-day motor finding after mild hypothermia misclassifies poor outcome often enough (up to 21%, CI 8–43%) that it cannot stand alone. The 5–7 day pupil and motor signs are also set aside when sedatives, metabolic disturbance, or hypothermia confound them. Some patients awaken after a week or longer."
+  },
+  {
+    "q": "A patient has no meaningful response to voice after ROSC. Which temperature plan matches this chapter?",
+    "options": [
+      "Always 30°C for 48 hours",
+      "No temperature management at all",
+      "A chosen constant temperature between 32 and 37.5°C; this chapter uses 33 or 36°C and avoids fever",
+      "A target of 37.8°C"
+    ],
+    "answer": 2,
+    "explain": "Guidelines in the chapter say to select and hold one temperature between 32 and 37.5°C. The authors’ practice is 33 or 36°C. Fever is avoided in every case. 37.8°C is the fever threshold in the trial that compared fever treatment with cooling to 33°C, not a target to aim for. 30°C is not the regimen printed here."
+  },
+  {
+    "q": "A trial completely suppressed rhythmic and periodic EEG activity for 48 hours after cardiac arrest, on top of targeted temperature management. The result was:",
+    "options": [
+      "Better functional outcome than standard care",
+      "No improvement, so this strategy should likely not be practiced",
+      "Proof that every survivor needs prophylactic anticonvulsants",
+      "A reason to stop temperature control"
+    ],
+    "answer": 1,
+    "explain": "The trial did not beat standard care that included TTM, and the chapter says the strategy should likely not be practiced. Anticonvulsants are for seizures that occur; they are not usually given prophylactically. Myoclonic status within 24 hours of circulatory arrest still portends a poor prognosis even if the jerks are controlled."
+  },
+  {
+    "q": "Which sedation choice may reduce delirium and shorten mechanical ventilation compared with lorazepam or midazolam?",
+    "options": [
+      "Higher-dose midazolam",
+      "Haloperidol 10 mg every hour",
+      "Stopping all family visits",
+      "Dexmedetomidine"
+    ],
+    "answer": 3,
+    "explain": "Dexmedetomidine, a central α2 agonist, is the drug the chapter names for that comparison. Haloperidol, when used, is 0.5–1 mg, not 10 mg hourly. Family presence helps orientation. The broader strategy is to limit sedation when that can be done safely."
+  },
+  {
+    "q": "Coma from sepsis-associated encephalopathy has a mortality approaching 50%. The best reading of that number is:",
+    "options": [
+      "It mainly reflects how severe the underlying critical illness is, not death from the encephalopathy itself",
+      "Most of these patients die of brain herniation",
+      "Survivors usually remain chronically unresponsive",
+      "The encephalopathy will not improve even if the sepsis is treated"
+    ],
+    "answer": 0,
+    "explain": "The chapter says the mortality principally reflects the underlying illness. Successful treatment of that illness almost always improves the encephalopathy. Chronic unresponsive wakeful or minimally conscious states are uncommon. A dementia-like cognitive deficit is what is increasingly recognized, especially in older survivors."
+  },
+  {
+    "q": "Severe hyponatremia is being corrected. Which ceiling is the one in this chapter?",
+    "options": [
+      "12 mmol/L in the first 6 hours",
+      "≤8 mmol/L (8 meq/L) within 24 h and 15 mmol/L (15 meq/L) within 48 h",
+      "As fast as the symptoms will allow",
+      "20 mmol/L in 24 h if the patient is also hyperosmolar"
+    ],
+    "answer": 1,
+    "explain": "Those are the printed limits for restoration of severe hyponatremia. A hyperosmolar state is another setting for osmotic demyelination, not a reason to correct faster. Symptoms are usually noticed a few days after the sodium change. The devastating picture is quadriplegia and pseudobulbar palsy."
+  },
+  {
+    "q": "A malnourished patient has confusion and ataxia but no ophthalmoplegia. What is true of Wernicke’s disease?",
+    "options": [
+      "The full triad is required before thiamine is justified",
+      "Pupils are lost before any other eye finding",
+      "Only about one-third present with the full triad; ocular palsies can improve within hours of thiamine",
+      "Ataxia improves before the eye movements"
+    ],
+    "answer": 2,
+    "explain": "Only one-third have ophthalmoplegia, ataxia, and global confusion together, so a missing eye finding does not clear the diagnosis. Ocular palsies improve within hours of thiamine; nystagmus may persist. Ataxia improves more slowly than the eye signs, and about half are left with a wide-based gait. Pupils are usually spared until late."
+  },
+  {
+    "q": "The day after CABG a patient is quiet, slow, and withdrawn. Someone calls it depression. What does this chapter emphasize?",
+    "options": [
+      "Hypoactive confusion is almost always a mood disorder",
+      "Modern bypass has eliminated cerebral emboli",
+      "Border-zone infarcts are never embolic",
+      "A high burden of microemboli can cause a hypoactive confusional state that is wrongly blamed on depression or sedation"
+    ],
+    "answer": 3,
+    "explain": "That mislabel is stated directly. The same microemboli can instead cause a hyperactive confusion, one large embolus can cause an obvious stroke, and a lighter burden can leave only a chronic cognitive deficit. Emboli are the predominant mechanism; border-zone infarcts are often attributed to hypotension but can be embolic too."
+  },
+  {
+    "q": "A PaO2 of 20 mmHg develops gradually and blood pressure stays normal. Compare that with a few minutes of no cerebral blood flow.",
+    "options": [
+      "The gradual pure hypoxia can be tolerated; absent circulation may cause permanent injury",
+      "Any PaO2 under 60 mmHg causes immediate infarction",
+      "Circulatory arrest is safer than pure hypoxia",
+      "Both are identical injuries"
+    ],
+    "answer": 0,
+    "explain": "The brain tolerates pure hypoxia better than hypoxia-ischemia. The chapter’s example is a PaO2 of 20 mmHg (2.7 kPa) if the fall is gradual and pressure is maintained. Consciousness is lost within seconds of circulatory arrest, and hypoxia-ischemia beyond 3–5 minutes often leaves permanent damage, though some patients recover after 10 minutes or more."
+  },
+  {
+    "q": "Autoregulation seems intact, the patient is euvolemic, MAP is 74 mmHg, and ICP is 24 mmHg. What can a vasopressor do?",
+    "options": [
+      "Nothing useful; pressors always raise ICP",
+      "Raise MAP so CPP reaches at least 60 mmHg; ICP may actually fall",
+      "Lower MAP, because a lower pressure always protects the brain",
+      "Work only if the patient is kept hypovolemic"
+    ],
+    "answer": 1,
+    "explain": "CPP is 74 − 24 = 50 mmHg, under the goal of ≥60. Phenylephrine, dopamine, or norepinephrine can raise MAP. If autoregulation is intact, better perfusion lets vessels constrict, intracranial blood volume falls, and ICP can fall. Keep the patient euvolemic. The CPP target may be adjusted to that patient’s autoregulation."
+  },
+  {
+    "q": "Apoptotic cell death after global ischemia, compared with ischemic necrosis:",
+    "options": [
+      "Produces obvious edema that CT always shows",
+      "Uses the same biochemical pathway and the same treatments",
+      "Can occur without cerebral edema and is often not seen on imaging; treatments are less defined",
+      "Occurs only in bacterial meningitis"
+    ],
+    "answer": 2,
+    "explain": "Apoptosis is programmed death, histologically distinct from necrosis, and it may occur in ischemic stroke, global ischemia, trauma, and possibly intracerebral hemorrhage. Because it does not cause cerebral edema it is often invisible on imaging. Interventions are less well defined than those aimed at ischemia."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

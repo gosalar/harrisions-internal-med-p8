@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 313 · Mechanical Ventilatory Support — Harrison’s 22e · Part 8</title>
+<meta name="description" content="How to choose a ventilator mode, protect the lung, clear carbon dioxide, and liberate the patient — including when noninvasive ventilation or ECMO is the right circuit.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch313-s1.js"></script>
+</head>
+<body data-ch="313" data-section="ch313-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="313">
+    <p class="eyebrow">Part 8 · Chapter 313 · Page 1 of 1</p>
+    <h1>Mechanical Ventilatory Support</h1>
+    <p class="authors">Mechanical Ventilatory Support · Scott Schissel</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~40 min</span>
+      <span class="chip">4 figures</span>
+      <span class="chip">4 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">The ventilator is a pressure generator, not a diagnosis. The same machine that restores oxygen and carbon dioxide clearance can injure the lung, worsen right-ventricular failure, or keep a patient intubated longer than needed if the mode, the tidal volume, and the daily question “ready to extubate?” are left unexamined.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Separate hypoxemic failure, hypercapnic failure, and airway-protection reasons for an endotracheal tube.</li>
+    <li>Choose volume control, pressure control, pressure-regulated volume control, or pressure support by what is guaranteed and what you must watch.</li>
+    <li>Apply the low-tidal-volume approach (6 mL/kg ideal body weight, plateau pressure not above 30 cmH<sub>2</sub>O) and explain when patient effort hides a higher transalveolar pressure.</li>
+    <li>Use dead-space fraction to manage permissive hypercapnia, and explain why a higher minute ventilation can worsen CO<sub>2</sub> retention in severe obstruction.</li>
+    <li>Run the daily extubation screen and spontaneous breathing trial, then choose high-flow oxygen or noninvasive ventilation after a high-risk extubation.</li>
+    <li>Match VA-ECMO, VV-ECMO, and extracorporeal CO<sub>2</sub> removal to shock, hypoxemia, and isolated CO<sub>2</sub> retention.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>The lung cares about transpulmonary pressure, whether the ventilator pushes or the diaphragm pulls. A 0.5 L breath requires 8 cmH<sub>2</sub>O in a normal lung and 28 cmH<sub>2</sub>O in ARDS.</li>
+      <li>Injury is collapse at the bottom of the curve and overdistention at the top. PEEP holds end-exhalation open. A tidal volume of 6 mL/kg ideal body weight is used so plateau pressure does not exceed 30 cmH<sub>2</sub>O.</li>
+      <li>Volume control guarantees tidal volume. Pressure control caps the set pressure, but a breathing patient can still take a large breath, and the ventilator may not display the extra transalveolar pressure.</li>
+      <li>Oxygen targets are individualized. In ARDS, a lower target (Pao<sub>2</sub> 55–70 mmHg) did not cut mortality. Rescue when Fio<sub>2</sub> is above 0.6 or Pao<sub>2</sub>:Fio<sub>2</sub> is below 150 mmHg.</li>
+      <li>Permissive hypercapnia is often tolerated down to a pH of 7.2 in low-tidal-volume ARDS ventilation. In severe obstruction, minute ventilation above ~10 L/min usually makes gas trapping and CO<sub>2</sub> worse.</li>
+      <li>Liberation is a daily test, not a slow wean. A passed spontaneous breathing trial means a greater than 70% chance of successful extubation. High-risk patients leave to high-flow oxygen or noninvasive ventilation.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="indications" data-toc="Indications">
+    <h2>Who needs mechanical ventilation</h2>
+    <p>Mechanical ventilation refers to devices that deliver positive-pressure gas, of varying oxygen content, to a patient in acute or chronic respiratory failure. The indication is not always the same failure, and the first decision is which one you are treating.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Hypoxemia</span><h4>V̇/Q̇ mismatch or shunt</h4><p>Hypoxemic failure that will not yield to supplemental oxygen is most often ventilation–perfusion mismatch or shunt: pneumonia, pulmonary edema, alveolar hemorrhage, acute respiratory distress syndrome (ARDS), and the sequelae of trauma or surgery.</p></div>
+      <div class="card"><span class="tag">Hypercapnia</span><h4>Drive, airway, or muscle</h4><p>Most often a severe exacerbation of obstructive disease, including asthma and chronic obstructive pulmonary disease (COPD); loss of central drive from stroke, intracranial hemorrhage, or drug overdose; or muscle weakness, as in Guillain-Barré syndrome.</p></div>
+      <div class="card"><span class="tag">Airway</span><h4>Protection, not gas exchange</h4><p>An endotracheal tube is also placed for poor airway protection — coma, or a large upper gastrointestinal hemorrhage with vomiting — and for large-airway obstruction such as laryngeal edema.</p></div>
+    </div>
+
+    <p>Positive-pressure ventilation lowers the work of breathing compared with spontaneous breathing. That makes it a useful adjunct in shock and multiorgan system failure, even when the lung is not the only failing organ.</p>
+
+    <div class="reveal" data-q="Gas exchange is acceptable, but the patient is comatose and vomiting blood. Why place a tube, and why ventilate some patients in shock whose main problem is not the lung?">
+      <p>Poor airway protection is its own indication: coma, or a large upper gastrointestinal hemorrhage with vomiting. Separately, because the ventilator lowers the work of breathing compared with spontaneous ventilation, it is an adjunct for shock and multiorgan failure, not only for hypoxemia or hypercapnia.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="principles" data-toc="Principles">
+    <h2>PRINCIPLES OF MECHANICAL VENTILATION</h2>
+    <p>Contemporary ventilators inflate the lung with positive pressure. The patient’s response still depends on the elastic properties of the lungs and the chest wall. The pressure required to inflate the lung — <dfn data-tip="Pressure across the lung. The same inflation pressure can be applied by the ventilator (positive) or by the diaphragm and chest wall (negative).">transpulmonary pressure</dfn> — is the same number whether it is pushed in by the machine or pulled in by the diaphragm and chest-wall muscles.</p>
+    <p>ARDS lungs are stiff, poorly compliant, and often need much more pressure to reach a physiologic tidal volume (Fig. 313-1). Over time that load fatigues the respiratory muscles. If sedation and neuromuscular blockade remove spontaneous effort, the positive pressure the ventilator must apply equals the negative pressure the patient would have had to generate — but the work is gone, so ventilation can be sustained.</p>
+
+    <figure class="fig" id="fig-313-1">
+      <img src="../assets/img/ch313/fig313-1.png" alt="Pressure-volume curves. Pressure in cmH2O runs from about −30 to 50 on the x-axis. Volume, in liters and percent of total lung capacity, is on the y-axis. A steep curve labeled Normal has a small open box. A flatter curve labeled ARDS has a wider shaded box for the same volume change." width="629" height="625">
+      <figcaption><b>Figure 313-1</b> Hypothetical pressure-volume curves of patients with normal lung function (normal) and acute respiratory distress syndrome (ARDS). A tidal volume breath of 0.5 L in the normal lung requires 8 cmH<sub>2</sub>O of pressure (<em>open box</em>), but in ARDS requires 28 cmH<sub>2</sub>O (<em>shaded box</em>).</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Both boxes are a 0.5 L breath. The normal box is narrow because the steep curve needs only 8 cmH<sub>2</sub>O. The ARDS box is wide because the flat curve needs 28 cmH<sub>2</sub>O for the same volume. Compliance is the slope: volume change divided by pressure change.</p></aside>
+    </figure>
+
+    <p>Ventilation is lifesaving when it restores oxygenation and corrects hypercapnia. The harm is at the two ends of the pressure–volume curve. Underinflation cycles alveoli through recruitment and collapse. Overinflation stretches them (Fig. 313-2). Together those processes are ventilator-induced lung injury, by barotrauma and by volume trauma.</p>
+    <p>The safest tidal breath sits where respiratory-system compliance is greatest: the smallest change in applied pressure produces the greatest increase in volume (the shaded segment in Fig. 313-2). To keep end-exhalation volume from falling into alveolar collapse, the ventilator holds a set positive pressure at end-exhalation — <dfn data-tip="Positive end-expiratory pressure. A clinician-set pressure that keeps the lung from falling back to collapse at the end of exhalation.">positive end-expiratory pressure (PEEP)</dfn> (Fig. 313-2B).</p>
+    <p>Lower tidal volume ventilation (goal 6 mL/kg of ideal body weight) can help prevent the end-inhalation, or “plateau,” pressure — measured just after flow stops at end-inhalation — from exceeding 30 cmH<sub>2</sub>O. That limit is what minimizes barotrauma and volume trauma–induced lung injury, especially in ARDS (Fig. 313-2C).</p>
+
+
+    <div class="widget" id="w-pbw">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>6 mL/kg from predicted body weight</h4></div>
+      <div class="w-body"><p class="w-note">Sex, height, and plateau pressure. The 6 and 4 mL/kg volumes use the equation in the note above.</p></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="n">8 vs 28</span><span class="l">cmH<sub>2</sub>O for the same 0.5 L breath, normal lung versus ARDS (Fig. 313-1)</span></div>
+      <div class="stat"><span class="n">6 mL/kg</span><span class="l">ideal body weight — the tidal-volume goal used to protect the lung</span></div>
+      <div class="stat"><span class="n">30</span><span class="l">cmH<sub>2</sub>O — plateau pressure this strategy tries not to exceed</span></div>
+    </div>
+
+    <figure class="fig" id="fig-313-2">
+      <img src="../assets/img/ch313/fig313-2.png" alt="An ARDS pressure-volume curve. Pressure in cmH2O is on the x-axis and volume on the y-axis. Labels mark A, alveolar collapse; B, optimal PEEP of 20 cmH2O; a shaded segment C, protective ventilation on the steep portion; and D, alveolar overdistension where the curve flattens." width="634" height="629">
+      <figcaption><b>Figure 313-2</b> Hypothetical pressure-volume curve of a patient with acute respiratory distress syndrome (ARDS), demonstrating optimal positive end-expiratory pressure (PEEP) and protective ventilation. A tidal volume breath of 0.5 L initiated at a PEEP of 20 cmH<sub>2</sub>O (B), after the area of greatest alveolar collapse (A). End inhalation occurs within the most compliant portion of the pressure-volume curve (C) and at a pressure &lt;30 cmH<sub>2</sub>O, before the area where lung overdistention occurs (D), minimizing lung injury.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start the breath at B, a PEEP of 20 cmH<sub>2</sub>O, after the collapse region A. End it at C, still on the steep compliant portion, before overdistention at D and before 30 cmH<sub>2</sub>O. The 0.5 L shaded segment is the protective tidal volume.</p></aside>
+    </figure>
+
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Plateau pressure is read just after flow stops at end-inhalation. It is the number the 6 mL/kg strategy is trying to hold at or below 30 cmH<sub>2</sub>O. Peak pressure during flow is not that number.</p></aside>
+
+    <div class="reveal" data-q="A 0.5 L breath needs 8 cmH2O in a normal lung and 28 cmH2O in ARDS. Why is the ventilator’s positive pressure, in a paralyzed patient, equal to the negative pressure the diaphragm would have had to make?">
+      <p>Inflation depends on transpulmonary pressure and on the elastic properties of lung and chest wall, not on which side of the airway the pressure is applied. With no spontaneous effort, the positive pressure required equals the negative inflation pressure of spontaneous breathing. The difference is that the ventilator removes the work, so the breath can be repeated without muscle fatigue.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="modes" data-toc="Modes">
+    <h2>MECHANICAL VENTILATION MODES</h2>
+    <p>Every mode sets or watches the same ingredients as a spontaneous breath: respiratory rate, tidal volume (V<sub>T</sub>), inspiratory flow rate and time, and the fraction of inspired oxygen (Fio<sub>2</sub>). PEEP is the extra variable that belongs only to positive-pressure ventilation, and the clinician sets it.</p>
+    <p>The mode is the contract about who controls those variables. Assist control (AC) gives the operator essentially complete control. Pressure support (PS) lets the patient control respiratory rate, V<sub>T</sub>, and flow (Table 313-1).</p>
+
+    <div class="table-block" id="table-313-1">
+      <p class="table-cap"><span class="t-label">Table 313-1</span><span class="t-title">Key Features of Commonly Used Mechanical Ventilation Modes</span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr>
+            <th scope="col">MODE</th>
+            <th scope="col">VARIABLES SET BY CLINICIAN (INDEPENDENT)</th>
+            <th scope="col">MONITORED VARIABLES (DEPENDENT)</th>
+            <th scope="col">ADVANTAGES</th>
+            <th scope="col">DISADVANTAGES</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Assist control–volume control</th>
+            <td>V<sub>T</sub><br>Respiratory rate<br>PEEP<br>Fio<sub>2</sub><br>Inspiratory flow rate</td>
+            <td>Peak inspiratory airway pressure<br>End-inhalation (plateau) pressure<br>V<sub>E</sub></td>
+            <td>Guarantee minimum V<sub>T</sub> and V<sub>E</sub><br>Control V<sub>T</sub>, limiting volume trauma</td>
+            <td>Barotrauma from high plateau pressure<br>Patient-ventilator dyssynchrony, increased work of breathing</td>
+          </tr>
+          <tr>
+            <th scope="row">Assist control–pressure control</th>
+            <td>Inspiratory driving pressure<br>Respiratory rate<br>PEEP<br>Fio<sub>2</sub></td>
+            <td>Tidal volume<br>V<sub>E</sub></td>
+            <td>Limit barotrauma (if patient respiratory efforts minimal)<br>Inspiratory flow can vary with patient effort (improved comfort/synchrony)</td>
+            <td>V<sub>t</sub> and V<sub>E</sub> not mandated; must monitor closely<br>Patient’s respiratory effort can lead to large V<sub>T</sub> and volume trauma</td>
+          </tr>
+          <tr>
+            <th scope="row">Pressure-regulated volume control</th>
+            <td>V<sub>T</sub><br>Respiratory rate<br>PEEP<br>Fio<sub>2</sub></td>
+            <td>Peak inspiratory airway pressure<br>End-inhalation (plateau) pressure<br>V<sub>E</sub></td>
+            <td>Patient effort can vary inspiratory flow, increasing comfort, and ventilator synchrony<br>Guarantee minimum V<sub>T</sub> and V<sub>E</sub></td>
+            <td>Variable patient effort can lead to V<sub>T</sub> larger than set V<sub>T</sub>; monitor to prevent volume trauma</td>
+          </tr>
+          <tr>
+            <th scope="row">Pressure support</th>
+            <td>Inspiratory pressure<br>PEEP<br>Fio<sub>2</sub></td>
+            <td>V<sub>T</sub><br>Respiratory rate<br>V<sub>E</sub></td>
+            <td>Patient effort preserved and controls V<sub>T</sub>, inspiratory flow, and respiratory rate, allowing for ventilator synchrony</td>
+            <td>Apnea and hypoventilation possible; must monitor respiratory rate, V<sub>T</sub>, and V<sub>E</sub> closely</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Abbreviations: Fio<sub>2</sub>, fraction of inspired oxygen; PEEP, positive end-expiratory pressure; V<sub>E</sub>, minute ventilation; V<sub>T</sub>, tidal volume.</p>
+      <p class="table-note">Not cells of this table. They are the axis labels of Figure 313-2, which the book prints in the same column: 100, 5 L, 2.5 L, 0.5 L, 90, 80, 70, 60, 50, 40, 30, 20, 10, −30, −20, −10, 0, Pressure (cmH<sub>2</sub>O), 10, 20, 30, 40, 50, 0, A, B.</p>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Volume control</h4>
+        <ul>
+          <li>You set V<sub>T</sub>. Minute ventilation has a floor.</li>
+          <li>Plateau pressure is the result of compliance, not a dial.</li>
+          <li>Flow is fixed. A patient who wants more flow fights the breath.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pressure control</h4>
+        <ul>
+          <li>You set driving pressure above PEEP, not V<sub>T</sub>.</li>
+          <li>Flow can rise with effort, which often feels better.</li>
+          <li>V<sub>T</sub> is not promised. Effort can make it dangerously large.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 id="assist-control">ASSIST CONTROL VENTILATION</h3>
+    <p>AC is the mode for patients who cannot safely share the work: deep sedation, or instability from acute respiratory failure or another critical illness. The clinician controls nearly every variable.</p>
+    <p>Most AC is volume control. The operator sets a V<sub>T</sub> and a respiratory rate, which assures a minimum minute ventilation (V<sub>E</sub>). Above that set rate, an inspiratory effort that the ventilator senses triggers another fully supported breath at the same V<sub>T</sub>. Inspiratory flow is also set by the operator. A dyspneic patient whose desired flow is higher than that set rate meets resistance on inhalation, feels distressed, and does more work. PEEP and Fio<sub>2</sub> are set here too.</p>
+    <p>Because V<sub>T</sub> is the independent variable, end-inhalation (plateau) pressure is dependent. Compliance writes it; the clinician does not. Inspiratory pressures must be monitored, therefore, to minimize barotrauma.</p>
+
+
+    <p>AC can also be pressure control ventilation (PCV). The set variable is an inspiratory, or “driving,” pressure instead of a tidal volume. Each breath raises airway pressure to that set amount above PEEP until inspiratory flow falls below a set threshold, and inhalation ends. The resulting tidal volume follows compliance.</p>
+    <p>In a sedated, paralyzed patient making no effort, the pressure that generates a tidal volume <em>x</em> on PCV equals the plateau pressure of volume control in the same patient with tidal volume set at <em>x</em>. Compliance changes, sometimes quickly, so tidal volume on PCV changes with it. Tidal volume and minute ventilation have to be watched: unlike volume control, nothing assures the delivered volume.</p>
+    <p>PCV is chosen when a high pressure would do harm and the goal is to limit peak airway pressure and lung-distending (plateau) pressure — ARDS, or fresh suture lines in airway or lung parenchyma after thoracic surgery. Flow and volume are dependent variables. The clinician does not set them, which is the opposite of volume control.</p>
+
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>A patient who is not paralyzed can pull. On PCV that pull drops circuit pressure below the set point for a moment. The ventilator answers by pouring in flow until the set pressure is restored. That breath’s flow rises, its tidal volume rises, and the pressure across the alveoli is the patient’s negative pressure plus the positive pressure you set (Fig. 313-3). Ventilators do not routinely measure or display that negative pressure, so the extra transalveolar pressure is easy to miss. Watch the tidal volume.</p></aside>
+
+    <figure class="fig" id="fig-313-3">
+      <img src="../assets/img/ch313/fig313-3.png" alt="A pressure-volume curve with two shaded boxes. Box A is a shorter, lighter rectangle low on the curve. Box B is a taller shaded rectangle that reaches a higher volume and extends farther along the pressure axis." width="646" height="629">
+      <figcaption><b>Figure 313-3</b> Hypothetical pressure-volume curve of a patient on pressure control ventilation, paralyzed (<em>A</em>) and breathing spontaneously (<em>B</em>). (<em>A</em>) Paralyzed patient (<em>light shaded box</em>): positive end-expiratory pressure (PEEP), 10 cmH<sub>2</sub>O; inspiratory (driving) pressure, 15 cmH<sub>2</sub>O; end-inhalation (plateau) pressure, 25 cmH<sub>2</sub>O; tidal volume (V<sub>T</sub>), 300 mL. (<em>B</em>) Breathing patient (<em>dark shaded box</em>): PEEP, 10 cmH<sub>2</sub>O; inspiratory (driving) pressure, 15 cmH<sub>2</sub>O; patient effort (negative “pulling” pressure), 10 cmH<sub>2</sub>O; end-inhalation (plateau) pressure displayed on ventilator, 25 cmH<sub>2</sub>O; net end-inhalation (transalveolar) pressure, 35 cmH<sub>2</sub>O; V<sub>T</sub>, 700 mL.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Same ventilator settings in both boxes: PEEP 10 cmH<sub>2</sub>O and driving pressure 15 cmH<sub>2</sub>O, so the screen still says plateau 25 cmH<sub>2</sub>O. Box A, paralyzed, is 300 mL. Box B adds a 10 cmH<sub>2</sub>O pull the screen does not show, so transalveolar pressure is 35 cmH<sub>2</sub>O and tidal volume is 700 mL.</p></aside>
+    </figure>
+
+    <div class="reveal" data-q="Paralyzed on PCV: PEEP 10, driving pressure 15, plateau 25, VT 300 mL. The same settings with the patient pulling 10 cmH2O: the ventilator still displays plateau 25, but VT is 700 mL. What pressure is the alveolus actually seeing, and why is the screen reassuring?">
+      <p>Net end-inhalation transalveolar pressure is 35 cmH<sub>2</sub>O: the patient’s negative pulling pressure (10) plus the positive pressure set by the clinician (the displayed plateau of 25). The ventilator does not routinely display that negative pressure, so 25 cmH<sub>2</sub>O looks controlled while volume has more than doubled. The clue on the screen is the rise in tidal volume.</p>
+    </div>
+
+    <h3 id="prvc">PRESSURE-REGULATED VOLUME CONTROL VENTILATION</h3>
+    <p>Flow sensors, pressure sensors, and microprocessors let a mode borrow from both volume and pressure control. Pressure-regulated volume control (PRVC) is fully supported. The clinician sets a target tidal volume, as in volume control, but the patient may breathe spontaneously and vary inspiratory flow, as in PCV. That usually improves comfort and synchrony.</p>
+    <p>PRVC senses inspiratory effort and applies the least positive pressure that reaches the target tidal volume. Effort changes from breath to breath, and the ventilator does not adapt instantly, so delivered tidal volume wanders. Where tidal volume must be tightly controlled to prevent volume trauma — ARDS, if the patient can still make a significant effort — use PRVC cautiously.</p>
+
+    <h3 id="pressure-support">PRESSURE SUPPORT VENTILATION</h3>
+    <p>Pressure support ventilation (PSV) resembles PCV with two absences: there is no mandated minute ventilation and no set mechanical rate. Every breath is patient-triggered and patient-controlled. The clinician sets Fio<sub>2</sub>, PEEP, and a maximum inspiratory pressure.</p>
+    <p>A negative-pressure effort is sensed; the ventilator raises pressure to the set inspiratory level and holds it until flow falls below a set threshold, often ~20% of peak inspiratory flow. Inhalation ends and pressure drops back to the set PEEP. Tidal volume is watched, not promised. It depends on compliance and on the patient sustaining the effort. Tidal volume, minute ventilation, and respiratory rate have to be followed closely, or hypopnea, apnea, and hypoventilation are missed.</p>
+    <p>PSV fits the patient who is less sedated and able to do respiratory work: the transition off the ventilator, or a tube that is there for airway protection rather than for a mandatory rate.</p>
+
+    <h3 id="niv">NONINVASIVE POSITIVE PRESSURE VENTILATION</h3>
+    <p>Noninvasive ventilation (NIV) is historically referred to positive-pressure ventilation delivered by a nasal or full-face mask. Continuous positive airway pressure (CPAP) is one continuous pressure. Bi-level positive airway pressure (BiPAP) uses different inspiratory and expiratory pressures. Most current noninvasive ventilators can also run full-support modes, including volume control.</p>
+    <p>NIV helps most when the cause of acute respiratory failure will turn around quickly, so prolonged support is unlikely.</p>
+
+    <div class="cards three">
+      <div class="card"><span class="tag">COPD, pH 7.25–7.35</span><h4>Moderate hypercarbia</h4><p>For a moderate acute hypercarbia from a COPD exacerbation, blood pH between 7.25 and 7.35, NIV reduces the need for endotracheal intubation and shortens hospital stay.</p></div>
+      <div class="card"><span class="tag">pH &lt;7.2</span><h4>Severe COPD acidosis</h4><p>More severe acute respiratory acidosis from a COPD exacerbation, blood pH &lt;7.2, generally needs mechanical ventilation through an endotracheal tube.</p></div>
+      <div class="card"><span class="tag">Edema</span><h4>Cardiogenic pulmonary edema</h4><p>NIV is an adjunct while diuresis and vasodilators rapidly improve gas exchange and respiratory mechanics.</p></div>
+    </div>
+
+    <p>With volume-support modes, NIV also treats chronic respiratory failure from restrictive disease — severe scoliosis, respiratory muscle weakness — and COPD complicated by chronic hypercapnia, where nocturnal NIV reduces COPD-related hospital admissions.</p>
+    <p>None of that removes the contraindications to ventilating without a secure airway (endotracheal tube or tracheostomy). The chapter names delirium, difficulty managing respiratory secretions, and hemodynamic instability, and lists the fuller set in Table 313-2.</p>
+
+    <div class="table-block" id="table-313-2">
+      <p class="table-cap"><span class="t-label">Table 313-2</span><span class="t-title">Common Contraindications to Noninvasive Ventilation</span></p>
+      <table class="data">
+        <thead>
+          <tr><th scope="col">Contraindication</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Inability to protect the airway, such as severe encephalopathy</td></tr>
+          <tr><td>High risk for aspiration, such as vomiting or severe upper gastrointestinal bleeding</td></tr>
+          <tr><td>Difficulty clearing respiratory secretions</td></tr>
+          <tr><td>Facial trauma or surgery</td></tr>
+          <tr><td>Upper airway obstruction or compromise</td></tr>
+          <tr><td>Significant hemodynamic instability</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="reveal" data-q="COPD exacerbation, pH 7.28, tiring but protecting the airway and clearing secretions. A second patient has the same history and pH 7.15 with vomiting. Who is a NIV candidate?">
+      <p>The first patient sits in the 7.25–7.35 window, where NIV reduces intubation and shortens hospital stay. The second is below pH 7.2, which generally requires an endotracheal tube, and vomiting is a high aspiration risk — a contraindication to NIV even before the pH is considered. Delirium, uncleared secretions, facial trauma or surgery, upper-airway compromise, and significant hemodynamic instability are the other reasons not to ventilate without a secure airway.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="strategies" data-toc="Gas exchange">
+    <h2>STRATEGIES TO OPTIMIZE GAS EXCHANGE ON MECHANICAL VENTILATION</h2>
+    <p>Once the mode is chosen, two problems remain: arterial oxygen and arterial carbon dioxide. They are not fixed by the same knob, and chasing one can injure the lung you are using to fix the other.</p>
+
+    <h3 id="arterial-oxygenation">ARTERIAL OXYGENATION</h3>
+    <p>The best partial pressure of arterial oxygen (Pao<sub>2</sub>) and the best pulse-oximeter saturation (Spo<sub>2</sub>) on a ventilator are still uncertain. Tissue hyperoxia can cause oxidative injury. Some clinical studies of ventilated patients suggest worse outcomes with a higher Fio<sub>2</sub> and when Pao<sub>2</sub> often reaches supraphysiologic levels. Even so, randomized studies comparing conservative oxygen delivery to a more liberal oxygen strategy have not demonstrated a clear advantage to conservative oxygen delivery.</p>
+
+
+    <aside class="callout evidence"><p class="callout-title">Evidence</p><p>In ARDS, a lower Pao<sub>2</sub> of 55–70 mmHg (Spo<sub>2</sub> 88–92%) versus a higher, more physiologic Pao<sub>2</sub> of 90–105 mmHg (Spo<sub>2</sub> &gt;96%) did not lower mortality. Adverse events, including mesenteric ischemia, were more frequent in the lower-Pao<sub>2</sub> group.</p></aside>
+
+    <p>Targets are therefore individualized. Mild hyperoxia may be harmful during recovery from ischemic brain injury. Conversely, lower Pao<sub>2</sub> levels (&lt;55–70 mmHg) may be less optimal, as in ARDS with bowel dysfunction. Whatever the target, a supraphysiologic Pao<sub>2</sub> (&gt;100 mmHg) has no shown clinical benefit, so sustained hyperoxia should be avoided.</p>
+
+    <p>Arterial hypoxemia that will not yield to ordinary ventilator settings is common in severe acute lung disease, especially ARDS. In general, think about extra interventions when the Fio<sub>2</sub> requirement is &gt;0.6 or the Pao<sub>2</sub>:Fio<sub>2</sub> ratio is &lt;150 mmHg.</p>
+
+    <ol class="steps">
+      <li><b>PEEP at the lower inflection point.</b> Adequate PEEP keeps alveoli from collapsing in exhalation and improves oxygenation by cutting ventilation/perfusion (V̇/Q̇) mismatch and shunt in atelectatic lung. Ideally PEEP sits at the lower inflection point of the most compliant region of the pressure–volume curve (Fig. 313-2B). Although optimal PEEP may improve arterial oxygenation, achieving best PEEP has not been shown to improve clinical outcomes definitively and may have deleterious effects, including barotrauma with pneumothorax and hypotension from decreasing venous return to the right ventricle.
+      </li>
+      <li><b>Neuromuscular blockade, only for refractory hypoxemia.</b> Patients with refractory hypoxemia are often dyspneic and make significant efforts dyssynchronous with the ventilator despite deep sedation, which spoils ventilation and prevents optimal V̇/Q̇ matching. Neuromuscular blockade can be very effective at restoring effective mechanical ventilation and optimizing gas exchange. Although a necessary intervention at times, neuromuscular blockade does not improve overall outcomes in ARDS, can contribute to critical illness myopathy, and requires adequately deep sedation to prevent conscious paralysis; thus, it should be used only when necessary to treat refractory hypoxemia.
+      </li>
+      <li><b>Prone position in ARDS.</b> In ARDS, diseased lung is predominantly dependent, and placing the patient in a prone position for extended periods can significantly improve arterial oxygenation. The role of prone positioning in other disease states is unknown and can be associated with adverse events unless performed by a trained team, such as dislodging endotracheal tubes and central venous catheters.
+      </li>
+      <li><b>Inhaled pulmonary vasodilator.</b> Drug delivered into the airway improves perfusion of ventilated units, so V̇/Q̇ matching and oxygenation improve. Inhaled prostacyclins, such as epoprostenol, and nitric oxide are the agents in common use. On average they raise the Pao<sub>2</sub>:Fio<sub>2</sub> ratio by 20–30 mmHg.</li>
+      <li><b>Consider ECMO.</b> Hypoxemia refractory to these multiple interventions may require consideration of transitioning to extracorporeal membrane oxygenation (<a href="#ecmo">ECMO; see below</a>).
+      </li>
+    </ol>
+
+    <div class="reveal" data-q="ARDS, Fio2 0.7, Pao2 90 mmHg. The bedside team wants the saturation at 99% and a PEEP ‘as high as the blood pressure allows.’ What does the chapter actually support?">
+      <p>Fio<sub>2</sub> above 0.6 (here 0.7) and a Pao<sub>2</sub>:Fio<sub>2</sub> of about 129 mmHg, which is below 150, are reasons to add interventions, starting with adequate PEEP at the lower inflection point. A sustained Pao<sub>2</sub> above 100 mmHg has no shown benefit, so a saturation chase to 99% is not a goal. Best PEEP has not been shown to improve outcomes definitively and can cause pneumothorax and hypotension from lost venous return. Individualize: even mild hyperoxia may be harmful after ischemic brain injury, and lower Pao<sub>2</sub> levels (&lt;55–70 mmHg) may be less optimal when ARDS coexists with bowel dysfunction. That lower arm, 55–70 mmHg versus 90–105 mmHg, did not lower mortality, and mesenteric ischemia was more frequent in it.</p>
+    </div>
+
+    <h3 id="hypercapnia">HYPERCAPNIA</h3>
+    <p>Excess CO<sub>2</sub> production (VCO<sub>2</sub>) is the rare cause: fever, sepsis, overfeeding, thyrotoxicosis. Almost all other hypercapnia is inadequate alveolar ventilation (V<sub>A</sub>). Dead-space fraction (V<sub>D</sub>) — the part of each breath that does not exchange CO<sub>2</sub> — has risen relative to minute ventilation (V<sub>E</sub>):</p>
+    <p>V<sub>A</sub> = V<sub>E</sub> (1 – V<sub>D</sub>/V<sub>T</sub>).</p>
+    <p>Normal physiologic dead space is about 150 mL (~2 mL/kg). In a 500-mL tidal breath, V<sub>D</sub>/V<sub>T</sub> is 0.3. In ARDS, dead space rises in lung that is ventilated but poorly perfused, while the tidal volume is kept low. A modest rise of V<sub>D</sub> to 200 mL with a V<sub>T</sub> of 300 mL makes V<sub>D</sub>/V<sub>T</sub> 0.66, and hypercapnia develops easily.</p>
+
+    <div class="hbars" aria-label="Dead-space fraction in the chapter’s two worked examples">
+      <div class="hbar"><span class="lab">Normal, 150/500</span><span class="track"><span class="fill" style="--v:30%"></span><span class="val">0.3</span></span></div>
+      <div class="hbar"><span class="lab">ARDS example, 200/300</span><span class="track"><span class="fill" style="--v:66%"></span><span class="val">0.66</span></span></div>
+    </div>
+    <p class="table-note">The bars are the chapter’s two arithmetic examples, not a population. 150/500 is 0.3. 200/300 is 0.66.</p>
+
+    <div class="widget" id="w-vent-gas">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Dead space, minute ventilation, alveolar ventilation</h4></div>
+      <div class="w-body"><p class="w-note">Set tidal volume, dead space, and rate. VA = VE (1 − VD/VT), with the chapter’s 0.3 and 0.66 examples as presets.</p></div>
+    </div>
+
+    <p>With 6 mL/kg ventilation for ARDS, the resulting acute respiratory acidosis is usually managed by raising the rate, up to 30 breaths/min. The acidosis is often tolerated down to a pH of 7.2 — so-called “permissive hypercapnia.” If acidosis keeps worsening, the options are an intravenous alkalinizing infusion (sodium bicarbonate or tromethamine) or accepting a larger V<sub>T</sub>.</p>
+
+    <div class="compare">
+      <div>
+        <h4>ARDS, low tidal volume</h4>
+        <ul>
+          <li>V<sub>T</sub> goal 6 mL/kg ideal body weight.</li>
+          <li>Rate may rise, up to 30 breaths/min, to clear CO<sub>2</sub>.</li>
+          <li>Acidosis often tolerated down to a pH of 7.2 before bicarbonate, tromethamine, or a larger V<sub>T</sub>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Severe obstruction</h4>
+        <ul>
+          <li>Rate usually 9–12 breaths/min, not 30.</li>
+          <li>Moderate V<sub>T</sub>, 7–9 mL/kg, minute ventilation about 10 L/min.</li>
+          <li>A higher minute ventilation usually worsens trapping, V<sub>D</sub>/V<sub>T</sub>, hypercapnia, and barotrauma.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>In severe exacerbations of obstructive lung disease — COPD and status asthmaticus — hypercapnia and acute respiratory acidosis are common even after intubation. Average values after the initial intubation are a Paco<sub>2</sub> of 65 mmHg and a blood pH of 7.20. Alveolar ventilation fails because capillary compression in overdistended, hyperinflated lung creates dead space. Raising minute ventilation, by rate or by tidal volume, then often makes hypercapnia worse: gas trapping increases and V<sub>D</sub>/V<sub>T</sub> rises.</p>
+    <p>The optimal ventilator strategy for severe obstructive lung disease physiology entails using lower respiratory rates, usually 9–12 breaths/min, and moderate tidal volumes (7–9 mL/kg) to maintain a minute ventilation of ~10 L/min. Higher minute ventilation usually worsens hyperinflation and can cause barotrauma.</p>
+
+
+    <p>Dyspneic patients will drive the rate up if you let them. Deeper sedation, and occasionally neuromuscular blockade, is used until the bronchial obstruction responds to medical therapy.</p>
+    <p>Permissive hypercapnia limits barotrauma and volume trauma. It is not free. Hypercapnia raises intracranial pressure, vasoconstricts the pulmonary arteries, and can depress cardiac contractility (Table 313-3). The balance has to include the patient’s other diseases — acute neurologic injury and the risk of a critical rise in intracranial pressure, for example.</p>
+
+    <div class="table-block" id="table-313-3">
+      <p class="table-cap"><span class="t-label">Table 313-3</span><span class="t-title">Adverse Effects of Hypercapnia<sup>a</sup></span></p>
+      <table class="data">
+        <thead>
+          <tr><th scope="col">Effect</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pulmonary arterial vasoconstriction (possible worsening of right heart failure)</td></tr>
+          <tr><td>Rightward shift of the oxyhemoglobin curve</td></tr>
+          <tr><td>Cerebral vasodilation</td></tr>
+          <tr><td>Increased intracranial pressure</td></tr>
+          <tr><td>Sympathetic-adrenal stimulation</td></tr>
+          <tr><td>Reduced cardiac contractility (especially in the presence of β-adrenergic blocking therapy)</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Some effects decrease if cellular pH is corrected.</p>
+    </div>
+
+    <aside class="callout def"><p class="callout-title">Definition</p><p>Permissive hypercapnia is the deliberate tolerance of respiratory acidosis, often down to pH 7.2, so that tidal volume and minute ventilation can stay in a range that limits barotrauma and volume trauma.</p></aside>
+
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Treating a Paco<sub>2</sub> of 65 mmHg in status asthmaticus by doubling the rate. In severe obstruction that move increases gas trapping and dead-space fraction, so hypercapnia and barotrauma get worse. The target band is 9–12 breaths/min and about 10 L/min, not the ARDS ceiling of 30.</p></aside>
+
+    <div class="reveal" data-q="Status asthmaticus, just intubated, Paco2 65 mmHg, pH 7.20. Why is a rate of 24 the wrong correction, and what minute ventilation are you aiming near?">
+      <p>Dead space here is from capillary compression in overdistended lung. Raising rate or tidal volume increases gas trapping and V<sub>D</sub>/V<sub>T</sub>, so CO<sub>2</sub> often rises rather than falls. The chapter’s strategy is a rate of usually 9–12 breaths/min, tidal volume 7–9 mL/kg, and minute ventilation about 10 L/min. Sedation, and sometimes neuromuscular blockade, stops the patient from driving a higher rate until bronchodilators work. These average post-intubation numbers — Paco<sub>2</sub> 65 mmHg, pH 7.20 — are expected, not a signal to abandon that limit.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="complications" data-toc="Complications">
+    <h2>COMPLICATIONS OF MECHANICAL VENTILATION</h2>
+    <p>The tube, the pressure, and the days on the ventilator each cause their own injuries. Risk climbs when ventilation lasts more than 7 days, but several of the complications start earlier than that.</p>
+
+    <h3 id="airway">AIRWAY</h3>
+    <p>Endotracheal intubation and mechanical ventilation cause pulmonary and extrathoracic complications, especially beyond 7 days. Upper-airway injuries from the tube itself include vocal-cord trauma (edema, avulsion, paralysis), tracheal stricture from granulation tissue, and tracheomalacia.</p>
+    <p>Vocal-cord injury produces postextubation stridor (PES) and sometimes a return trip to the tube. Risk factors are a prolonged (&gt;7 days) or traumatic intubation, a large tube, a previous episode of PES, and head or neck surgery or trauma. Patients who carry those risks should have the cuff deflated and be checked for air passing around it — the cuff leak test. No leak means an approximate 30% risk of PES. Look for the cause, and do not pull the tube until that process is treated.</p>
+
+    <h3 id="cardiopulmonary">ADVERSE CARDIOPULMONARY EFFECTS OF POSITIVE-PRESSURE VENTILATION</h3>
+    <p>High intrathoracic pressure — a sustained inspiratory plateau above 30 cmH<sub>2</sub>O, or a high PEEP — produces the barotrauma cluster: worsening acute lung injury, pneumomediastinum, pneumothorax, and even pneumoperitoneum.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Left ventricle</h4>
+        <ul>
+          <li>Positive pressure can improve left-sided failure.</li>
+          <li>It lowers left-ventricular preload and afterload.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Right ventricle</h4>
+        <ul>
+          <li>Right-ventricular failure and pulmonary arterial hypertension can worsen.</li>
+          <li>Preload falls, and afterload rises because pulmonary vascular resistance rises.</li>
+          <li>Weigh this before a high-pressure strategy in severe right-sided heart disease.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>Blunted central venous return also causes upper- and lower-extremity edema, especially when IV fluids are aggressive and the underlying illness is leaking fluid out of vessels.</p>
+
+    <h3 id="vap">VENTILATOR-ASSOCIATED PNEUMONIA</h3>
+    <p>The tube violates airway defenses, sedation blunts cough, and micro-aspiration carries bacteria into the lower respiratory tract. Ventilator-associated pneumonia (VAP) occurs in up to 15% of mechanically ventilated patients and causes death in nearly 50% of those who develop it.</p>
+    <p>VAP is a lower-respiratory infection that begins ≥48 h after mechanical ventilation starts. All three of the following are required:</p>
+    <ol class="steps">
+      <li><b>A new opacity.</b> New pulmonary opacities on the chest x-ray.</li>
+      <li><b>A clinical change.</b> Fever, increased sputum, leukocytosis, or a step-up in support such as a higher Fio<sub>2</sub> or PEEP.</li>
+      <li><b>A lower-tract culture.</b> Positive culture from deep endotracheal suctioning, or from bronchoscopy — bronchoalveolar lavage or protected endobronchial brushing.</li>
+    </ol>
+    <p>The usual pathogens are hospital bacteria: <em>Staphylococcus aureus</em>, <em>Pseudomonas aeruginosa</em>, and other enteric gram-negative rods. When VAP is suspected, early empiric therapy is an intravenous β-lactam with broad gram-negative activity: piperacillin-tazobactam, cefepime, or ceftazidime. Adding vancomycin or linezolid for methicillin-resistant <em>S. aureus</em> (MRSA), or a carbapenem for multidrug-resistant enteric gram-negative rods, depends on local ICU infection-control data or on that patient’s own risk. Narrow the regimen to the respiratory cultures when you can. Total treatment is 7 days.</p>
+    <p>Prevention belongs in a standard bundle, because morbidity and mortality are high. Interventions supported by trials:</p>
+    <ul>
+      <li>Head of the bed elevated to at least 30–45° — a 70% VAP reduction compared with supine.</li>
+      <li>An endotracheal tube with a suction port above the cuff, to clear secretions that would otherwise be aspirated — a 50% VAP reduction.</li>
+      <li>Minimizing ventilator-circuit changes, which prevents bacterial entry.</li>
+      <li>Hand hygiene before the circuit is handled.</li>
+    </ul>
+    <p>Practices with uncertain value in reducing VAP but still reasonable include limiting deep tracheal suctioning, daily sedation interruption, and routine mouth and dental care.</p>
+
+
+    <h3 id="other-complications">OTHER</h3>
+    <p>The physiologic stress of ventilation, plus sedation and neuromuscular blockade, causes extrathoracic disease. The common ones are gastrointestinal stress ulcers and bleeding, deep venous thrombosis and pulmonary embolism, sleep disruption and delirium, and critical illness–associated myopathy that sometimes itself prolongs ventilation. Bundles should include a daily interruption of sedatives with an assessment for extubation, and prophylaxis against deep venous thrombosis.</p>
+
+    <div class="reveal" data-q="No cuff leak, and a new fever with a new opacity on day 3. Which number is the stridor risk, and what empiric antibiotic does the chapter start for suspected VAP?">
+      <p>No cuff leak carries an approximate 30% risk of postextubation stridor; delay extubation and treat the cause. The fever, new opacity, and timing ≥48 h after ventilation starts meet two of the three VAP requirements; a lower-tract culture is the third. Empiric therapy starts with an intravenous β-lactam active against gram-negative rods — piperacillin-tazobactam, cefepime, or ceftazidime — not automatic vancomycin or a carbapenem. Those are added for local resistance or patient-level risk. Narrow to cultures and treat for 7 days.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="liberation" data-toc="Liberation">
+    <h2>LIBERATION FROM MECHANICAL VENTILATION</h2>
+    <p>“Weaning” is the usual word, and it implies that once positive pressure starts, the patient is dependent on it. Respiratory-muscle weakness from prolonged ventilation does occur, but only in a minority. Treating removal as a wean extends unnecessary ventilator time by up to 40%. Liberation should be active: ask often whether the patient is ready for spontaneous breathing, which is mostly a question of whether the process that caused the failure has resolved (Fig. 313-4).</p>
+
+    <p>Screen every day. The chapter’s readiness criteria are:</p>
+    <ul>
+      <li>The underlying disease process has improved.</li>
+      <li>The patient is awake and largely off sedative medications.</li>
+      <li>Fio<sub>2</sub> ≤0.5, PEEP &lt;8 cmH<sub>2</sub>O, and Sao<sub>2</sub> &gt;88%.</li>
+      <li>Hemodynamics are stable.</li>
+      <li>Respiratory secretions are manageable and the cough is adequate.</li>
+    </ul>
+    <p>If those are met, do a spontaneous breathing trial (SBT). Positive pressure is set just high enough to offset the resistance of the tube, usually 5–7 cmH<sub>2</sub>O, and the patient breathes spontaneously for 30 to 120 min. A pass means the patient looks comfortable overall — no marked anxiety or diaphoresis — and has a respiratory rate &lt;35, Sao<sub>2</sub> &gt;90%, systolic blood pressure between 90 and 180 mmHg, and a heart-rate change of &lt;20%. Patients who pass have a &gt;70% chance of successful extubation.</p>
+    <p>A protocol that pairs readiness screening with an SBT produces 25% fewer ventilator days and a 10% decrease in ICU length of stay compared with traditional weaning. Minute ventilation, negative inspiratory force, and the respiratory rate–to–tidal volume ratio (Tobin index) all correlate with success, but leaning on them instead of the trial itself delays extubation.</p>
+
+    <p>Even after a passed SBT, some patients fail extubation. The risk factors are age &gt;65, congestive heart failure, COPD, an Acute Physiology and Chronic Health Enquiry (APACHE-II) score &gt;12, body mass index (BMI) &gt;30, significant secretions, more than two medical comorbidities, and &gt;7 days on mechanical ventilation.</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>As printed, this sentence and the Fig. 313-4 caption expand APACHE as <span class="book-as-printed">Acute Physiology and Chronic Health Enquiry</span> (the caption says “Enquiry II”). Corrected: Acute Physiology and Chronic Health Evaluation. The acronym and the score cutoff of &gt;12 printed here are unchanged. <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2887099/">Vincent and Moreno, Clinical review: scoring systems in the critically ill, Critical Care, 2010</a></p>
+    </aside>
+
+    <p>Patients with those risk factors who go straight from extubation to noninvasive support — high-flow oxygen or positive-pressure NIV — have significantly lower rates of reintubation and of returning to the ventilator. NIV is indicated when hypercapnia follows extubation. For everyone else, high-flow oxygen may be preferable: similar efficacy against reintubation, and generally more comfortable than NIV.</p>
+    <p>Many things can fail a trial or force reintubation. The processes that commonly keep ventilation going are critical illness myopathy and polyneuropathy, myocardial ischemia, congestive heart failure, vascular and extravascular volume overload, delirium, malnutrition, and electrolyte abnormalities (hypophosphatemia, hypokalemia, and hypomagnesemia). Look for them, and treat them, when discontinuation fails.</p>
+
+    <figure class="fig" id="fig-313-4">
+      <img src="../assets/img/ch313/fig313-4.png" alt="A flowchart titled as an algorithm for stopping mechanical ventilation. Daily assessment asks whether the patient is ready to extubate. Yes leads to a spontaneous breathing trial. A pass leads to extubation. Recurrent failure or high risk leads to high-flow oxygen or noninvasive ventilation, then success if respiratory status is stable or improved. No paths return to continued mechanical ventilation or to failure and reintubation. Side boxes list readiness criteria and high-risk factors." width="1076" height="682">
+      <figcaption><b>Figure 313-4</b> Algorithm for discontinuing mechanical ventilation. APACHE-II, Acute Physiology and Chronic Health Enquiry II; BMI, body mass index; COPD, chronic obstructive pulmonary disease; PEEP, positive end-expiratory pressure; NIV, noninvasive ventilation.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start at the daily question, not at the tube. “No” on readiness or on the breathing trial returns to continued ventilation. “Yes,” then extubate. If failure recurs or the high-risk list is present, use high-flow oxygen or NIV; stability after that is success off the ventilator. The side boxes are the readiness items (including Fio<sub>2</sub> &lt;0.5, PEEP &lt;8 cmH<sub>2</sub>O, Sao<sub>2</sub> &gt;88%) and the high-risk markers.</p></aside>
+    </figure>
+
+    <div class="widget" id="w-liberate">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Extubation path</h4></div>
+      <div class="w-body"><p class="w-note">Check the daily screen, the breathing trial, and the high-risk list. The trace follows Fig. 313-4.</p></div>
+    </div>
+
+    <p class="channel-pip" style="--pip: var(--alarm)"><i></i><span>Alarm — not ready, or the trial is not a pass: stay on the ventilator</span></p>
+    <p class="channel-pip" style="--pip: var(--trace)"><i></i><span>Stable channel — trial passed; extubate, with high-flow oxygen or NIV if risk is high</span></p>
+
+    <div class="reveal" data-q="The SBT was comfortable, rate 24, Sao2 94%, systolic pressure 128, heart rate up 8%. The patient is 70, has COPD, and has been intubated 9 days. Why not trust a Tobin index instead, and what support follows the tube coming out?">
+      <p>The trial is a pass (comfort, rate &lt;35, Sao<sub>2</sub> &gt;90%, systolic pressure 90–180, heart-rate change &lt;20%), so the chance of successful extubation is &gt;70%. Minute ventilation, negative inspiratory force, and the Tobin index correlate with success but delay extubation when they are used instead of the trial. Age &gt;65, COPD, and &gt;7 days are high-risk markers. Immediate high-flow oxygen or NIV lowers reintubation. If hypercapnia is present after extubation, NIV is indicated; otherwise high-flow oxygen may be preferable because efficacy is similar and comfort is better.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ecmo" data-toc="ECMO">
+    <h2>EXTRACORPOREAL GAS EXCHANGE</h2>
+    <p>Some patients still have life-threatening hypoxemia, refractory respiratory acidosis, or barotrauma after ordinary ventilator care. They may be candidates for salvage with extracorporeal gas exchange: blood leaves the body, a device adds oxygen and removes CO<sub>2</sub>, and blood returns. The procedure is usually called ECMO. Modern membranes do both jobs and replace the lung’s gas exchange.</p>
+    <p>A circuit is three parts: vascular cannulas that drain and return blood, a pump, and a gas-exchange membrane. How much respiratory support and how much circulatory support you get depends on where the blood is returned and how fast it flows (Table 313-4).</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Shock + lungs</span><h4>VA-ECMO</h4><p>A central venous cannula (V) drains blood and a central arterial cannula (A) returns it. Flow is high, up to 6 L/min, and the circuit provides mechanical circulatory support as well as gas exchange.</p></div>
+      <div class="card"><span class="tag">Lungs, no shock</span><h4>VV-ECMO</h4><p>Both cannulas are central venous. Flow is still relatively high, 2–5 L/min, because the tissues still need oxygen delivery. There is no arterial return and no circulatory support.</p></div>
+      <div class="card"><span class="tag">CO<sub>2</sub> only</span><h4>ECCO<sub>2</sub>R</h4><p>When the lungs can oxygenate but cannot clear CO<sub>2</sub> — severe obstructive exacerbations — a venovenous circuit at low flow, 0.25–2 L/min, is often enough. That is extracorporeal CO<sub>2</sub> removal (ECCO<sub>2</sub>R).</p></div>
+    </div>
+
+    <div class="table-block" id="table-313-4">
+      <p class="table-cap"><span class="t-label">Table 313-4</span><span class="t-title">Main Types and Key Features of Extracorporeal Gas Exchange</span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr>
+            <th scope="col">TERM</th>
+            <th scope="col">DESCRIPTION</th>
+            <th scope="col">KEY FEATURES</th>
+            <th scope="col">IMPORTANT TECHNICAL NOTES</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">VA-ECMO (venoarterial extracorporeal membrane oxygenation)</th>
+            <td>Deoxygenated blood drains via venous catheter to a pump and membrane oxygenator; blood is then returned to the arterial system</td>
+            <td>Circulatory and respiratory support</td>
+            <td>Requires large vascular catheters (16–30 Fr)<br>Higher blood flow rates (2–6 L/min)</td>
+          </tr>
+          <tr>
+            <th scope="row">VV-ECMO (venovenous-ECMO)</th>
+            <td>Deoxygenated blood drains via venous catheter to a pump and membrane oxygenator; blood is then returned to the venous system</td>
+            <td>Respiratory support</td>
+            <td>Requires large vascular catheters (20–30 Fr)<br>Higher blood flow rates (2–5 L/min)</td>
+          </tr>
+          <tr>
+            <th scope="row">ECCO<sub>2</sub>R (extracorporeal CO<sub>2</sub> removal)</th>
+            <td>Venous catheter drains blood to a CO<sub>2</sub> removal device; blood then returns via a venous catheter</td>
+            <td>Partial respiratory support, CO<sub>2</sub> removal only</td>
+            <td>Requires smaller vascular catheters (14–18 Fr)<br>Lower blood flow rates (0.25–2 L/min)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>A process called extracorporeal CO<sub>2</sub> removal (ECCO<sub>2</sub>R) is the low-flow option above. ECMO practice keeps changing, including hybrid circuits. If a patient on ordinary VA-ECMO develops asymmetric hypoxia in the upper body, an extra venous return catheter in an internal jugular vein can deliver more oxygenated blood. That hybrid is V (removal)–VA (dual arterial and venous return)–ECMO. Some centers also field mobile teams, so a patient too unstable to travel can be placed on ECMO and then moved to an ECMO center.</p>
+
+
+    <p>Better pumps, membranes, and cannulas have reduced complications, but the procedure is still resource-intensive. Adverse events include cannula-site hemorrhage and vascular injury, catheter-related infection, pneumothorax, pulmonary and gastrointestinal hemorrhage, limb ischemia, intracranial hemorrhage, and disseminated intravascular coagulation (DIC).</p>
+    <p>Outcomes remain promising, including for severe respiratory failure from SARS-CoV-2 infection treated with ECMO. However, the overall mortality benefit from ECMO, especially in ARDS, remains unclear.</p>
+
+
+    <p>Selection is therefore the safety step. Besides having already exhausted ordinary ventilatory support, the patient considered for ECMO should have a reversible illness or be eligible for heart and/or lung transplant, no chronic severe end-organ disease (for example severe kidney disease), no contraindication to systemic anticoagulation, a good functional status before the acute illness, and a good neurologic prognosis.</p>
+
+    <div class="reveal" data-q="Two patients fail the ventilator. One is in shock and profoundly hypoxemic. The other has status asthmaticus, adequate oxygenation, and a rising Paco2. Which circuit, and about what blood flow, for each?">
+      <p>Shock plus full respiratory support is VA-ECMO: venous drainage, arterial return, flow up to 6 L/min (the table’s range is 2–6 L/min), with large catheters (16–30 Fr). The asthma physiology, if the lungs still oxygenate, is ECCO<sub>2</sub>R: venovenous, CO<sub>2</sub> removal only, smaller catheters (14–18 Fr), flow 0.25–2 L/min. VV-ECMO (20–30 Fr, 2–5 L/min) is the middle case — respiratory support without shock. Upper-body hypoxia on VA-ECMO is the hybrid V-VA circuit, with an added internal-jugular venous return.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further reading">
+    <h2>FURTHER READING</h2>
+    <p>The chapter’s reference list, kept as printed. One citation has a volume error; the correction sits with that entry.</p>
+    <details class="more">
+      <summary>Eight references <span class="hint">as printed, plus one correction</span></summary>
+      <div class="body">
+        <ol>
+          <li>Acute Respiratory Distress Syndrome Network et al: Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome. N Engl J Med 342:1301, 2000.</li>
+          <li>Barrot L et al: Liberal or conservative oxygen therapy for acute respiratory distress syndrome. N Engl J Med 328:999, 2020.
+            <aside class="beyond" data-kind="correction" data-label="Correction">
+              <p>As printed: <span class="book-as-printed">N Engl J Med 328:999, 2020.</span> Corrected: N Engl J Med 2020;382:999–1008 (doi 10.1056/NEJMoa1916431). The volume number is the error; this is the liberal-versus-conservative oxygen trial in ARDS that the chapter summarizes earlier. <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8008781/">Young, Gladwin, and Capdevila, Is less really more for oxygen therapy in patients with acute respiratory failure?, Anaesthesia Critical Care and Pain Medicine, 2021</a></p>
+            </aside>
+          </li>
+          <li>Bertini P et al: ECMO in COVID-19 patients: A systematic review and meta-analysis. J Cardiothorac Vasc Anesth 36:2700, 2022.</li>
+          <li>Girard T et al: An official American Thoracic Society clinical practice guideline: Liberation from mechanical ventilation in critically ill adults. Rehabilitation protocols, ventilator liberation protocols, and cuff leak tests. Am J Respir Crit Care Med 195:120, 2017.</li>
+          <li>Hernandez G et al: Effect of post extubation high-flow nasal cannula vs non-invasive ventilation on reintubation and post extubation respiratory failure in high-risk patients: A randomized clinical trial. JAMA 316:1565, 2016.</li>
+          <li>Moss M et al: Early neuromuscular blockade in the acute respiratory distress syndrome. N Engl J Med 380:1997, 2019.</li>
+          <li>Murphy PB et al: Effect of home noninvasive ventilation with oxygen therapy vs oxygen therapy alone on hospital readmission or death after an acute COPD exacerbation. A randomized clinical trial. JAMA 317:2177, 2017.</li>
+          <li>Tramm R et al: Extracorporeal membrane oxygenation for critically ill adults. Cochrane Database Syst Rev 1:CD010381, 2015.</li>
+        </ol>
+      </div>
+    </details>
+    <div class="reveal" data-q="The Barrot citation is printed as N Engl J Med 328:999, 2020. What is wrong with that line?">
+      <p>The volume is the error. The liberal-versus-conservative oxygen trial in ARDS that the chapter summarizes is N Engl J Med 2020;382:999–1008. The page keeps the printed citation and marks the correction beside it. The trial’s finding, already in the oxygenation section, was that the lower Pao<sub>2</sub> target did not reduce mortality.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Mechanical Ventilatory Support">
+      [
+        {"q": "Does the lung care whether inflation pressure is positive or negative?", "a": "No. Transpulmonary pressure is the same whether the ventilator pushes or the diaphragm and chest wall pull. What changes on the ventilator is that the work of breathing is removed."},
+        {"q": "Fig. 313-1: pressure for a 0.5 L breath, normal lung versus ARDS?", "a": "8 cmH2O in the normal lung (open box) and 28 cmH2O in ARDS (shaded box)."},
+        {"q": "What two processes make ventilator-induced lung injury?", "a": "Underinflation, which cycles alveoli through recruitment and collapse, and overinflation. The chapter names the injury barotrauma and volume trauma."},
+        {"q": "Where on the pressure-volume curve should the tidal breath sit?", "a": "Where compliance is greatest: the smallest pressure change produces the largest volume change. That is the steep portion, before overdistention."},
+        {"q": "What is PEEP for?", "a": "A set positive pressure at end-exhalation so lung volume does not fall into the region of alveolar collapse."},
+        {"q": "Low tidal volume goal, and the plateau pressure it protects?", "a": "6 mL/kg ideal body weight, so end-inhalation plateau pressure, measured just after flow stops, does not exceed 30 cmH2O."},
+        {"q": "When is assist-control the usual mode?", "a": "When the patient cannot safely share the work: deep sedation, or instability from acute respiratory failure or another critical illness."},
+        {"q": "In volume control, what is guaranteed and what is not?", "a": "Set VT and rate guarantee a minimum minute ventilation. Plateau pressure is dependent on compliance and must be watched."},
+        {"q": "Why can a set inspiratory flow increase work of breathing?", "a": "A dyspneic patient who wants a higher flow than the set rate meets resistance on inhalation and does more work."},
+        {"q": "What does pressure-control set instead of tidal volume?", "a": "An inspiratory driving pressure above PEEP. The breath ends when inspiratory flow falls below a set threshold. VT then follows compliance."},
+        {"q": "Paralyzed patient: PCV pressure for a volume x equals what?", "a": "The plateau pressure of volume control in the same patient with tidal volume set at x."},
+        {"q": "What is the hidden harm when a patient breathes on pressure control?", "a": "Flow and VT rise. Transalveolar pressure equals the patient’s negative pull plus the set positive pressure, and the ventilator usually does not display the pull."},
+        {"q": "Fig. 313-3: paralyzed versus breathing numbers?", "a": "Both: PEEP 10 and driving pressure 15, displayed plateau 25. Paralyzed VT 300 mL. Breathing: pull of 10, transalveolar pressure 35, VT 700 mL."},
+        {"q": "What does PRVC promise, and what is the trap in ARDS?", "a": "It targets a tidal volume but lets flow vary with effort. Effort can make VT larger than the set target, so use it cautiously when volume trauma is the risk."},
+        {"q": "What does pressure support not set?", "a": "No mandatory rate and no guaranteed tidal volume. Apnea, hypopnea, and hypoventilation have to be watched. Cycle-off is often about 20% of peak inspiratory flow."},
+        {"q": "COPD: which pH range favors NIV, and which generally needs a tube?", "a": "pH 7.25 to 7.35: NIV reduces intubation and shortens hospital stay. pH below 7.2 generally needs an endotracheal tube."},
+        {"q": "Name the contraindications to NIV.", "a": "Cannot protect the airway (severe encephalopathy), high aspiration risk, uncleared secretions, facial trauma or surgery, upper-airway obstruction, and significant hemodynamic instability. The text also names delirium."},
+        {"q": "What did the ARDS lower-versus-higher oxygen trial show?", "a": "Pao2 55–70 mmHg (Spo2 88–92%) versus 90–105 mmHg (Spo2 above 96%) did not lower mortality. Mesenteric ischemia and other adverse events were more frequent in the lower group."},
+        {"q": "When should rescue steps for hypoxemia be considered?", "a": "When Fio2 is above 0.6 or Pao2:Fio2 is below 150 mmHg. There is no benefit to a sustained Pao2 above 100 mmHg."},
+        {"q": "What do inhaled epoprostenol and nitric oxide do, on average?", "a": "On average they raise the Pao2:Fio2 ratio by 20–30 mmHg by improving perfusion of ventilated units."},
+        {"q": "Write the alveolar ventilation equation.", "a": "VA = VE (1 − VD/VT). Most hypercapnia is a high dead-space fraction, not excess CO2 production."},
+        {"q": "Normal and ARDS dead-space examples?", "a": "Normal dead space is about 150 mL (~2 mL/kg): 150/500 = 0.3. The ARDS example is 200 mL dead space and VT 300 mL, VD/VT 0.66."},
+        {"q": "How low is permissive hypercapnia usually taken in ARDS?", "a": "Often to pH 7.2, with rates up to 30 breaths/min on 6 mL/kg. Progressive acidosis may need bicarbonate or tromethamine, or a larger VT."},
+        {"q": "Ventilator targets in severe obstruction?", "a": "Rate usually 9–12, VT 7–9 mL/kg, minute ventilation about 10 L/min. Higher minute ventilation worsens trapping. Typical values just after intubation: Paco2 65 mmHg, pH 7.20."},
+        {"q": "List the adverse effects of hypercapnia.", "a": "Pulmonary arterial vasoconstriction, a rightward oxyhemoglobin shift, cerebral vasodilation, higher intracranial pressure, sympathetic-adrenal stimulation, and weaker contractility, especially on a beta-blocker. Some effects ease if cellular pH is corrected."},
+        {"q": "No cuff leak: what is the approximate risk?", "a": "About a 30% risk of postextubation stridor. Delay tube removal until the cause is treated. Risks include more than 7 days, traumatic intubation, a large tube, prior stridor, and head or neck surgery or trauma."},
+        {"q": "How does positive pressure affect the left and right ventricles?", "a": "It can help left-sided failure by lowering preload and afterload. It can worsen right-ventricular failure by lowering preload and raising afterload and pulmonary vascular resistance."},
+        {"q": "Define VAP and its three requirements.", "a": "A lower-tract infection at or after 48 hours of ventilation, with a new opacity, a clinical change (fever, sputum, leukocytosis, or more Fio2 or PEEP), and a positive lower-tract culture."},
+        {"q": "First empiric antibiotic and duration for suspected VAP?", "a": "An intravenous beta-lactam with broad gram-negative activity: piperacillin-tazobactam, cefepime, or ceftazidime. Vancomycin, linezolid, or a carbapenem only for local or patient risk. Narrow to cultures. Treat 7 days."},
+        {"q": "Which VAP prevention steps have trial support, and by how much?", "a": "Head of bed 30–45 degrees, a 70% VAP reduction versus supine; a suction port above the cuff, a 50% VAP reduction; fewer circuit changes; hand hygiene before touching the circuit."},
+        {"q": "What does a passed spontaneous breathing trial predict, and what does a protocol add?", "a": "Greater than 70% chance of successful extubation. Screening plus an SBT: 25% fewer ventilator days and a 10% shorter ICU stay than traditional weaning."},
+        {"q": "SBT settings and pass limits?", "a": "Usually 5–7 cmH2O for 30–120 minutes. Pass: comfortable, rate below 35, Sao2 above 90%, systolic pressure 90–180 mmHg, heart-rate change below 20%."},
+        {"q": "Who is at high risk after a passed trial, and what support do they get?", "a": "Age over 65, heart failure, COPD, APACHE-II over 12, BMI over 30, heavy secretions, more than two comorbidities, or more than 7 ventilator days. Immediate high-flow oxygen or NIV. Hypercapnia: NIV. Others: high-flow oxygen may be preferable."},
+        {"q": "VA-ECMO, VV-ECMO, and ECCO2R in one line each?", "a": "VA: circulatory plus respiratory support, 16–30 Fr, flow 2–6 L/min. VV: respiratory support, 20–30 Fr, 2–5 L/min. ECCO2R: CO2 removal only, 14–18 Fr, 0.25–2 L/min."},
+        {"q": "Who is a reasonable ECMO candidate?", "a": "Ordinary ventilation already exhausted; reversible disease or heart and/or lung transplant candidate; no severe chronic end-organ failure; able to receive anticoagulation; good function before this illness; good neurologic prognosis."},
+        {"q": "Why is a slow wean the wrong default?", "a": "Muscle weakness from prolonged ventilation is a minority outcome. Treating liberation as a wean can extend ventilator time by up to 40%. Ask daily whether the cause of failure has resolved."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Mechanical Ventilatory Support">
+      [
+        {"q": "A COPD exacerbation has pH 7.30, moderate hypercarbia, a patent airway, and secretions the patient can clear. Best first ventilatory support?", "options": ["Intubate now, because any respiratory acidosis needs a secure airway", "Noninvasive ventilation", "Pressure support through a new tracheostomy", "Venovenous ECMO"], "answer": 1, "explain": "pH 7.25–7.35 is the window where NIV reduces intubation and shortens hospital stay. A tube is the usual step when pH is below 7.2, not at 7.30. A tracheostomy and ECMO are not the first move for moderate hypercarbia that is expected to turn around quickly."},
+        {"q": "Volume-control assist in ARDS. VT is 6 mL/kg ideal body weight and the plateau pressure is 34 cmH2O. Which statement matches the chapter?", "options": ["Plateau pressure is the driving pressure you set, so 34 is the chosen target", "Tidal volume is not guaranteed in volume control, so the plateau can be ignored", "Plateau pressure is set by compliance; the 6 mL/kg approach is meant to keep it from exceeding 30 cmH2O", "Raising inspiratory flow is how you drive plateau pressure below 10 cmH2O"], "answer": 2, "explain": "In volume control VT is independent and plateau pressure is dependent on compliance. It is measured after flow stops, so turning up flow is not how you lower it. The low-tidal-volume strategy exists to keep that plateau from exceeding 30 cmH2O. Ignoring it misses the main harm of volume control, which is barotrauma from a high plateau."},
+        {"q": "Pressure control: PEEP 10 cmH2O, driving pressure 15, the patient is pulling 10 cmH2O, the ventilator still displays plateau 25, and VT has risen from 300 to 700 mL. Transalveolar pressure?", "options": ["35 cmH2O", "25 cmH2O", "15 cmH2O", "10 cmH2O"], "answer": 0, "explain": "Fig. 313-3: net transalveolar pressure is the negative pull plus the set positive pressure, 35 cmH2O, while the screen still shows 25. The displayed 25 is reassuring and wrong. 15 is only the set driving pressure, and 10 is only the patient’s pull. The jump from 300 to 700 mL is the clue that the alveolus is seeing more than the display."},
+        {"q": "Which mode guarantees neither a respiratory rate nor a tidal volume?", "options": ["Assist control–volume control", "Pressure-regulated volume control", "Assist control–pressure control", "Pressure support"], "answer": 3, "explain": "Pressure support is entirely patient-triggered. There is no set mechanical rate, and VT is monitored but not assured, so apnea and hypoventilation are possible. Volume control guarantees VT and minute ventilation. PRVC targets a VT. Pressure-control assist does not guarantee VT, but it does have a set rate."},
+        {"q": "Day 3 of ventilation: new pulmonary opacity, fever, and a higher PEEP. Cultures are not back. What does the chapter start empirically for suspected VAP?", "options": ["Vancomycin for every patient, because MRSA is assumed", "An intravenous β-lactam with broad gram-negative activity, such as piperacillin-tazobactam, cefepime, or ceftazidime", "A carbapenem for every patient", "Inhaled nitric oxide"], "answer": 1, "explain": "Early empiric therapy is that β-lactam. Vancomycin, linezolid, or a carbapenem are added only when local ICU data or the patient’s own risk say so, not automatically. Nitric oxide is an oxygenation adjunct, not treatment for pneumonia. Timing beyond 48 hours, a new opacity, and a clinical change fit VAP; a lower-tract culture is still required, and the course is narrowed and kept to 7 days."},
+        {"q": "Severe asthma, just intubated, Paco2 65 mmHg, pH 7.20. Which change is most likely to worsen the hypercapnia?", "options": ["A rate of 10 breaths/min with minute ventilation near 10 L/min", "Deeper sedation so the patient cannot drive a high rate", "Doubling the rate so minute ventilation rises well above 10 L/min", "Giving more expiratory time so the previous breath can leave"], "answer": 2, "explain": "In severe obstruction, dead space comes from overdistention. Raising rate or tidal volume increases gas trapping and VD/VT, so CO2 and barotrauma often get worse. The chapter’s target is a rate of usually 9–12, VT 7–9 mL/kg, and minute ventilation about 10 L/min. Sedation, and sometimes paralysis, is how you stop the patient from driving the rate up. A Paco2 of 65 and pH of 7.20 are the average values just after intubation, not a reason to abandon that limit."},
+        {"q": "There is no cuff leak before a planned extubation. Approximate risk of postextubation stridor?", "options": ["30%", "70%", "15%", "50%"], "answer": 0, "explain": "No cuff leak means about a 30% risk of postextubation stridor, and the tube stays until the cause is treated. Greater than 70% is the chance of successful extubation after a passed breathing trial, a different event. Up to 15% is how often VAP occurs, and nearly 50% is the mortality among patients who develop VAP."},
+        {"q": "The spontaneous breathing trial was a pass. The patient is 72, has COPD, has been ventilated 9 days, and is hypercapnic as the tube comes out. Best next support?", "options": ["Reintubate now, because age over 65 cancels a passed trial", "Extubate to room air; a favorable Tobin index replaces the trial", "Stay on volume control and wean the rate over several more days", "Extubate to noninvasive ventilation"], "answer": 3, "explain": "Age over 65, COPD, and more than 7 days are high-risk features, but a passed trial still supports extubation and predicts a greater than 70% chance of success. Immediate noninvasive support lowers reintubation. Hypercapnia after extubation is specifically an indication for NIV; high-flow oxygen is the comfort-favoring choice when there is no hypercapnia. A Tobin index should not override the trial, and a slow wean can add up to 40% unnecessary ventilator time."},
+        {"q": "Which pairing is the lower oxygen target in the ARDS trial this chapter cites, and what happened?", "options": ["Pao2 90–105 mmHg; mortality fell and mesenteric ischemia was rarer", "Pao2 55–70 mmHg or Spo2 88–92%; mortality did not fall, and mesenteric ischemia was more frequent", "Spo2 above 96%; this was the conservative arm", "Pao2 above 100 mmHg; this level is required for benefit"], "answer": 1, "explain": "The lower arm was Pao2 55–70 mmHg or Spo2 88–92%, against a higher physiologic arm of 90–105 mmHg or Spo2 above 96%. Mortality did not fall, and adverse events including mesenteric ischemia were more common with the lower target. Spo2 above 96% is the higher arm, not the conservative one. A sustained Pao2 above 100 mmHg has no shown benefit."},
+        {"q": "Dead space is 200 mL and tidal volume is 300 mL. VD/VT?", "options": ["0.3", "0.15", "0.66", "2.0"], "answer": 2, "explain": "200/300 is 0.66, the chapter’s ARDS example, where hypercapnia develops easily because so little of each small breath participates in gas exchange. 0.3 is the normal example, about 150 mL of dead space in a 500 mL breath. A ratio of 2 would mean dead space twice the tidal volume, which is not this example."},
+        {"q": "The patient is in shock and the lungs cannot oxygenate or ventilate despite a fully optimized ventilator. Which circuit fits?", "options": ["VA-ECMO, flow in the range of about 2–6 L/min", "ECCO2R at 0.25–2 L/min", "Pressure support alone", "VV-ECMO, because shock is a reason to avoid an arterial cannula"], "answer": 0, "explain": "Shock plus full respiratory support is VA-ECMO: venous drainage, arterial return, large catheters (16–30 Fr), and higher flow (table 2–6 L/min; the text says up to 6 L/min) so the circuit also supports the circulation. VV-ECMO is respiratory support without shock. ECCO2R only removes CO2, at low flow, when the lungs can still oxygenate. Pressure support does not replace either function."},
+        {"q": "Which set of observations is a passed spontaneous breathing trial?", "options": ["Anxious and diaphoretic, rate 28, Sao2 91%, systolic pressure 110", "Comfortable, rate 26, Sao2 93%, systolic pressure 150, heart rate up 10%", "Comfortable, rate 40, Sao2 94%, systolic pressure 160", "Comfortable, rate 24, Sao2 91%, systolic pressure 186"], "answer": 1, "explain": "A pass requires comfort without marked anxiety or diaphoresis, rate below 35, Sao2 above 90%, systolic pressure between 90 and 180 mmHg, and heart-rate change below 20%. The first set fails comfort. Rate 40 fails the rate limit. Systolic pressure 186 is above 180. The second set meets every limit. The support level during the trial is usually 5–7 cmH2O for 30–120 minutes, which is the setting, not one of these pass signs."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

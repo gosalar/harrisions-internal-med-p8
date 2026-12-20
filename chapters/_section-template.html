@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-part="{{PART}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch {{N}} · {{PAGE_TITLE}} — Harrison’s 22e · Part {{PART}}</title>
+<meta name="description" content="{{ONE_LINE_DESCRIPTION}}">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/{{SECTION_ID}}.js"></script>
+<!-- Page-only styles go in one <style> block here, scoped under this page's widget ids, using CSS variables only. -->
+</head>
+<body data-ch="{{N}}" data-section="{{SECTION_ID}}" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="{{N}}">
+    <p class="eyebrow">Part {{PART}} · Chapter {{N}} · Page {{K}} of {{PAGES}}</p>
+    <h1>{{PAGE_TITLE}}</h1>
+    <p class="authors">{{CHAPTER_TITLE}} · {{AUTHORS}}</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~{{MINUTES}} min</span>
+      <span class="chip">{{FIGURES}} figures</span>
+      <span class="chip">{{TABLES}} tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">{{LEDE: why this page matters to a practising internist, in two sentences}}</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>{{OBJECTIVE}}</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>{{IDEA}}</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="{{SLUG}}">
+    <h2>{{BOOK HEADING}}</h2>
+    <p>…</p>
+    <div class="reveal" data-q="{{QUESTION}}"><p>{{ANSWER}}</p></div>
+  </section>
+
+  <!-- Book table:  <div class="table-block" id="table-{{N}}-1"> … </div>   (id is required)
+       Book figure: <figure class="fig" id="fig-{{N}}-1"> … </figure>     (id is required)
+       Correction:  <aside class="beyond" data-kind="correction" data-label="Correction"> … <a class="source" href="https://…">Title, publisher, year</a></aside>
+       A statement that is no longer true adds data-date="YYYY-MM" and data-label="Correction · YYYY".
+       Do not add data-kind="addition" or data-kind="update". -->
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · {{PAGE_TITLE}}">
+      [
+        {"q": "Question?", "a": "Answer."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · {{PAGE_TITLE}}">
+      [
+        {"q": "Stem?", "options": ["A", "B", "C", "D"], "answer": 1, "explain": "Why B is right and the others are not."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

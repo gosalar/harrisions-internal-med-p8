@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Critical Care Medicine — Harrison’s 22e · Part 8 study companion</title>
+<meta name="description" content="An interactive study companion for Part 8 of Harrison’s Principles of Internal Medicine, 22nd edition: Critical Care Medicine.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="assets/js/site-data.js"></script>
+<script defer src="assets/js/search-index.js"></script>
+<script defer src="assets/js/site.js"></script>
+</head>
+<body data-root=".">
+<main class="home-wrap" id="main">
+
+  <section class="home-hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Harrison’s Principles of Internal Medicine · 22e · Part 8</p>
+      <h1>Critical Care Medicine</h1>
+      <p class="hero-lede">Critical care is the discipline of failing organs: how to judge severity, how to support breathing and circulation, and how to stop the ICU from adding injuries of its own. These chapters run from the first bedside assessment through ARDS and the ventilator, shock and sepsis, pump failure, cardiac arrest, and the nervous system in the unit.</p>
+      <div class="hero-actions">
+        <a class="btn primary" id="continue-btn" href="chapters/ch311-s1.html">Start with Chapter 311</a>
+        <button class="btn" type="button" onclick="document.getElementById('search-btn').click()">Search Part 8</button>
+      </div>
+    </div>
+    <div class="hero-monitor">
+      <div class="mon-screen">
+        <div class="mon-top"><span class="mon-ch">ART · sample trace</span><span class="mon-state is-alarm">MAP low</span></div>
+        <svg class="mon-wave" viewBox="0 0 360 88">
+          <path class="is-alarm" d="M0 62 H28 L40 62 L52 22 L64 48 L76 40 L100 62 H148 L160 62 L172 26 L184 50 L196 42 L220 62 H268 L280 62 L292 24 L304 48 L316 40 L340 62 H360"/>
+        </svg>
+        <div class="mon-vitals">
+          <div class="mon-vital is-alarm"><span class="mon-ch">HR</span><b>118</b><small>/min</small></div>
+          <div class="mon-vital is-alarm"><span class="mon-ch">MAP</span><b>64</b><small>mmHg</small></div>
+          <div class="mon-vital is-warn"><span class="mon-ch">SpO₂</span><b>94</b><small>%</small></div>
+          <div class="mon-vital is-warn"><span class="mon-ch">RR</span><b>28</b><small>/min</small></div>
+        </div>
+        <p class="mon-alarm is-alarm">Illustrative numbers, not a patient. Read the label with the colour.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="home-stats" id="home-stats"><div class="stat"><span class="n">8</span><span class="l">chapters on 13 pages</span></div><div class="stat"><span class="n" id="overall-progress">0%</span><span class="l">of Part 8 marked as understood on this device</span></div><div class="stat"><span class="n" id="sections-done">0/—</span><span class="l">sections completed</span></div><div class="stat"><span class="n">41</span><span class="l">interactive tools, 30 figures, 379 flashcards and 161 self-test questions</span></div></div>
+
+  <div class="home-section-title"><h2>Chapters</h2><p>The stripe is that chapter’s channel. The ring fills as you mark sections understood.</p></div>
+  <div class="ch-grid" id="chapter-grid"></div>
+
+  <div class="home-section-title"><h2>Bedside threads</h2><p>Four routes through the part. Open a chapter when its pages are built.</p></div>
+  <div class="themes">
+    <article class="theme-tile" data-channel="shock">
+      <h3>The first hour of shock</h3>
+      <p>Separate an empty tank, a dilated circulation, a failing pump, and an obstruction before more fluid or a vasopressor is a reflex.</p>
+      <p class="tile-meta">Ch 314 · 315 · 316</p>
+    </article>
+    <article class="theme-tile" data-channel="air">
+      <h3>The lung and the ventilator</h3>
+      <p>Name the respiratory failure, then choose a mode that exchanges gas without injuring the lung you are trying to rest.</p>
+      <p class="tile-meta">Ch 311 · 312 · 313</p>
+    </article>
+    <article class="theme-tile" data-channel="arrest">
+      <h3>When the circulation stops</h3>
+      <p>Shockable or not, then the minutes after return of circulation. Most sudden deaths still occur in people who looked low-risk.</p>
+      <p class="tile-meta">Ch 317</p>
+    </article>
+    <article class="theme-tile" data-channel="neuro">
+      <h3>The brain in the unit</h3>
+      <p>Edema, perfusion, encephalopathy, and weakness. The monitor on the wall does not examine the nervous system for you.</p>
+      <p class="tile-meta">Ch 311 · 318</p>
+    </article>
+  </div>
+
+  <div class="home-section-title"><h2>How to use this site</h2></div>
+  <div class="howto">
+    <div><b>Read in sections</b>Each chapter is split into pages. Tick “Mark as understood” when a section clicks, and that chapter’s ring fills from the baseline.</div>
+    <div><b>Think, then reveal</b>Dashed boxes pose a question. Answer it before you open the trace.</div>
+    <div><b>Work the monitor</b>Every page has an interactive model. Set the numbers, then read why the pattern changed.</div>
+    <div><b>Corrections</b>A dashed box marked Correction sits beside the printed sentence when a number, name, or recommendation in the book is wrong. Each one names its source.</div>
+    <div><b>Review</b>Each page ends with flashcards and a self-test. A chapter review gathers them.</div>
+    <div><b>Find anything</b>Press <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>K</kbd> to search the whole part, tables included.</div>
+  </div>
+
+  <footer class="site-foot" style="max-width:none">Study companion built from <i>Harrison’s Principles of Internal Medicine, 22nd edition</i>, Part 8: Critical Care Medicine. Progress, notes and quiz answers are stored only in this browser.</footer>
+</main>
+</body>
+</html>

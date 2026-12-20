@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+  <rect width="960" height="420" fill="#f5f8fb"/>
+  <g font-family="Segoe UI, sans-serif" fill="#10202c">
+    <text x="24" y="36" font-size="18" font-weight="700">Four arterial sketches — study diagram, not a recording</text>
+    <text x="24" y="58" font-size="13" fill="#3e5364">Amplitude stands for pulse pressure. A low baseline stands for a low mean pressure. Colour repeats the label.</text>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">
+    <text x="36" y="100" fill="#0c6848">Hypovolemic</text>
+    <text x="270" y="100" fill="#a32018">Distributive</text>
+    <text x="504" y="100" fill="#0e5f86">Cardiogenic</text>
+    <text x="738" y="100" fill="#7a5400">Obstructive</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#0c6848" d="M28 200 H70 L82 168 L94 188 L106 200 H150 L162 168 L174 188 L186 200 H230"/>
+    <path stroke="#a32018" d="M262 220 H300 L316 120 L332 170 L348 220 H390 L406 120 L422 170 L438 220 H480"/>
+    <path stroke="#0e5f86" d="M496 210 H538 L550 182 L562 198 L574 210 H618 L630 182 L642 198 L654 210 H700"/>
+    <path stroke="#7a5400" d="M730 205 H770 L790 175 L810 205 H850 L870 178 L890 205 H930"/>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="13" fill="#243646">
+    <text x="36" y="260">Cool skin, flat veins,</text>
+    <text x="36" y="278">narrow pulse pressure</text>
+    <text x="270" y="260">Warm skin, wide</text>
+    <text x="270" y="278">pulse pressure</text>
+    <text x="504" y="260">Cool skin, distended</text>
+    <text x="504" y="278">veins, narrow pressure</text>
+    <text x="738" y="260">Cool and congested;</text>
+    <text x="738" y="278">the block is mechanical</text>
+    <text x="24" y="340" font-size="14" font-weight="700" fill="#10202c">How the sketches differ</text>
+    <text x="24" y="366">Hypovolemia and cardiogenic shock both look narrow and low. Neck veins and the lung exam separate an empty tank from a full one.</text>
+    <text x="24" y="388">Distributive shock keeps a wide swing with a low diastolic. Obstruction can copy cardiogenic shock until ultrasound finds the cause.</text>
+  </g>
+</svg>

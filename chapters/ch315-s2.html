@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en" data-part="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 315 · CLINICAL MANIFESTATIONS AND MANAGEMENT — Harrison’s 22e · Part 8</title>
+<meta name="description" content="Recognize sepsis and septic shock, start the right antimicrobial on the book’s clock, resuscitate perfusion, and support each failing organ.">
+<meta name="theme-color" content="#e7eef3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch315-s2.js"></script>
+<style>
+#w-screen .mon-wave path, #w-resus .mon-wave path, #w-abx .mon-wave path { stroke: var(--mon-trace); }
+#w-screen .mon-wave path.is-alarm, #w-resus .mon-wave path.is-alarm { stroke: var(--mon-alarm); }
+#w-abx .w-select { width: 100%; margin: 0 0 12px; }
+#w-screen .w-grid, #w-resus .w-grid, #w-abx .w-grid { min-width: 0; }
+#w-screen .w-choices button, #w-resus .w-choices button, #w-abx .w-choices button { max-width: 100%; white-space: normal; }
+</style>
+</head>
+<body data-ch="315" data-section="ch315-s2" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="315">
+    <p class="eyebrow">Part 8 · Chapter 315 · Page 2 of 2</p>
+    <h1>CLINICAL MANIFESTATIONS AND MANAGEMENT</h1>
+    <p class="authors">Sepsis and Septic Shock · Jeffrey R. Strich, Daniel S. Chertow</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~40 min</span>
+      <span class="chip">0 figures</span>
+      <span class="chip">2 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Sepsis has no gold-standard test, and a quarter of patients admitted to an ICU as septic later prove to have a mimic. Survival depends on the clock: name shock, give an antimicrobial that covers the likely organisms, restore perfusion with crystalloid and norepinephrine, and then protect each organ the illness injures.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Separate Sepsis-3 sepsis, septic shock, and qSOFA, and say what each cutoff does not prove.</li>
+    <li>Choose the 1-hour or 3-hour antimicrobial clock and an empiric regimen from the site, resistance risk, and host.</li>
+    <li>Resuscitate septic shock with crystalloid, a vasopressor order, and a mean arterial pressure target, including when 30 mL/kg may be wrong.</li>
+    <li>Match brain, heart, lung, kidney, liver, gut, and blood complications to the book’s findings and treatment thresholds.</li>
+    <li>Name the host-directed therapies that failed, and the discharge plan the 2021 guidelines ask for.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Diagnosis is the whole picture. Initial labs, cultures ideally before antibiotics, and focused imaging come first, and infection that is not confirmed must be rechecked.</li>
+      <li>Sepsis is suspected or confirmed infection plus a SOFA rise of ≥2. Septic shock adds a vasopressor to keep mean arterial pressure &gt;65 mmHg and lactate &gt;2 mmol/L after fluid. qSOFA ≥2 flags poor outcome; the 2021 guidelines endorse no single screen.</li>
+      <li>In bacterial septic shock, each hour of delay in appropriate antibiotics is tied to about a 7–8% mortality rise. Give them within 1 hour of shock. Without shock, if the diagnosis is uncertain, look for 3 hours, then treat if no alternative appears.</li>
+      <li>Norepinephrine is the first vasopressor for a mean arterial pressure ≥65 mmHg, then vasopressin, then epinephrine. Hydrocortisone 200 mg/d if vasopressors continue. Avoid starch. Dynamic volume checks beat central venous pressure.</li>
+      <li>Organ support is threshold-based: SpO<sub>2</sub> 90–96% and 6–8 mL/kg if ventilated for ARDS; renal replacement for acidemia, hyperkalemia, uremia, or overload, and bicarbonate only if pH ≤7.2; blood products for bleeding at the printed cutoffs; hemoglobin kept &gt;7.0 g/dL.</li>
+      <li>No FDA-approved host-directed drug exists for bacterial sepsis. Half of initial survivors are readmitted within a year, and one in six die in that year.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="manifestations" data-toc="How sepsis presents">
+    <h2>CLINICAL MANIFESTATIONS AND MANAGEMENT</h2>
+    <p>There is no gold-standard diagnostic test. Sepsis is a judgment built from epidemiologic, demographic, clinical, laboratory, radiologic, and microbiologic findings, not from one number on the monitor.</p>
+    <p>The opening picture is often nonspecific: fever, tachycardia, lethargy, and myalgias, with or without a localizing clue such as cough, pyuria, or abdominal pain, and with or without end-organ dysfunction such as oliguria or altered mental status.</p>
+
+    <h3 id="first-look">What to collect before you commit</h3>
+    <div class="cards two">
+      <div class="card"><span class="tag">Bedside</span><h4>History and examination</h4><p>A focused history and physical examination look for symptoms and the physical signs of sepsis, including a source you can drain or remove.</p></div>
+      <div class="card"><span class="tag">Labs</span><h4>First blood work</h4><p>Complete blood count with differential, basic metabolic panel, liver function test, serum lactate, coagulation panel, urinalysis, and point-of-care pathogen testing when it is available.</p></div>
+      <div class="card"><span class="tag">Cultures</span><h4>Before the first dose</h4><p>Culture blood and other sites that may be infected, such as urine, sputum, and wound, ideally before antimicrobials, so the result can name the organism and narrow therapy.</p></div>
+      <div class="card"><span class="tag">Images</span><h4>Look where the source might be</h4><p>Focused imaging by x-ray, computed tomography, or ultrasound of sites such as lung and abdomen supports the diagnosis and guides source control.</p></div>
+    </div>
+
+    <h3 id="mimics">Sepsis mimics</h3>
+    <p>The differential is wide, and it is not limited to the list below. Keep these groups in view whenever infection is assumed but not shown:</p>
+    <ul>
+      <li>Noninfectious inflammatory febrile syndromes, including connective tissue diseases and vasculitides.</li>
+      <li>Heart failure and other noninfectious causes of pneumonitis or lung injury.</li>
+      <li>Noninfectious abdominal syndromes, including mesenteric ischemia and inflammatory bowel disease.</li>
+      <li>Hypotension from noninfectious causes, including hypovolemia, autonomic dysfunction, and adrenal insufficiency.</li>
+    </ul>
+    <div class="stats">
+      <div class="stat"><span class="n">25%</span><span class="l">of septic patients admitted to an ICU were later judged to have a mimic</span></div>
+      <div class="stat"><span class="n">Heart</span><span class="l">and lung led the mimics: heart failure, cardiac arrest, noninfectious COPD</span></div>
+    </div>
+    <p>In that ICU study the most common mimics were cardiovascular, for example heart failure and cardiac arrest, and respiratory, for example noninfectious chronic obstructive pulmonary disease. If infection is not confirmed, continuous reevaluation for an alternative diagnosis is imperative.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>A sepsis label that is never revisited. The 25% figure is a reason to keep looking, not a reason to withhold antibiotics from someone who is in bacterial septic shock.</p></aside>
+    <div class="reveal" data-q="An ICU patient was admitted as septic. The lungs are clear of consolidation, ultrasound shows a grossly enlarged heart, and there is no microbiologic source. What does the book say you must do?">
+      <p>Keep reevaluating. About 25% of such admissions were mimics, most often cardiovascular (heart failure, cardiac arrest) or respiratory (noninfectious chronic obstructive pulmonary disease). Sepsis has no gold-standard test, so an unconfirmed infection is not a closed case.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="recognizing" data-toc="Recognizing sepsis">
+    <h2>RECOGNIZING SEPSIS</h2>
+    <p>Early recognition and appropriate antibiotics for bacterial septic shock have been associated with lower mortality. The 2023 CDC Hospital Sepsis Program Core Elements guidance and the 2021 Surviving Sepsis Campaign guidelines therefore want hospitals to run a dedicated sepsis improvement program, with standard operating procedures for screening and early treatment.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Sepsis (Sepsis-3, operationalized)</h4>
+        <ul>
+          <li>Suspected or confirmed infection.</li>
+          <li>SOFA score increased by ≥2 from the patient’s baseline.</li>
+          <li>This is a consensus way to use the updated Sepsis-3 definitions. It is not qSOFA.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Septic shock</h4>
+        <ul>
+          <li>The patient already meets sepsis criteria.</li>
+          <li>A vasopressor is required to keep mean arterial pressure &gt;65 mmHg.</li>
+          <li>Lactate is &gt;2 mmol/L despite fluid resuscitation.</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout def"><p class="callout-title">qSOFA, as printed</p><p>The quick (q)SOFA score was proposed for faster screening. One point each for respiratory rate ≥22 breaths/min, a Glasgow Come Scale score &lt;15 (this is the Glasgow Coma Scale; “Come” is the printed wording), and systolic blood pressure ≤100 mmHg. A qSOFA score ≥2 is associated with poor outcome. It is more specific, although less sensitive, than SIRS criteria for finding end-organ dysfunction due to infection.</p></aside>
+
+    <div class="acronym" aria-label="qSOFA points">
+      <div><span class="letter">R</span><div class="body"><b>≥22 breaths/min</b>Respiratory rate.</div></div>
+      <div><span class="letter">G</span><div class="body"><b>Glasgow Coma Scale &lt;15</b>Printed as “Glasgow Come Scale.”</div></div>
+      <div><span class="letter">S</span><div class="body"><b>Systolic ≤100 mmHg</b>≥2 points: poor outcome, not a sepsis diagnosis.</div></div>
+    </div>
+
+    <p>Other proposed screens include the National Early Warning Score, the Modified Early Warning Score, and the artificial intelligence–based Targeted Real-Time Early Warning System. Each tool has advantages and limitations, and none is preferentially endorsed for sepsis screening by the 2021 Surviving Sepsis Campaign guidelines.</p>
+
+    <div class="widget" id="w-screen">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>qSOFA and the septic-shock criteria</h4></div>
+      <div class="w-body"><p class="w-note">Set the rate, the coma scale, the systolic pressure, and the lactate. The screen applies the book’s cutoffs only.</p></div>
+    </div>
+
+    <div class="reveal" data-q="Respiratory rate 24, Glasgow Coma Scale 15, systolic pressure 110, lactate 3.4 mmol/L, and norepinephrine is required to keep mean arterial pressure above 65 mmHg after fluid. Infection is suspected. Is qSOFA ≥2? Are septic-shock criteria met?">
+      <p>qSOFA is 1 (only the respiratory rate). That does not rule sepsis out, and it does not define shock. Septic-shock criteria are met if this is sepsis and a vasopressor is required for mean arterial pressure &gt;65 mmHg with lactate &gt;2 mmol/L despite fluid. qSOFA and the shock definition answer different questions.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="initial-management" data-toc="First hours">
+    <h2>INITIAL SEPSIS MANAGEMENT</h2>
+    <p>The first treatment bundle is perfusion, an antimicrobial, and a source you can remove. The 2021 Surviving Sepsis Campaign treatment guidelines are what this chapter calls the most up-to-date and evidenced-based approach for the initial and later care of sepsis and septic shock.</p>
+    <ol class="steps">
+      <li><b>Access</b>Intravenous access with a peripheral or a central venous catheter.</li>
+      <li><b>Antimicrobials</b>Appropriate antibiotics, on the clock below.</li>
+      <li><b>Pressure</b>Life-threatening hypotension (the book prints “life-threating”) is treated with intravenous crystalloid and a vasopressor.</li>
+      <li><b>Breathing</b>Respiratory insufficiency or failure gets supplemental oxygen, airway support, and mechanical ventilation when indicated.</li>
+      <li><b>The unit</b>After initial stabilization, a patient who is critically ill or in shock should reach an ICU within 6 h.</li>
+    </ol>
+
+    <h3 id="abx-clock">The antibiotic clock</h3>
+    <p>Of these steps, early appropriate antibiotics in bacterial septic shock are the intervention most clearly associated with improved survival. There is an estimated 7–8% increase in mortality for every 1-h delay in appropriate antibiotic administration after shock is recognized. In suspected or confirmed septic shock, immediate empiric antimicrobial therapy within 1 h of shock recognition is recommended.</p>
+    <p>The association between time to antibiotics and mortality in patients with suspected or confirmed sepsis without shock has not been established.</p>
+    <p>When the diagnosis of sepsis is less certain and shock is absent, do a further time-limited clinical evaluation before empiric antibiotics. If an alternative diagnosis is not identified within 3 h of clinical presentation, empiric antibiotics are recommended.</p>
+    <aside class="callout evidence"><p class="callout-title">What the 7–8% figure is, and is not</p><p>It is an estimate for delay of appropriate antibiotics after recognition of bacterial septic shock. The book does not extend that per-hour mortality rise to sepsis without shock.</p></aside>
+
+    <h3 id="empiric-choice">Choosing the first regimen</h3>
+    <p>Match the first drugs to the site and the likely organisms; community versus health care exposure; known prior infections, antibiotic use, and local resistance; and the patient’s immune status, comorbidities, and illness severity. Site-specific recommendations are summarized in Table 315-1. The widget under the table applies those rows.</p>
+
+    <div class="table-block" id="table-315-1">
+      <p class="table-cap"><span class="t-label">Table 315-1</span><span class="t-title">Site-Specific Empiric Antibiotic Recommendations</span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr>
+            <th scope="col">SITE OF INFECTION</th>
+            <th scope="col">INITIAL EMPIRIC THERAPY</th>
+            <th scope="col">OTHER CONSIDERATIONS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="group"><td colspan="3">Pulmonary</td></tr>
+          <tr>
+            <th scope="row">CAP</th>
+            <td>Multidrug therapy with a β-lactam (ampicillin + sulbactam, ceftriaxone, or ceftaroline) and a macrolide (azithromycin or clarithromycin)<br>Monotherapy with a respiratory fluoroquinolone (levofloxacin or moxifloxacin)</td>
+            <td>Risk factors for MRSA and/or <em>Pseudomonas aeruginosa</em>: add vancomycin or linezolid for MRSA coverage; replace standard CAP therapy with antipseudomonal coverage such as piperacillin-tazobactam, cefepime, meropenem, or imipenem.<br>Recommendation based on “local validation” of risk factors for community-onset MRSA or <em>P. aeruginosa</em> or prior isolation of these organisms in the previous year, particularly from respiratory specimens.</td>
+          </tr>
+          <tr>
+            <th scope="row">HAP/VAP</th>
+            <td>Multidrug therapy with vancomycin or linezolid and piperacillin-tazobactam, cefepime, ceftazidime, imipenem, meropenem, or aztreonam</td>
+            <td>Two antipseudomonal antibiotics from different classes (addition of fluoroquinolones, aminoglycosides, or polymyxins) if prior intravenous antibiotic use within 90 days for HAP/VAP and septic shock at time of VAP, ARDS preceding VAP, 5 or more days of hospitalization prior to VAP, or acute renal replacement therapy prior to VAP.<br>If prior colonization with carbapenem-resistant Enterobacterales or KPC-producing organism, ceftazidime-avibactam and meropenem-vaborbactam should be considered, but further efficacy data are needed.<br>Empiric regimens should be informed by local distribution of pathogens and their antimicrobial susceptibilities.</td>
+          </tr>
+          <tr class="group"><td colspan="3">Central Nervous System</td></tr>
+          <tr>
+            <th scope="row">Health care–associated ventriculitis and meningitis</th>
+            <td>Vancomycin and cefepime, ceftazidime, or meropenem</td>
+            <td>β-Lactam choice based on local in vitro susceptibility patterns. If carbapenem-resistant <em>Acinetobacter</em> is suspected, addition of meropenem and colistin or polymyxin B.</td>
+          </tr>
+          <tr>
+            <th scope="row">Meningitis</th>
+            <td>Vancomycin and ceftriaxone</td>
+            <td>Age &gt;50, alcohol abuse, or immunocompromised: add ampicillin.<br>Penetrating head trauma, CSF shunt, or postneurosurgery, vancomycin and cefepime, ceftazidime, or meropenem.<br>Clinical presentation suggestive of <em>Rickettsia</em> or <em>Ehrlichia</em>, add doxycycline.</td>
+          </tr>
+          <tr class="group"><td colspan="3">Skin and Soft Tissue</td></tr>
+          <tr>
+            <th scope="row">Necrotizing fasciitis including Fournier gangrene</th>
+            <td>Multidrug therapy with vancomycin or linezolid and piperacillin-tazobactam, a carbapenem, or ceftriaxone and metronidazole</td>
+            <td>Prompt surgical consultation is recommended for patients with aggressive infections associated with signs of systemic toxicity or suspicion of necrotizing fasciitis or gas gangrene.</td>
+          </tr>
+          <tr>
+            <th scope="row">Nonpurulent cellulitis/erysipelas (severe)</th>
+            <td>Vancomycin and piperacillin-tazobactam</td>
+            <td>Emergent surgical inspection to rule out necrotizing process.</td>
+          </tr>
+          <tr>
+            <th scope="row">Purulent furuncle/carbuncle/abscess (severe)</th>
+            <td>Vancomycin, daptomycin, linezolid, telavancin, or ceftaroline</td>
+            <td>Incision and drainage as indicated.</td>
+          </tr>
+          <tr class="group"><td colspan="3">Intraabdominal</td></tr>
+          <tr>
+            <th scope="row">Community-onset extrabiliary (mild)</th>
+            <td>Cefoxitin, ertapenem, moxifloxacin, or tigecycline</td>
+            <td>Health care setting with high prevalence of ESBL-producing Enterobacterales or &gt;20% of <em>Pseudomonas</em> resistant to ceftazidime, consider carbapenem or piperacillin-tazobactam.</td>
+          </tr>
+          <tr>
+            <th scope="row">Community-onset extrabiliary (severe)</th>
+            <td>Imipenem-cilastatin, meropenem, doripenem, or piperacillin-tazobactam</td>
+            <td>Health care associated: imipenem-cilastatin, meropenem, or piperacillin-tazobactam, levofloxacin, or cefepime each along with metronidazole, vancomycin added to each regimen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Community-onset biliary (mild to moderate)</th>
+            <td>Cefazolin, cefuroxime, or ceftriaxone</td>
+            <td>Empiric therapy should be driven by local microbiologic data and source control performed as indicated.</td>
+          </tr>
+          <tr>
+            <th scope="row">Community-onset biliary (severe) or cholangitis</th>
+            <td>Imipenem-cilastatin, meropenem, or piperacillin-tazobactam, levofloxacin, or cefepime each in combination with metronidazole</td>
+            <td></td>
+          </tr>
+          <tr class="group"><td colspan="3">Genitourinary</td></tr>
+          <tr>
+            <th scope="row">Acute pyelonephritis (IDSA archived)</th>
+            <td>Ceftriaxone, trimethoprim-sulfamethoxazole, or ciprofloxacin</td>
+            <td>Requiring hospitalization: intravenous fluoroquinolone, aminoglycoside, extended-spectrum cephalosporin, extended-spectrum penicillin, or carbapenem with choice of agents based on local resistance data.<br>Do not use fluoroquinolone if &gt;10% resistance prevalence or trimethoprim-sulfamethoxazole in areas of high resistance.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ARDS acute respiratory distress syndrome; CAP, community acquired pneumonia; CSF, cerebrospinal fluid; HAP, hospital-acquired pneumonia; IDSA, Infectious Diseases Society of America; KPC, <em>Klebsiella pneumoniae</em> carbapenemase; ESBL, extended spectrum beta-lactamase; MRSA, methicillin-resistant <em>Staphylococcus aureus</em>; VAP, ventilator-associated pneumonia.</p>
+    </div>
+
+
+    <div class="widget" id="w-abx">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Empiric regimen from Table 315-1</h4></div>
+      <div class="w-body"><p class="w-note">Pick a site. Modifiers add only the considerations printed in that row.</p></div>
+    </div>
+
+    <p>When the primary site is unclear, use broad-spectrum antibiotics with a high likelihood of in vitro susceptibility to every organism likely to be causing the infection.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">No Pseudomonas</span><h4>Third-generation cephalosporin</h4><p>If <em>Pseudomonas</em> is not a likely pathogen, ceftriaxone or cefotaxime is recommended for gram-negative coverage.</p></div>
+      <div class="card"><span class="tag">Pseudomonas likely</span><h4>Antipseudomonal β-lactam</h4><p>Cefepime, piperacillin-tazobactam, or a carbapenem such as imipenem or meropenem is recommended for gram-negative bacteria coverage.</p></div>
+      <div class="card"><span class="tag">Highly resistant</span><h4>Two gram-negative drugs</h4><p>Prior known highly resistant infection or colonization: two empiric gram-negative antibiotics.</p></div>
+      <div class="card"><span class="tag">MRSA risk</span><h4>Vancomycin or linezolid</h4><p>Undifferentiated sepsis with frequent health care exposure or hospital-onset sepsis: add vancomycin or linezolid.</p></div>
+    </div>
+    <p>Delivery can be improved, in consultation with trained pharmacy and infectious diseases experts, by giving β-lactam antibiotics before vancomycin, by a prolonged infusion of β-lactam antibiotics after the initial infusion, and by optimizing pharmacokinetics/pharmacodynamics.</p>
+
+    <h3 id="fungus-virus">Fungus and virus</h3>
+    <p>Routine empiric antifungal therapy use in patients with undifferentiated sepsis is not recommended.</p>
+    <p>Empiric echinocandin therapy is recommended when fungal risk is high, for example recent abdominal surgery, parenteral nutrition, liver failure, diabetes, or colonization of multiple anatomic sites with <em>Candida</em> spp. The Surviving Sepsis Campaign does not recommend for or against antivirals. Still consider remdesivir for severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2), and a neuraminidase inhibitor such as oseltamivir for influenza.</p>
+
+    <h3 id="source-control">Source control, catheters, and stewardship</h3>
+    <p>Find sources that are amendable to control. Examples include, but are not limited to, intraabdominal abscess, bowel perforation, pyelonephritis, cholangitis, and necrotizing skin and soft tissue infections that are amendable to surgical or procedural source control. Source control should occur as rapidly as possible.</p>
+    <p>Remove an indwelling catheter if it looks infected, for example erythema or purulence at the insertion site; if endovascular infection such as endocarditis is suspected or documented; and in a critically ill patient with no clear alternate source.</p>
+    <p>Antibiotic stewardship limits resistant organisms and other antibiotic-associated complications, including <em>Clostridioides difficile</em> infection, hypersensitivity or allergic reaction, and acute kidney injury. That requires regular reassessment of the clinical course and the microbiologic data so the spectrum is narrowed and courses are shorter rather than longer.</p>
+    <div class="reveal" data-q="Shock was recognized 50 minutes ago and no antibiotic has been given. A second patient has fever and a possible urine source, normal blood pressure, and you are not yet sure this is sepsis. What clock does the book set for each?">
+      <p>The first patient is suspected septic shock: empiric therapy within 1 hour of recognition, because delay of appropriate antibiotics in bacterial septic shock is tied to about a 7–8% mortality increase per hour. The second patient has no shock and an uncertain diagnosis: evaluate first, and give empiric antibiotics if no alternative diagnosis is found within 3 hours. The book says the mortality association is not established without shock.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="neurologic" data-toc="Brain">
+    <h2>NEUROLOGIC COMPLICATIONS</h2>
+    <p>Encephalopathy is the most common neurologic complication of sepsis (Table 315-2). It is altered consciousness, cognition, or attention, from mild delirium to coma, that is not explained by another cause. Sepsis-associated encephalopathy occurs in over half of septic patients. It is associated with higher mortality and with long-term functional and neuropsychiatric sequalae among survivors.</p>
+    <p>Septic patients may also have hyper- or hypoactive delirium, seizure, stroke (the book prints “stoke”), central nervous system infection, or coma that is not directly attributable to sepsis. Those findings need their own tests: an electroencephalogram when the picture suggests seizures, brain imaging when it suggests stroke, and lumbar puncture when it suggests meningoencephalitis, so the complication can be identified and treated.</p>
+    <p>Contributors to sepsis-associated encephalopathy include decreased cerebral perfusion, microcirculatory and blood-brain barrier disruption, and exposure of brain parenchyma to circulating inflammatory mediators and oxidative stress, which injure neurons, disrupt their function, and can kill them. Neuronal and glial apoptosis are correlative findings at autopsy among fatal cases, not a lesion the book tells you to treat directly.</p>
+
+    <div class="table-block" id="table-315-2">
+      <p class="table-cap"><span class="t-label">Table 315-2</span><span class="t-title">Organ-Specific Clinical Findings and Management</span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">EPIDEMIOLOGY</th>
+            <th scope="col">CLINICAL FINDINGS</th>
+            <th scope="col">DIAGNOSIS</th>
+            <th scope="col">TREATMENT</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Neurologic</th>
+            <td>54% of septic patients develop encephalopathy</td>
+            <td>Altered consciousness, cognition, or attention; seizure, stroke, or meningism</td>
+            <td>EEG, brain imaging (MRI or CT), lumbar puncture</td>
+            <td>Early recognition and supportive care; treat underlying cause; correct metabolic and electrolyte abnormalities; limit neurotoxic agents and sedatives</td>
+          </tr>
+          <tr>
+            <th scope="row">Cardiovascular</th>
+            <td>25% of septic patients develop shock and half have myocardial dysfunction</td>
+            <td>Tachycardia, hypotension, skin mottling, prolonged capillary refill, oliguria, altered mental status</td>
+            <td>Invasive blood pressure monitoring, dynamic assessment of volume status, echocardiogram</td>
+            <td>Intravenous fluid resuscitation with balanced crystalloid, ~30 mL/kg; vasopressors for persistent hypotension, norepinephrine (first agent), vasopressin (second agent), epinephrine (third agent); hydrocortisone 200 mg/d if ongoing vasopressor requirement; consider adding dobutamine to norepinephrine or switch to epinephrine in septic shock patients with decreased LVEF; consider use of pulmonary artery catheter in patients with mixed septic and cardiogenic shock</td>
+          </tr>
+          <tr>
+            <th scope="row">Respiratory</th>
+            <td>7% of septic patients develop ARDS</td>
+            <td>Tachypnea, hypoxia, increased work of breathing</td>
+            <td>Chest x-ray or ultrasound with noncardiogenic bilateral infiltrates and Pao<sub>2</sub>/Fio<sub>2</sub> &lt;300 mmHg or Spo<sub>2</sub>/Fio<sub>2</sub> ≤315</td>
+            <td>Maintain Spo<sub>2</sub> 90–96%; use high-flow nasal canula in patients with adequate neurologic status; target plateau pressure &lt;30 cmH<sub>2</sub>O and tidal volume of 6–8 mL; consider rescue therapies in patients with refractory hypoxia</td>
+          </tr>
+          <tr>
+            <th scope="row">Genitourinary</th>
+            <td>67% of septic patients have acute kidney injury</td>
+            <td>Oligura or anuria</td>
+            <td>Elevated serum creatinine and blood urea nitrogen, acidemia, hyperkalemia</td>
+            <td>Treat underlying infection, maintain renal perfusion, avoid nephrotoxic agents; start renal replacement therapy for progressive acidemia, hyperkalemia, uremia, or volume overload; infuse sodium bicarbonate if renal failure and pH ≤7.2.</td>
+          </tr>
+          <tr>
+            <th scope="row">Gastrointestinal</th>
+            <td>50% of septic shock patients have liver dysfunction</td>
+            <td>Right upper quadrant pain, asterixis, jaundice</td>
+            <td>Elevated bilirubin, alkaline phosphatase, and transaminases; right upper quadrant ultrasound</td>
+            <td>Treat underlying infection, avoid hypotension and hepatoxic agents; stress ulcer prophylaxis for high-risk patients; enteral feeding if shock controlled within 48 h; parenteral feeding if nutrition goal not met within 7 days; insulin if blood glucose ≥180 g/dL</td>
+          </tr>
+          <tr>
+            <th scope="row">Hematologic</th>
+            <td>35% of septic shock patients have disseminated intravascular coagulation</td>
+            <td>Clinical or subclinical thrombosis or hemorrhage</td>
+            <td>Thrombocytopenia, increased fibrin split products, decreased fibrinogen, prolonged PT/INR</td>
+            <td>Administer cryoprecipitate for fibrinogen &lt;150 mg/dL, platelets for platelet count ≤50 × 10<sup>9</sup>/L and evidence of bleeding, and fresh frozen plasma for prolongated PT/INR and evidence of bleeding; transfuse packed red blood cells for hemoglobin &lt;7.0 g/dL</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ARDS, acute respiratory distress syndrome; CT, computed tomography; EEG, electroencephalogram; INR, international normalized ratio; LVEF, left ventricular ejection fraction; MRI, magnetic resonance imaging; PT, prothrombin time.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>As printed, the gastrointestinal row of Table 315-2 starts insulin at a blood glucose <span class="book-as-printed">≥180 g/dL</span>. Corrected: ≥180 mg/dL (10 mmol/L). A value of 180 g/dL is not a glucose concentration. The chapter prose uses mg/dL. The 2026 Surviving Sepsis Campaign guidelines strongly recommend starting insulin when glucose is ≥180 mg/dL.</p>
+      <p><a class="source" href="https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026">Surviving Sepsis Campaign adult guidelines, Society of Critical Care Medicine, 2026</a></p>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>As printed, the respiratory row of Table 315-2 sets the tidal volume at <span class="book-as-printed">6–8 mL</span>, with no “per kilogram.” Corrected: milliliters per kilogram of ideal body weight. Six to eight milliliters as a total tidal volume would not ventilate an adult. The chapter prose states 6–8 mL/kg. For sepsis with ARDS, the 2026 Surviving Sepsis Campaign guidelines strongly recommend 6 mL/kg rather than more than 10 mL/kg. They suggest 6–8 mL/kg ideal body weight only when hypoxemic respiratory failure is not ARDS.</p>
+      <p><a class="source" href="https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026">Surviving Sepsis Campaign adult guidelines, Society of Critical Care Medicine, 2026</a></p>
+    </aside>
+
+    <p>Management of sepsis-associated encephalopathy is early recognition, treatment of the infection, supportive care that includes correction of metabolic or electrolyte abnormalities, and limiting drugs that are neurotoxic, for example cefepime, or that depress the central nervous system, including opiates and benzodiazepines. Those drugs may worsen the encephalopathy or predispose to long-term disability or neurocognitive dysfunction.</p>
+    <div class="reveal" data-q="A septic patient is in coma and has rhythmic facial twitching. Which test does the book want, and which drugs should you be trying to stop?">
+      <p>Twitching that suggests seizures needs an electroencephalogram. Stroke needs brain imaging, and meningoencephalitis needs a lumbar puncture. Limit cefepime and other neurotoxic agents, and limit opiates and benzodiazepines, while you treat the infection and correct metabolic and electrolyte abnormalities. Apoptosis at autopsy is a correlative finding, not a separate treatment target.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="cardiovascular" data-toc="Circulation">
+    <h2>CARDIOVASCULAR DYSFUNCTION</h2>
+    <p>Cardiovascular compromise — the book prints “comprise” — manifested as hypotension or shock, occurs in ~25% of septic patients. Hypotension comes from peripheral arteriolar vasodilation and from decreased cardiac venous return, itself the result of venous vasodilation and intra- to extravascular fluid shifts.</p>
+    <p>Clinical signs of poor tissue perfusion are skin mottling, prolonged capillary refill time, oliguria, and altered mental status. In early compensated shock, heart rate and cardiac output rise. As shock progresses, vascular smooth muscle loses contractility despite endogenous neurohormonal stimuli and exogenous catecholamines, and shock becomes progressive or refractory.</p>
+
+    <h3 id="cardiomyopathy">Sepsis-induced cardiomyopathy</h3>
+    <p>Up to half of patients with septic shock also have myocardial dysfunction, and that dysfunction is associated with higher mortality. It shows up as a decreased left ventricular ejection fraction, an increased end-diastolic volume index, and right ventricular impairment.</p>
+    <ul>
+      <li>Global ischemia, hypoxia, and impaired myocardial metabolism.</li>
+      <li>Endothelial damage, increased adhesion-molecule expression, and coronary microcirculatory dysfunction.</li>
+      <li>Direct cardiomyocyte suppression, mitochondrial dysfunction, or cardiomyocyte death from inflammatory mediators, including the cytokines IL-1β, IL-6, and TNF-α, complement proteins, and nitric oxide (NO).</li>
+    </ul>
+
+    <h3 id="fluids">Volume: what to give, and what not to chase</h3>
+    <p>Intravenous fluid and vasopressors restore blood pressure and tissue perfusion. Place an indwelling arterial catheter as soon as feasible so blood pressure is monitored invasively. Crystalloid is preferred over colloid for the initial resuscitation, although a colloid such as albumin can be considered after large volumes of crystalloid. A balanced crystalloid, such as lactated Ringer’s, may be preferable to 0.9% normal saline, which is more likely to cause a hyperchloremic metabolic acidosis linked to renal vasoconstriction and kidney injury. Pentastarch or hydroxyethyl starch is associated with severe kidney injury and death and should be avoided.</p>
+    <p>Crystalloid should be administered as a bolus over 5–10 min at a volume of ~30 mL/kg.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>As printed, the ~30 mL/kg crystalloid volume “should be administered as a bolus over 5–10 min.” Corrected: at least 30 mL/kg of intravenous crystalloid in the first 3 hours, not one 5–10 minute infusion of the entire amount. For a 70 kg adult, 30 mL/kg is about 2 L. The 2026 Surviving Sepsis Campaign guidelines, like the 2021 guidance this chapter cites, suggest that 3-hour volume for sepsis-induced hypoperfusion or septic shock, with frequent reassessment. Use actual body weight, or adjusted or ideal body weight if body mass index is over 30 kg/m². The book is right that 30 mL/kg may not fit some patients, including end-stage kidney disease and systolic heart failure. The 2026 guidelines also suggest balanced crystalloid over 0.9% saline except in traumatic brain injury, crystalloid alone rather than routine supplemental albumin (albumin may still be used after large crystalloid volumes or in cirrhosis), and either a liberal or a restrictive strategy once 30 mL/kg has already been given and hypoperfusion persists.</p>
+      <p><a class="source" href="https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026">Surviving Sepsis Campaign adult guidelines, Society of Critical Care Medicine, 2026</a></p>
+    </aside>
+    <p>Even on the book’s terms, 30 mL/kg may not be appropriate for every patient, including those with end-stage renal disease and systolic heart failure.</p>
+    <div class="compare">
+      <div>
+        <h4>Static targets the book does not use</h4>
+        <ul>
+          <li>Central venous pressure (CVP) of 8–12 mmHg.</li>
+          <li>Central venous oxygen saturation &gt;70%.</li>
+          <li>Urine output ≥0.5 mL/kg per h.</li>
+          <li>These protocolized targets have not been associated with lower mortality, so they are not recommended to guide the total volume.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Dynamic assessment, preferred</h4>
+        <ul>
+          <li>Capillary refill time.</li>
+          <li>Passive leg raise.</li>
+          <li>Point-of-care ultrasound.</li>
+          <li>Repeat the assessment. This is preferred over a static measure such as central venous pressure.</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout evidence"><p class="callout-title">Capillary refill versus lactate</p><p>A 2017–2018 trial in 28 ICUs in five countries found that resuscitation guided by capillary refill time, compared with lactate level–targeted resuscitation, did not reduce all-cause 28-day mortality. The book calls that an important finding for sepsis care in resource-limited settings.</p></aside>
+
+    <h3 id="pressors">Vasopressors, inotropes, and steroid</h3>
+    <p>If blood pressure stays low after adequate fluid, start a continuous norepinephrine infusion as the first-line vasopressor to maintain a mean arterial pressure target of ≥65 mmHg.</p>
+    <p>Add vasopressin as the second agent and epinephrine as the third if they are needed to reach the pressure target. A contemporary randomized trial compared early restrictive management (prioritizing vasopressors and lower intravenous fluid volumes) with liberal management (prioritizing higher volumes of intravenous fluids before vasopressors use) in the first 4 h. Across 1563 patients at 60 U.S. medical centers there was no difference in 90-day mortality.</p>
+    <p>If myocardial dysfunction is evident, for example low cardiac output and elevated filling pressures, and hypoperfusion persists after adequate volume, consider adding dobutamine to norepinephrine or using epinephrine alone to increase inotropy. Routine pulmonary-artery catheters have not improved outcomes in sepsis. A catheter may still be considered in mixed septic and cardiogenic shock.</p>
+    <p>When vasopressors are still required, start intravenous corticosteroid as hydrocortisone 200 mg/d, often given as 50 mg every 6 h.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Reaching for hydroxyethyl starch or pentastarch, or treating central venous pressure of 8–12 mmHg as a mortality-reducing goal. Starch is tied to severe kidney injury and death. Those static targets are not recommended. Patients with end-stage renal disease or systolic heart failure may be harmed by a reflexive 30 mL/kg.</p></aside>
+
+    <div class="widget" id="w-resus">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Fluid quota, vasopressor order, antibiotic clock</h4></div>
+      <div class="w-body"><p class="w-note">The volume is weight times 30 mL/kg. Exceptions, the pressor ladder, and the clock are the book’s.</p></div>
+    </div>
+
+    <div class="reveal" data-q="After what you judge to be adequate fluid, mean arterial pressure is 58 mmHg, the skin is mottled, and the ejection fraction is 25% with high filling pressures. What is first, and what do you add for the heart?">
+      <p>Norepinephrine is first-line, aimed at a mean arterial pressure ≥65 mmHg. Vasopressin is second and epinephrine is third if the target is missed. For low output, high filling pressures, and persistent hypoperfusion, add dobutamine to norepinephrine or use epinephrine alone. If the vasopressor requirement continues, hydrocortisone 200 mg/d, often 50 mg every 6 hours. A pulmonary artery catheter is not routine; consider it only for mixed septic and cardiogenic shock.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="acute-lung-injury" data-toc="Lung">
+    <h2>ACUTE LUNG INJURY</h2>
+    <p>Lung injury that presents as acute hypoxic respiratory insufficiency or failure, termed acute respiratory distress syndrome (ARDS), complicates ~7% of sepsis cases. ARDS here means noncardiogenic diffuse pulmonary infiltrates plus hypoxemia. Infiltrates may be seen on x-ray or ultrasound. Hypoxemia may be a Pao<sub>2</sub>/Fio<sub>2</sub> &lt;300 mmHg or percent oxygen saturation (Spo<sub>2</sub>)/Fio<sub>2</sub> ≤315.</p>
+    <p>The pathogenesis overlaps sepsis. Activated myeloid cells and soluble inflammatory mediators disrupt the structure and function of pneumocytes and endothelial cells. Plasma components leak, and more immune cells are recruited into alveolar and interstitial spaces. The histopathologic correlate is diffuse alveolar damage, which moves through an early exudative stage, then a proliferative stage, and finally a fibrotic stage.</p>
+
+    <h3 id="ventilation">Oxygen and the ventilator</h3>
+    <p>Give oxygen to meet metabolic demand while limiting oxidative injury. A reasonable Spo<sub>2</sub> target is 90–96%. If neurologic status is adequate, there is no specific contraindication, and the patient is not hypercapnic, high-flow nasal canula is preferred over noninvasive ventilation to improve hypoxia.</p>
+    <p>For ARDS that needs invasive ventilation, a plateau pressure &lt;30 cmH<sub>2</sub>O and a tidal volume of 6–8 mL/kg, based on ideal body weight, has been associated with reduced mortality and is recommended.</p>
+    <p>If hypoxia is refractory despite low tidal volume ventilation, consider rescue measures: prone positioning, neuromuscular blockade, and venovenous extracorporeal membrane oxygenation. The respiratory row of Table 315-2 prints the tidal volume as 6–8 mL without “per kilogram”; use the prose and the correction above that row.</p>
+    <div class="reveal" data-q="A patient with sepsis-associated ARDS is intubated. Ideal body weight is 60 kg, plateau pressure is 34 cmH2O, and SpO2 is 88% on the current settings. Which targets does the book set before you reach for rescue therapy?">
+      <p>Keep Spo<sub>2</sub> in the 90–96% range, plateau pressure under 30 cmH<sub>2</sub>O, and tidal volume at 6–8 mL/kg of ideal body weight (about 360–480 mL in this patient, not 6–8 mL total). Rescue prone positioning, neuromuscular blockade, and venovenous ECMO are for hypoxia that persists despite low tidal volume ventilation. High-flow nasal canula, preferred over noninvasive ventilation, is for the patient who is neurologically adequate, has no contraindication, and is not hypercapnic.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="acute-kidney-injury" data-toc="Kidney">
+    <h2>ACUTE KIDNEY INJURY</h2>
+    <p>Acute kidney injury occurs in up to two-thirds of patients with sepsis or septic shock. It raises mortality and, among survivors, the risk of chronic kidney disease and disability. Table 315-2 puts a figure on the same problem: 67% of septic patients have acute kidney injury.</p>
+    <p>Sepsis-associated AKI presents with oliguria or anuria and with elevated serum creatinine and blood urea nitrogen. In this chapter it means every AKI that occurs within 7 days of sepsis onset. It may be due to sepsis itself, to a complication such as abdominal compartment syndrome, or to care, including nephrotoxic antibiotics and intravenous contrast dye.</p>
+    <p>AKI from sepsis alone, called sepsis-induced AKI, is attributed to renal hypoperfusion, microvascular injury and dysfunction, inflammatory cellular and soluble mediators, and altered tubular metabolic and mitochondrial function. Many serum and urine biomarkers have been studied for earlier recognition. To date, none has been shown to improve outcomes.</p>
+
+    <h3 id="rrt">When to start renal replacement, and when to give bicarbonate</h3>
+    <p>Treat the infection, keep renal perfusion with fluid and vasopressors aimed at the blood-pressure goals, avoid nephrotoxins when you can, and look for reversible causes. Starting renal replacement therapy early, whether intermittent hemodialysis or continuous renal replacement therapy, has not been associated with better outcomes. Start it for the usual definitive indications: progressive acidemia, hyperkalemia, uremia, or volume overload.</p>
+    <p>CRRT is better tolerated than intermittent hemodialysis in patients with septic shock, allowing for less dynamic intravascular volume shifts and so is preferred in these patients when available.</p>
+    <p>Consider sodium bicarbonate only in AKI with severe metabolic acidemia (pH ≤7.2), to keep vasopressors effective and to mitigate the risk of fatal ventricular arrythmia. The table prints the same pH cutoff as “Oligura” for oliguria and the same bicarbonate rule.</p>
+    <div class="reveal" data-q="Creatinine is rising on day 2 of sepsis, potassium is 4.8 mmol/L, pH is 7.32, and the patient is not overloaded. Should you start renal replacement now because it is sepsis?">
+      <p>No. Early renal replacement has not been associated with better outcomes. Wait for a standard indication: progressive acidemia, hyperkalemia, uremia, or volume overload. Bicarbonate is for pH ≤7.2, not for pH 7.32. No serum or urine biomarker has been shown to improve outcomes. In established septic shock, the book prefers continuous therapy over intermittent hemodialysis when it is available, because the volume shifts are smaller.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="gastrointestinal" data-toc="Gut and liver">
+    <h2>GASTROINTESTINAL COMPLICATIONS</h2>
+    <p>About 50% of patients with septic shock develop liver dysfunction, and that dysfunction is associated with higher mortality. Findings, depending on severity, may include right-upper-quadrant pain, jaundice, and asterixis. Typical labs are a high bilirubin and alkaline phosphatase, plus elevated transaminases if hypotension has been marked. Sepsis-induced cholestasis is impaired bile formation and decreased flow in a nonobstructive pattern.</p>
+    <p>The liver clears microbes. Kupffer cells phagocytose bacteria, release proinflammatory cytokines and chemokines, and bind platelets. Neutrophils recruited to the sinusoids release NETs that trap pathogens and add to a proinflammatory, prothrombotic environment. In autopsy studies of fatal sepsis, hepatitis and steatosis are found in most patients. Portal inflammation, centrilobular necrosis, hepatocellular apoptosis, and cholangitis may also be present.</p>
+    <p>Treat the infection and avoid hypotension and hepatoxic medications. If the bilirubin is up, do an abdominal ultrasound for biliary obstruction, cholecystitis, and cholangitis.</p>
+    <p>Sepsis is also tied to a leakier intestinal epithelium, a changed gut microbiota, and translocation of enteric microbes into the blood. Decreased splanchnic perfusion and interstitial edema impair absorption, and the catabolism of sepsis adds nutritional deficit. Stress-ulcer prophylaxis is recommended when the risk of gastrointestinal bleeding is high: mechanical ventilation, coagulopathy, preexisting liver disease, a high organ-failure score, or a need for renal replacement therapy.</p>
+    <p>The route and timing of feeding are debated. Current recommendations are to initiate enteral nutrition early, within 48 h of diagnosis, when shock is controlled with fluids and vasopressors and there is no contraindication such as bowel ischemia. The rationale is to keep enteric epithelium intact and to limit a negative nitrogen and caloric balance. Add parenteral nutrition if enteric feeding plus supplemental glucose infusion has not met nutritional goals within 7 days. Insulin therapy is recommended for blood glucose &gt;180 mg/dL. The gastrointestinal row of Table 315-2 prints that threshold as ≥180 g/dL; the correction beside the table, and this sentence, use mg/dL.</p>
+    <div class="reveal" data-q="Shock has been controlled for a day on low-dose norepinephrine. The abdomen is soft. Glucose is 220 mg/dL. What feeding and insulin plan does the book support?">
+      <p>Start enteral nutrition within 48 hours of diagnosis when shock is controlled and bowel ischemia is not a concern. Parenteral nutrition is for goals still unmet at 7 days despite enteric feeding and supplemental glucose. Insulin is recommended above 180 mg/dL. Do not use the table’s “≥180 g/dL,” which is the printed unit error. Ultrasound is for an elevated bilirubin, to look for obstruction, cholecystitis, and cholangitis, not for every patient.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="hematologic" data-toc="Blood">
+    <h2>HEMATOLOGIC COMPLICATIONS</h2>
+    <p>Coagulation abnormalities are common, from isolated thrombocytopenia to disseminated intravascular coagulation, and they can show up as clinical or subclinical thrombosis or hemorrhage. Up to 35% of patients with septic shock meet DIC criteria: thrombocytopenia, increased fibrin split products, decreased fibrinogen, and a prolonged prothrombin time (PT) / international normalized ratio (INR). Meeting those criteria is associated with higher mortality.</p>
+    <p>DIC is a late finding, so a score for earlier sepsis-induced coagulopathy (SIC) has been proposed. SIC uses the platelet count, the PT, and the SOFA score. It is more sensitive than DIC criteria for recognizing a coagulation abnormality. Its clinical utility for guiding interventions or improving outcomes is unproven. The pathogenesis, as discussed above in this chapter, is activation of innate cellular and soluble responses, including cytokines, chemokines, and complement; endothelial activation and injury; platelet activation and aggregation; induction of the clotting cascade; suppression of antithrombotic molecules; and activation of antifibrinolytic molecules. The resulting consumption of platelets and clotting factors paradoxically increases bleeding risk.</p>
+
+    <h3 id="dic-care">What to transfuse, and what anticoagulation is for</h3>
+    <p>Recommendations for DIC aim at bleeding risk, not at treating the lab numbers in a patient who is not bleeding:</p>
+    <ul>
+      <li>Cryoprecipitate when fibrinogen is &lt;150 mg/dL.</li>
+      <li>Fresh frozen plasma when the PT/INR is prolongated and there is bleeding.</li>
+      <li>Platelets when the count is ≤50 × 10<sup>9</sup>/L and there is bleeding.</li>
+    </ul>
+    <p>The book states that platelet transfusion thresholds are lower in patients at increased bleeding risk, including patients undergoing chemotherapy, post–hemopoietic stem cell transplantation patients, and postsurgical patients. Venous thromboembolism prophylaxis is recommended, with low-molecular-weight heparin preferred over unfractionated heparin. Full-dose anticoagulation is not for prophylaxis. Reserve it for standard indications, including deep-venous thrombosis and pulmonary embolism.</p>
+    <p>Anemia is common. Transfusion of packed red blood cells to maintain hemoglobin &gt;7.0 g/dL is recommended. The table phrases the same idea as transfusion for hemoglobin &lt;7.0 g/dL. A more conservative, higher hemoglobin target may be appropriate for some patients, based on the degree of hypoxemia, myocardial ischemia, and active hemorrhage.</p>
+    <div class="reveal" data-q="A patient with septic shock is oozing from line sites. Fibrinogen is 120 mg/dL, platelets are 40 × 10^9/L, INR is 2.4, and hemoglobin is 8.2 g/dL. Which products does the book support, and which does it not require?">
+      <p>Cryoprecipitate, because fibrinogen is under 150 mg/dL; platelets, because the count is ≤50 × 10<sup>9</sup>/L and there is bleeding; and plasma, because the INR is prolongated and there is bleeding. Red cells are for a hemoglobin under 7.0 g/dL (the prose says maintain hemoglobin above 7.0 g/dL), so 8.2 g/dL does not by itself require transfusion unless hypoxemia, myocardial ischemia, or hemorrhage pushes you to a higher target. Full-dose heparin is not prophylactic therapy for DIC.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="host-targeted" data-toc="Host therapies">
+    <h2>HOST-TARGETED THERAPIES</h2>
+    <p>Despite years of work and many promising preclinical studies, there are currently no U.S. Food and Drug Administration–approved therapies that target the pathologic immune response of bacterial sepsis.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Mediators</span><h4>Targets that failed</h4><p>Proinflammatory mediators, for example anti-TNF, anti-IL-1, anti-TLR-4, and anti-C5a, plus many others.</p></div>
+      <div class="card"><span class="tag">Clotting</span><h4>Coagulation drugs that failed</h4><p>Antithrombin III, activated protein C, and thrombomodulin are examples of coagulation-cascade targets that did not become treatments.</p></div>
+    </div>
+    <p>Other adjuncts that have been evaluated include polymyxin-B hemoperfusion, intravenous immunoglobulin, and vitamin C, all determined to be not beneficial.</p>
+    <p>Future host-directed therapy needs a deeper map of the cellular and soluble mediators in blood and tissue, and of how those mediators differ by host, pathogen, and timing. Single-cell transcriptomics, proteomics, metabolomics, and spatial-transcriptomics should help find targets. Innovative adaptive trial designs should help sort a heterogeneous group of patients into likely responders.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>The treatments that change outcome in this chapter are antimicrobials, source control, and organ support. A request for vitamin C, immunoglobulin, or polymyxin-B hemoperfusion is a request for something the book found not beneficial.</p></aside>
+    <div class="reveal" data-q="A family asks for activated protein C or intravenous vitamin C because the SOFA score rose by 3. What does the book allow you to say?">
+      <p>Activated protein C is one of the coagulation targets that failed, along with antithrombin III and thrombomodulin. Vitamin C, intravenous immunoglobulin, and polymyxin-B hemoperfusion were judged not beneficial. There is no FDA-approved therapy aimed at the immune response of bacterial sepsis. A SOFA rise of ≥2 defines sepsis when infection is suspected; it is not an indication for these adjuncts.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="long-term" data-toc="After the ICU">
+    <h2>DEESCALATING CARE AND LIMITING LONG-TERM SEQUALAE</h2>
+    <p>Once a survivor is still in the hospital, the job shifts to fewer complications and better long-term function. Remove central venous and urinary catheters when they are no longer needed. Mobilize early, prevent deep-venous thrombosis, stop intravenous fluid that is no longer needed, and use diuretics judiciously when fluid overload is significant.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Body</span><h4>Physical sequelae</h4><p>Prolonged fatigue, muscle loss, weakness, and less functional capacity.</p></div>
+      <div class="card"><span class="tag">Mind</span><h4>Cognitive and psychological sequelae</h4><p>Cognitive decline, dementia, depression, and a lower quality of life.</p></div>
+    </div>
+    <p>Survivors also have a higher risk of cardiovascular events, including myocardial infarction and stroke, plus recurrent infection, readmission, and death. Fifty percent of initial sepsis survivors are rehospitalized within 1 year, and one in six die within the first year. Most deaths after sepsis occur in the first 6 months, but the risk of death stays elevated for up to 2 years. Common reasons for readmission are heart failure, myocardial infarction, pneumonia, chronic obstructive pulmonary disease, and urinary tract infections.</p>
+    <p>Because those late problems are so common, the 2021 Surviving Sepsis Campaign Guidelines recommend that the discharge plan include screening for economic and social support and establishing follow-up with providers who can assess and support physical, cognitive, and psychological issues.</p>
+    <div class="reveal" data-q="A patient is leaving after septic shock. Which two elements does the 2021 guideline put in the discharge plan, and how long does excess mortality last?">
+      <p>Screen for economic and social support, and arrange follow-up that can assess physical, cognitive, and psychological issues. Fifty percent are readmitted within a year and one in six die in that year. Most post-sepsis deaths are in the first 6 months, but the risk stays up for as long as 2 years. Readmission is often heart failure, myocardial infarction, pneumonia, chronic obstructive pulmonary disease, or a urinary tract infection. In the hospital, pull unneeded central and urinary catheters, mobilize, prevent deep-vein thrombosis, stop extra fluid, and use diuretics judiciously for real overload.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further reading">
+    <h2>FURTHER READING</h2>
+    <p>These are the chapter’s own references, including the Sepsis-3 definitions and the 2021 Surviving Sepsis Campaign guideline that the management sections cite. Newer statements on this page are marked separately and are not part of this list.</p>
+    <details class="more">
+      <summary>References as printed <span class="hint">10 citations</span></summary>
+      <div class="body">
+        <ul>
+          <li>Baghela A et al: Predicting sepsis severity at first clinical presentation: The role of endotypes and mechanistic signatures. EBioMedicine 75:103776, 2022.</li>
+          <li>Evans L et al: Surviving sepsis campaign: International guidelines for management of sepsis and septic shock 2021. Crit Care Med 49:e1063, 2021.</li>
+          <li>Habimana R et al: Sepsis-induced cardiac dysfunction: A review of pathophysiology. Acute Crit Care 35:57, 2020.</li>
+          <li>Raia L, Zafrani L: Endothelial activation and microcirculatory disorders in sepsis. Front Med (Lausanne) 9:907992, 2022.</li>
+          <li>Rhee C et al: Incidence and trends of sepsis in US hospitals using clinical vs claims data, 2009-2014. JAMA 318:1241, 2017.</li>
+          <li>Rhee C et al: Prevalence of antibiotic-resistant pathogens in culture-proven sepsis and outcomes associated with inadequate and broad-spectrum empiric antibiotic use. JAMA Netw Open 3:e202899, 2020.</li>
+          <li>Singer M et al: The Third International Consensus definitions for sepsis and septic shock (Sepsis-3). JAMA 315:801, 2016.</li>
+          <li>Strich JR et al: Considerations for empiric antimicrobial therapy in sepsis and septic shock in an era of antimicrobial resistance. J Infect Dis 222:S119, 2020.</li>
+          <li>Wiersinga WJ, van der Poll T: Immunopathophysiology of human sepsis. EBioMedicine 86:104363, 2022.</li>
+          <li>Zarbock A et al: Sepsis-associated acute kidney injury: Consensus report of the 28th Acute Disease Quality Initiative workgroup. Nat Rev Nephrol 19:401, 2023.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Clinical manifestations and management">
+      [
+        {"q": "Is there a gold-standard diagnostic test for sepsis?", "a": "No. Use the epidemiologic, demographic, clinical, laboratory, radiologic, and microbiologic picture together."},
+        {"q": "Which labs and cultures come first?", "a": "CBC with differential, basic metabolic panel, liver tests, lactate, coagulation panel, urinalysis, and point-of-care pathogen testing if available. Culture blood, urine, sputum, and wound ideally before antibiotics."},
+        {"q": "How often was ICU “sepsis” a mimic, and which mimics led?", "a": "25%. Cardiovascular mimics (heart failure, cardiac arrest) and respiratory mimics (noninfectious COPD) were the most common. Keep reevaluating if infection is unconfirmed."},
+        {"q": "Operational Sepsis-3 criteria for sepsis?", "a": "Suspected or confirmed infection plus an increase of at least 2 in the SOFA score from baseline."},
+        {"q": "Operational criteria for septic shock?", "a": "Sepsis, plus a vasopressor to maintain mean arterial pressure above 65 mmHg, plus lactate above 2 mmol/L despite fluid."},
+        {"q": "What is on qSOFA, and what does a score of 2 or more mean?", "a": "Respiratory rate at least 22, Glasgow Coma Scale below 15 (printed “Glasgow Come Scale”), systolic pressure 100 mmHg or lower. A score of 2 or more tracks poor outcome and is more specific but less sensitive than SIRS. It is not itself the sepsis definition. The 2021 guidelines endorse no single screen."},
+        {"q": "Antibiotic timing in bacterial septic shock versus uncertain sepsis without shock?", "a": "Within 1 hour of shock recognition. Each hour of delay in appropriate antibiotics is tied to about a 7–8% mortality increase. Without shock the link is not established; if the diagnosis is uncertain, give antibiotics if no alternative is found within 3 hours."},
+        {"q": "Gram-negative coverage if Pseudomonas is unlikely versus likely?", "a": "Unlikely: ceftriaxone or cefotaxime. Likely: cefepime, piperacillin-tazobactam, or a carbapenem such as imipenem or meropenem. Two gram-negative drugs if there is prior highly resistant infection or colonization. Vancomycin or linezolid if MRSA risk is frequent health care exposure or hospital-onset sepsis."},
+        {"q": "When is an empiric echinocandin recommended, and when is an antiviral considered?", "a": "Not routinely. An echinocandin if recent abdominal surgery, parenteral nutrition, liver failure, diabetes, or Candida at several sites. The Surviving Sepsis Campaign is silent on antivirals; consider remdesivir for SARS-CoV-2 and oseltamivir for influenza."},
+        {"q": "When is a catheter removed, and what is source control?", "a": "Remove it for erythema or purulence, suspected or documented endocarditis, or critical illness with no alternate source. Control abscess, perforation, pyelonephritis, cholangitis, and necrotizing soft-tissue infection as rapidly as possible. Then narrow antibiotics and shorten the course."},
+        {"q": "How common is sepsis-associated encephalopathy, and how is it managed?", "a": "Over half of septic patients; the organ table says 54%. Treat the infection, correct metabolic and electrolyte problems, and limit cefepime, opiates, and benzodiazepines. Use EEG, brain imaging, or lumbar puncture when seizure, stroke, or meningoencephalitis is suspected."},
+        {"q": "Why does septic blood pressure fall, and how often is the heart involved?", "a": "Arteriolar and venous vasodilation plus fluid shifts out of the vessels. Shock in about 25%. Up to half of septic shock has myocardial dysfunction: lower ejection fraction, higher end-diastolic volume index, right-ventricular impairment, with mediators that include IL-1β, IL-6, TNF-α, complement, and nitric oxide."},
+        {"q": "Which fluid, which volume, and which targets are not recommended?", "a": "Crystalloid over colloid; balanced fluid such as lactated Ringer’s may beat 0.9% saline; never pentastarch or hydroxyethyl starch. About 30 mL/kg, not for every patient with end-stage renal disease or systolic heart failure. Do not guide the total by CVP 8–12 mmHg, central venous oxygen saturation above 70%, or urine output at least 0.5 mL/kg per hour."},
+        {"q": "Vasopressor order, steroid dose, and when to add an inotrope?", "a": "Norepinephrine first for mean arterial pressure at least 65 mmHg, vasopressin second, epinephrine third. Hydrocortisone 200 mg/day, often 50 mg every 6 hours, if vasopressors continue. Add dobutamine to norepinephrine or switch to epinephrine if output is low, filling pressures are high, and hypoperfusion persists."},
+        {"q": "What did the two fluid trials show?", "a": "Capillary-refill guidance versus lactate-targeted resuscitation, in 28 ICUs in five countries in 2017–2018, did not cut 28-day mortality. Restrictive versus liberal fluid in the first 4 hours, in 1563 patients at 60 U.S. centers, showed no difference in 90-day mortality."},
+        {"q": "How is sepsis-associated ARDS defined and ventilated here?", "a": "About 7% of sepsis. Noncardiogenic infiltrates on x-ray or ultrasound, and PaO2/FiO2 under 300 mmHg or SpO2/FiO2 at or under 315. SpO2 target 90–96%. High-flow nasal canula over noninvasive ventilation if awake and not hypercapnic. Plateau under 30 cmH2O and tidal volume 6–8 mL/kg ideal body weight. Rescue: prone position, neuromuscular blockade, venovenous ECMO."},
+        {"q": "When do you start renal replacement or bicarbonate?", "a": "Not early by default. Start for progressive acidemia, hyperkalemia, uremia, or volume overload. The book prefers continuous therapy in septic shock when it is available. Bicarbonate only if AKI and pH is 7.2 or lower. No biomarker has been shown to improve outcomes. AKI here is any injury within 7 days of sepsis onset."},
+        {"q": "Liver, gut, feeding, and insulin?", "a": "About 50% of septic shock has liver dysfunction. Ultrasound if bilirubin is high. Stress-ulcer prophylaxis if ventilated, coagulopathic, liver disease, high organ-failure score, or on renal replacement. Enteral feeding within 48 hours if shock is controlled and the bowel is not ischemic. Parenteral nutrition if goals are unmet at 7 days. Insulin above 180 mg/dL, not 180 g/dL."},
+        {"q": "DIC products, prophylaxis, and the hemoglobin target?", "a": "Up to 35% of septic shock meets DIC criteria. Cryoprecipitate if fibrinogen is under 150 mg/dL. Plasma if the PT/INR is prolonged and there is bleeding. Platelets if the count is at or under 50 × 10^9/L and there is bleeding. Low-molecular-weight heparin is preferred for prophylaxis; full-dose anticoagulation is for clot, not prevention. Keep hemoglobin above 7.0 g/dL, higher if hypoxemia, ischemia, or hemorrhage requires it."},
+        {"q": "Which host-directed therapies failed?", "a": "No FDA-approved immune therapy for bacterial sepsis. Failed examples include anti-TNF, anti-IL-1, anti-TLR-4, anti-C5a, antithrombin III, activated protein C, and thrombomodulin. Polymyxin-B hemoperfusion, intravenous immunoglobulin, and vitamin C were not beneficial."},
+        {"q": "What happens to survivors in the first two years?", "a": "Half are readmitted within 1 year; one in six die that year. Most deaths are in the first 6 months, and risk stays up for 2 years. Readmission is often heart failure, infarction, pneumonia, COPD, or urinary infection. The 2021 guidelines ask discharge plans to screen economic and social support and to arrange follow-up for physical, cognitive, and psychological issues."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Clinical manifestations and management">
+      [
+        {"q": "Pneumonia, norepinephrine to keep mean arterial pressure at 68 mmHg, lactate 3.1 mmol/L after fluid. Respiratory rate 24, Glasgow Coma Scale 15, systolic pressure 88 mmHg. Which label fits the book?", "options": ["qSOFA of 0, so septic shock is excluded", "Septic shock by the operational criteria, and qSOFA is also at least 2", "SIRS alone, because lactate does not enter the shock definition", "Cardiogenic shock, because systolic pressure is 100 mmHg or lower"], "answer": 1, "explain": "Shock criteria are a vasopressor to hold mean arterial pressure above 65 mmHg plus lactate above 2 mmol/L after fluid, in sepsis. qSOFA is 2 (rate and systolic pressure) but qSOFA does not define shock, and a low systolic pressure is not cardiogenic shock."},
+        {"q": "Bacterial septic shock was recognized 40 minutes ago. No antibiotic has been given. What does the book recommend?", "options": ["Wait for final cultures", "Hold antibiotics for 3 hours because there is no gold-standard test", "Empiric antimicrobials within 1 hour of shock recognition", "An echinocandin first, then antibacterials at 6 hours"], "answer": 2, "explain": "Suspected or confirmed septic shock gets immediate empiric therapy within 1 hour. The 7–8% per-hour mortality estimate applies to delay of appropriate antibiotics in bacterial septic shock. The 3-hour window is for uncertain sepsis without shock. Routine empiric antifungal therapy is not recommended."},
+        {"q": "Undifferentiated sepsis. Pseudomonas is unlikely and there is no MRSA risk. Which gram-negative choice matches the book?", "options": ["Cefepime plus an aminoglycoside", "Vancomycin alone", "An echinocandin", "Ceftriaxone or cefotaxime"], "answer": 3, "explain": "Without likely Pseudomonas, a third-generation cephalosporin such as ceftriaxone or cefotaxime is the gram-negative recommendation. Two gram-negative drugs are for highly resistant infection or colonization. Vancomycin or linezolid is for MRSA risk. An echinocandin is not routine."},
+        {"q": "Community-acquired pneumonia with locally validated risk for both MRSA and Pseudomonas, and Pseudomonas grown from sputum last year. How does Table 315-1 change standard CAP therapy?", "options": ["Add vancomycin or linezolid, and replace standard CAP therapy with piperacillin-tazobactam, cefepime, meropenem, or imipenem", "Give cefazolin alone", "Add doxycycline only", "Stop antibacterials and give oseltamivir"], "answer": 0, "explain": "The CAP row adds vancomycin or linezolid for MRSA and replaces standard therapy with an antipseudomonal β-lactam when MRSA and/or P. aeruginosa risk is locally validated or the organism was isolated in the previous year, especially from the respiratory tract. Doxycycline in this table is for suspected Rickettsia or Ehrlichia in meningitis. Oseltamivir is a consideration for influenza, not a substitute regimen."},
+        {"q": "Adequate fluid has been given. Mean arterial pressure is 54 mmHg, the skin is mottled, and the ejection fraction is normal. First vasopressor and target?", "options": ["Dopamine, target systolic 100 mmHg", "Vasopressin, target mean arterial pressure above 80 mmHg", "Norepinephrine, target mean arterial pressure at least 65 mmHg", "Dobutamine alone"], "answer": 2, "explain": "Norepinephrine is first, vasopressin second, epinephrine third, for a mean arterial pressure target of at least 65 mmHg. Dobutamine is added, or epinephrine is used alone, when output is low and filling pressures are high. The book does not make dopamine the first agent."},
+        {"q": "Septic shock in a patient with end-stage renal disease and known systolic heart failure. Which fluid plan matches the book?", "options": ["Hydroxyethyl starch, 30 mL/kg, in every patient", "30 mL/kg may be wrong here; reassess volume dynamically rather than by a central venous pressure target", "A central venous pressure of 8–12 mmHg is required because it lowers mortality", "Albumin is mandatory before any crystalloid"], "answer": 1, "explain": "The book says 30 mL/kg may not fit end-stage renal disease or systolic heart failure. Starch is associated with severe kidney injury and death. Static targets including central venous pressure 8–12 mmHg have not been associated with lower mortality. Crystalloid comes before colloid; albumin is a consideration after large crystalloid volumes."},
+        {"q": "Intubated sepsis-associated ARDS. Ideal body weight 60 kg. Which targets are recommended before rescue therapy?", "options": ["Tidal volume 12 mL/kg and plateau 40 cmH2O", "SpO2 99% and noninvasive ventilation despite hypercapnia", "Tidal volume 6–8 mL as a total, because that is how the table prints it", "Plateau pressure under 30 cmH2O, tidal volume 6–8 mL/kg ideal body weight, SpO2 about 90–96%"], "answer": 3, "explain": "The prose recommends plateau pressure under 30 cmH2O and 6–8 mL/kg ideal body weight, with an SpO2 target of 90–96%. The table’s “6–8 mL” omits per kilogram and is corrected on the page. Rescue prone ventilation, neuromuscular blockade, and venovenous ECMO are for refractory hypoxia despite low tidal volumes. High-flow nasal canula is preferred over noninvasive ventilation when the patient is awake and not hypercapnic."},
+        {"q": "Day 3 of sepsis: oliguria, potassium 6.9 mmol/L, pH 7.15, pulmonary edema, on norepinephrine. Next renal step?", "options": ["Start renal replacement for hyperkalemia, acidemia, and volume overload, and consider bicarbonate because pH is 7.2 or lower", "Start renal replacement in every sepsis patient on day 1, before any of those indications", "Give bicarbonate at pH 7.35 to prevent arrhythmia", "Wait for a urine biomarker that has been shown to improve outcome"], "answer": 0, "explain": "Early renal replacement has not improved outcomes. Indications are progressive acidemia, hyperkalemia, uremia, or volume overload. Bicarbonate is considered only for AKI with pH 7.2 or lower. No biomarker has been shown to improve outcomes. In shock, the book prefers continuous therapy when it is available."},
+        {"q": "Shock is controlled on a low-dose vasopressor, the abdomen is soft, and glucose is 210 mg/dL on day 1. Feeding and insulin?", "options": ["Nothing by mouth until day 7, and no insulin until glucose is 180 g/dL", "Enteral nutrition within 48 hours, and insulin because glucose is above 180 mg/dL", "Parenteral nutrition only, started in the first hour", "Stress-ulcer prophylaxis is contraindicated if the patient is ventilated"], "answer": 1, "explain": "Enteral feeding within 48 hours is recommended when shock is controlled and there is no contraindication such as bowel ischemia. Insulin is for glucose above 180 mg/dL; the table’s g/dL is a unit error. Parenteral nutrition is added if goals are still unmet at 7 days. Ventilation is a reason for stress-ulcer prophylaxis, not a contraindication."},
+        {"q": "Oozing line sites. Fibrinogen 110 mg/dL, platelets 40 × 10^9/L, INR 2.2, hemoglobin 8.4 g/dL. Which statement matches the book?", "options": ["Full-dose heparin is indicated as DIC prophylaxis", "Platelets are given at any count, with or without bleeding", "Cryoprecipitate, platelets, and plasma are supported; red cells are not required solely because hemoglobin is 8.4 g/dL", "Cryoprecipitate is reserved for fibrinogen under 50 mg/dL"], "answer": 2, "explain": "Cryoprecipitate if fibrinogen is under 150 mg/dL; platelets if the count is at or under 50 × 10^9/L and there is bleeding; plasma if the PT/INR is prolonged and there is bleeding. The hemoglobin target is above 7.0 g/dL, so 8.4 does not mandate transfusion unless hypoxemia, ischemia, or hemorrhage argues for a higher target. Prophylaxis is low-molecular-weight heparin, not full-dose anticoagulation."},
+        {"q": "The family requests vitamin C, intravenous immunoglobulin, and polymyxin-B hemoperfusion. Best response from this chapter?", "options": ["All three are standard once SOFA has risen by 2", "Activated protein C is the approved host-directed alternative", "They were found not beneficial, and no FDA-approved host-directed therapy exists for bacterial sepsis", "Give them if lactate is above 2 mmol/L"], "answer": 2, "explain": "Those three adjuncts were determined not to be beneficial. Anti-TNF, anti-IL-1, anti-TLR-4, anti-C5a, antithrombin III, activated protein C, and thrombomodulin are among targets that failed. A SOFA rise and a high lactate define severity; they are not indications for these drugs."},
+        {"q": "Discharge after septic shock. What do the 2021 Surviving Sepsis Campaign Guidelines ask the plan to include?", "options": ["A permanent indwelling urinary catheter", "Two years of therapeutic anticoagulation for every survivor", "No follow-up, because excess mortality ends at the hospital door", "Screening for economic and social support, and follow-up for physical, cognitive, and psychological issues"], "answer": 3, "explain": "Those two elements are the 2021 discharge recommendation. Excess mortality is concentrated in the first 6 months but remains elevated for up to 2 years, and half of survivors are readmitted within a year. Catheters come out when they are not needed. Full-dose anticoagulation is for thrombosis, not for every survivor."},
+        {"q": "Community meningitis in a 62-year-old who drinks heavily. Empiric antibiotics from Table 315-1?", "options": ["Cefazolin alone", "Vancomycin and ceftriaxone, plus ampicillin", "Piperacillin-tazobactam without vancomycin", "Acyclovir and no antibacterial"], "answer": 1, "explain": "Meningitis is vancomycin plus ceftriaxone. Age over 50, alcohol abuse, or immunocompromise adds ampicillin. Vancomycin plus cefepime, ceftazidime, or meropenem is the regimen after penetrating trauma, a CSF shunt, or neurosurgery. The chapter does not replace antibacterials with acyclovir."},
+        {"q": "A patient admitted as septic has clear lungs, a very poor ventricle, and no source. You are about to lock in a week of broad antibiotics. What should the 25% mimic figure change?", "options": ["Nothing; mimics are rare in the ICU", "Stop the search once lactate exceeds 2 mmol/L", "Keep looking for noninfectious cardiovascular and respiratory mimics, because a quarter of ICU “sepsis” admissions were later reclassified", "Switch immediately to hydroxyethyl starch"], "answer": 2, "explain": "In one ICU study, 25% were retrospectively mimics, most often heart failure, cardiac arrest, or noninfectious COPD, among other noninfectious syndromes. Unconfirmed infection must be reevaluated continuously. That does not cancel the 1-hour antibiotic rule if bacterial septic shock is still the working diagnosis. Starch is avoided."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>
