@@ -8,17 +8,16 @@ Site.ready(() => {
     const root = document.querySelector('#w-ards-vent .w-body');
     if (!root) return;
 
-    const state = { sex: 'male' };
     const pao = slider('ards-pao', '40', '300', '80');
     const fio = slider('ards-fio', '21', '100', '40');
     const spo = slider('ards-spo', '50', '100', '88');
-    const ht = slider('ards-ht', '140', '210', '170');
+    const wt = slider('ards-wt', '35', '100', '66');
     const pplat = slider('ards-pplat', '10', '60', '26');
     const outs = {
       pao: h('output', { for: 'ards-pao' }, '80'),
       fio: h('output', { for: 'ards-fio' }, '40'),
       spo: h('output', { for: 'ards-spo' }, '88'),
-      ht: h('output', { for: 'ards-ht' }, '170'),
+      wt: h('output', { for: 'ards-wt' }, '66'),
       pplat: h('output', { for: 'ards-pplat' }, '26')
     };
 
@@ -33,23 +32,7 @@ Site.ready(() => {
         input);
     }
 
-    const sexBox = h('div', { class: 'w-choices', role: 'group', 'aria-label': 'Sex for predicted body weight' });
-    [['male', 'Male'], ['female', 'Female']].forEach((pair) => {
-      const b = h('button', {
-        type: 'button',
-        'aria-pressed': state.sex === pair[0] ? 'true' : 'false'
-      }, pair[1]);
-      b.addEventListener('click', () => {
-        state.sex = pair[0];
-        Array.from(sexBox.querySelectorAll('button')).forEach((x) => {
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-        });
-        paint();
-      });
-      sexBox.append(b);
-    });
-
-    const example = h('button', { type: 'button', id: 'ards-example' }, 'Set PaO₂ 80 on 40%');
+    const example = h('button', { class: 'btn', type: 'button', id: 'ards-example' }, 'Set PaO₂ 80 on 40%');
     example.addEventListener('click', () => {
       pao.value = '80';
       fio.value = '40';
@@ -122,30 +105,28 @@ Site.ready(() => {
       const pa = clamp(pao, 80);
       const fi = clamp(fio, 40);
       const sp = clamp(spo, 88);
-      const cm = clamp(ht, 170);
+      const pbw = clamp(wt, 66);
       const plat = clamp(pplat, 26);
       pao.value = String(Math.round(pa));
       fio.value = String(Math.round(fi));
       spo.value = String(Math.round(sp));
-      ht.value = String(Math.round(cm));
+      wt.value = String(Math.round(pbw));
       pplat.value = String(Math.round(plat));
       outs.pao.textContent = String(Math.round(pa));
       outs.fio.textContent = String(Math.round(fi));
       outs.spo.textContent = String(Math.round(sp));
-      outs.ht.textContent = String(Math.round(cm));
+      outs.wt.textContent = String(Math.round(pbw));
       outs.pplat.textContent = String(Math.round(plat));
 
       const frac = fi / 100;
       const pf = frac > 0 ? pa / frac : NaN;
       const sf = frac > 0 ? sp / frac : NaN;
-      const base = state.sex === 'female' ? 45.5 : 50;
-      const pbw = Math.max(0, base + 0.91 * (cm - 152.4));
       const vt6 = pbw * 6;
       const vt12 = pbw * 12;
       const pfBand = Number.isFinite(pf) ? bandPf(pf) : { name: '—', level: 'ok' };
       const platHigh = plat > 30;
 
-      nPbw.textContent = Number.isFinite(pbw) ? pbw.toFixed(1) : '—';
+      nPbw.textContent = Number.isFinite(pbw) ? String(Math.round(pbw)) : '—';
       nVt.textContent = Number.isFinite(vt6) ? String(Math.round(vt6)) : '—';
       nPf.textContent = Number.isFinite(pf) ? String(Math.round(pf)) : '—';
       nSf.textContent = Number.isFinite(sf) ? String(Math.round(sf)) : '—';
@@ -187,14 +168,13 @@ Site.ready(() => {
       } else {
         bits.push('Plateau pressure is within the low-tidal-volume limit of 30 cmH₂O or below, measured after a 0.5-second end-inspiratory pause.');
       }
-      bits.push('Predicted body weight is ' + pbw.toFixed(1) + ' kg, so 6 mL/kg is about ' + Math.round(vt6) + ' mL. The conventional 12 mL/kg arm would have been about ' + Math.round(vt12) + ' mL, and that arm had 40% mortality against 31%.');
-      if (state.sex === 'female') bits.push('The female constant is 45.5, not 50. Scale to height, not to weight gained in the ICU.');
+      bits.push('At a predicted body weight of ' + Math.round(pbw) + ' kg, 6 mL/kg is ' + Math.round(vt6) + ' mL. The conventional 12 mL/kg arm would have been ' + Math.round(vt12) + ' mL, and that arm had 40% mortality against 31%.');
 
       alarm.className = 'mon-alarm ' + (hot ? 'is-alarm' : 'is-ok');
       alarm.textContent = bits.join(' ');
     }
 
-    [pao, fio, spo, ht, pplat].forEach((el) => el.addEventListener('input', paint));
+    [pao, fio, spo, wt, pplat].forEach((el) => el.addEventListener('input', paint));
 
     const screen = h('div', { class: 'mon-screen' },
       h('div', { class: 'mon-top' }, h('span', { class: 'mon-ch' }, 'ARDS'), status),
@@ -204,9 +184,8 @@ Site.ready(() => {
 
     root.replaceChildren(h('div', { class: 'w-grid' },
       h('div', {},
-        h('p', { class: 'w-note' }, 'Sex and height set predicted body weight. PaO₂ and FiO₂ set the 2012 Berlin band. SpO₂ is used for the 2023 S/F proposal only when it is 97% or lower. This is a teaching monitor, not a ventilator order.'),
-        h('div', { class: 'w-choice' }, h('p', { class: 'w-note' }, 'Sex'), sexBox),
-        row('Height', ht, outs.ht, 'cm'),
+        h('p', { class: 'w-note' }, 'Predicted body weight sets the tidal volume. PaO₂ and FiO₂ set the 2012 Berlin band. SpO₂ is used for the 2023 S/F proposal only when it is 97% or lower. This is a teaching monitor, not a ventilator order.'),
+        row('Predicted body weight', wt, outs.wt, 'kg'),
         row('PaO₂', pao, outs.pao, 'mmHg'),
         row('FiO₂', fio, outs.fio, '%'),
         row('SpO₂', spo, outs.spo, '%'),
@@ -272,7 +251,7 @@ Site.ready(() => {
       {
         name: 'Glucocorticoid treatment',
         grade: 3,
-        right: 'Grade D in this table: not recommended for ARDS itself on evidence against efficacy. The footnote still allows low-dose hydrocortisone for refractory septic shock and for severe community-acquired pneumonia. The marked 2024 update on this page is a separate, newer suggestion.',
+        right: 'Grade D in this table: not recommended for ARDS itself on evidence against efficacy. The footnote still allows low-dose hydrocortisone for refractory septic shock and for severe community-acquired pneumonia.',
         wrong: 'Do not upgrade the table to A because steroids help some overlapping illnesses. The row is about glucocorticoid treatment of ARDS.'
       },
       {

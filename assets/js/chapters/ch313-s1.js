@@ -22,18 +22,17 @@ Site.ready(() => {
     return d;
   }
 
-  /* ---- predicted body weight and the 6 mL/kg goal ---- */
+  /* ---- ideal body weight and the 6 mL/kg goal ---- */
   (function pbw() {
     const root = document.querySelector('#w-pbw .w-body');
     if (!root) return;
-    const state = { sex: 'man' };
-    const height = h('input', { id: 'pbw-ht', type: 'range', min: '145', max: '210', step: '1', value: '178' });
+    const weight = h('input', { id: 'pbw-wt', type: 'range', min: '35', max: '100', step: '1', value: '70' });
     const plateau = h('input', { id: 'pbw-plat', type: 'range', min: '15', max: '45', step: '1', value: '26' });
-    const htOut = h('output', { for: 'pbw-ht' }, '178');
+    const wtOut = h('output', { for: 'pbw-wt' }, '70');
     const plOut = h('output', { for: 'pbw-plat' }, '26');
-    const stPbw = h('b', {}, '—');
+    const stWt = h('b', {}, '—');
     const stVt = h('b', {}, '—');
-    const stFloor = h('b', {}, '—');
+    const stPlat = h('b', {}, '—');
     const status = h('span', { class: 'mon-state' }, 'At goal');
     const alarm = h('p', { class: 'mon-alarm is-ok' });
     const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
@@ -52,82 +51,46 @@ Site.ready(() => {
         input);
     }
 
-    function sexButtons() {
-      const box = h('div', { class: 'w-choices', role: 'group', 'aria-label': 'Sex for predicted body weight' });
-      ['man', 'woman'].forEach((id) => {
-        const b = h('button', { type: 'button', 'aria-pressed': state.sex === id ? 'true' : 'false' }, id === 'man' ? 'Man' : 'Woman');
-        b.addEventListener('click', () => {
-          state.sex = id;
-          box.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
-          paint();
-        });
-        box.append(b);
-      });
-      return h('div', { class: 'w-choice' }, h('p', { class: 'w-note' }, 'Sex in the predicted-weight equation'), box);
-    }
-
     function paint() {
-      const ht = num(height, 178, 145, 210);
+      const kg = num(weight, 70, 35, 100);
       const plat = num(plateau, 26, 15, 45);
-      const base = state.sex === 'man' ? 50 : 45.5;
-      const kg = base + 0.91 * (ht - 152.4);
-      const safe = Number.isFinite(kg) ? Math.max(0, kg) : 0;
-      const vt6 = Math.round(6 * safe);
-      const vt4 = Math.round(4 * safe);
-      htOut.textContent = String(Math.round(ht));
+      const vt6 = Math.round(6 * kg);
+      wtOut.textContent = String(Math.round(kg));
       plOut.textContent = String(Math.round(plat));
-      stPbw.textContent = safe.toFixed(1);
+      stWt.textContent = String(Math.round(kg));
       stVt.textContent = String(vt6);
-      stFloor.textContent = String(vt4);
+      stPlat.textContent = String(Math.round(plat));
       const high = plat > 30;
       status.textContent = high ? 'Plateau high' : 'At goal';
       status.className = 'mon-state' + (high ? ' is-alarm' : '');
-      path.setAttribute('d', wavePath(12 + safe * 0.35, 4));
+      path.setAttribute('d', wavePath(12 + kg * 0.35, 4));
       path.setAttribute('class', high ? 'is-alarm' : '');
-      const v6 = root.querySelector('[data-vital="vt6"]');
-      const v4 = root.querySelector('[data-vital="vt4"]');
-      if (v6) v6.classList.toggle('is-alarm', high);
-      if (v4) v4.classList.toggle('is-warn', high);
+      const vp = root.querySelector('[data-vital="plat"]');
+      if (vp) vp.classList.toggle('is-alarm', high);
       alarm.className = 'mon-alarm ' + (high ? 'is-alarm' : 'is-ok');
-      const who = state.sex === 'man' ? 'man' : 'woman';
-      const example = state.sex === 'man' && Math.round(ht) === 178
-        ? ' Worked example on this page: a 178 cm man, 6 mL/kg is 440 mL.'
-        : '';
       alarm.textContent = high
-        ? `Plateau ${Math.round(plat)} cmH2O is above 30. Predicted body weight for this ${who} is ${safe.toFixed(1)} kg. The chapter’s goal is 6 mL/kg ideal body weight (${vt6} mL here) so that plateau pressure does not exceed 30 cmH2O. The note above steps the tidal volume down toward 4 mL/kg (${vt4} mL) when plateau stays above 30.`
-        : `Plateau ${Math.round(plat)} cmH2O is at or below 30. Predicted body weight ${safe.toFixed(1)} kg. Six mL/kg is ${vt6} mL. The chapter calls the denominator ideal body weight; this equation is predicted body weight from sex and height.${example}`;
+        ? `Plateau ${Math.round(plat)} cmH2O is above 30. At ${Math.round(kg)} kg ideal body weight the goal of 6 mL/kg is ${vt6} mL. Lower tidal volumes are used to keep the plateau pressure from exceeding 30 cmH2O, which limits barotrauma and volume trauma.`
+        : `Plateau ${Math.round(plat)} cmH2O is at or below 30. At ${Math.round(kg)} kg ideal body weight, 6 mL/kg is ${vt6} mL.`;
     }
 
-    const exampleBtn = h('button', { type: 'button' }, '178 cm man');
-    exampleBtn.addEventListener('click', () => {
-      state.sex = 'man';
-      height.value = '178';
-      plateau.value = '26';
-      const box = root.querySelector('.w-choices');
-      if (box) box.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.textContent === 'Man' ? 'true' : 'false'));
-      paint();
-    });
-
-    [height, plateau].forEach((el) => el.addEventListener('input', paint));
+    [weight, plateau].forEach((el) => el.addEventListener('input', paint));
 
     const screen = h('div', { class: 'mon-screen' },
-      h('div', { class: 'mon-top' }, h('span', { class: 'mon-ch' }, 'VT · PBW'), status),
+      h('div', { class: 'mon-top' }, h('span', { class: 'mon-ch' }, 'VT · IBW'), status),
       svg,
       h('div', { class: 'mon-vitals' },
-        h('div', { class: 'mon-vital' }, h('span', { class: 'mon-ch' }, 'PBW'), stPbw, h('small', {}, 'kg')),
+        h('div', { class: 'mon-vital' }, h('span', { class: 'mon-ch' }, 'IBW'), stWt, h('small', {}, 'kg')),
         h('div', { class: 'mon-vital', 'data-vital': 'vt6' }, h('span', { class: 'mon-ch' }, '6 mL/kg'), stVt, h('small', {}, 'mL')),
-        h('div', { class: 'mon-vital', 'data-vital': 'vt4' }, h('span', { class: 'mon-ch' }, '4 mL/kg'), stFloor, h('small', {}, 'mL'))
+        h('div', { class: 'mon-vital', 'data-vital': 'plat' }, h('span', { class: 'mon-ch' }, 'Pplat'), stPlat, h('small', {}, 'cmH2O'))
       ),
       alarm
     );
 
     root.replaceChildren(h('div', { class: 'w-grid' },
       h('div', {},
-        sexButtons(),
-        row('Height', height, htOut, 'cm'),
+        row('Ideal body weight', weight, wtOut, 'kg'),
         row('Plateau pressure', plateau, plOut, 'cmH2O'),
-        h('div', { class: 'w-choices' }, exampleBtn),
-        h('p', { class: 'w-note' }, 'Men: 50.0 + 0.91 × (height in cm − 152.4). Women: 45.5 + 0.91 × (height in cm − 152.4). Volumes are that weight times 6 mL/kg, or 4 mL/kg if plateau stays above 30 cmH2O. Teaching calculator, not an order.')
+        h('p', { class: 'w-note' }, 'Tidal volume is ideal body weight times 6 mL/kg. Teaching calculator, not an order.')
       ),
       screen
     ));

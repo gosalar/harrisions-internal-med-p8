@@ -349,7 +349,7 @@ Site.ready(() => {
       else siSentence = 'Shock index is ' + fmt(si, 2) + '. That is above 0.5–0.7 but not over 0.9, so it is not the elevated shock index defined here. A value of exactly 0.9 is not greater than 0.9.';
 
       let qSentence;
-      if (qHi) qSentence = ' qSOFA is ' + q + ', which meets ≥2. With concern for infection, this chapter associates that score with a greater risk of death or a prolonged ICU stay. A 2026 update on this page no longer prefers qSOFA as the single sepsis screen.';
+      if (qHi) qSentence = ' qSOFA is ' + q + ', which meets ≥2. With concern for infection, this chapter associates that score with a greater risk of death or a prolonged ICU stay.';
       else qSentence = ' qSOFA is ' + q + ', under 2. The higher-risk threshold in this chapter is ≥2, and only together with concern for infection.';
 
       const hot = siHi || qHi;

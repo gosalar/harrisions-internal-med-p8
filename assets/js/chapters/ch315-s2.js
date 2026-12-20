@@ -334,7 +334,7 @@ function buildAbx() {
     }
     if (site === 'bim') return 'Mild to moderate community-onset biliary infection: cefazolin, cefuroxime, or ceftriaxone. Drive the choice with local microbiology and control the source.';
     if (site === 'bis') return 'Severe community-onset biliary infection or cholangitis: imipenem-cilastatin, meropenem, or piperacillin-tazobactam, levofloxacin, or cefepime, each combined with metronidazole.';
-    return 'Acute pyelonephritis, marked IDSA archived: ceftriaxone, trimethoprim-sulfamethoxazole, or ciprofloxacin. In hospital, an intravenous fluoroquinolone, an aminoglycoside, an extended-spectrum cephalosporin or penicillin, or a carbapenem, from local resistance data. Do not use a fluoroquinolone if resistance is >10%, or trimethoprim-sulfamethoxazole where resistance is high. The 2025 update under the table replaces this archived scope.';
+    return 'Acute pyelonephritis, marked IDSA archived: ceftriaxone, trimethoprim-sulfamethoxazole, or ciprofloxacin. In hospital, an intravenous fluoroquinolone, an aminoglycoside, an extended-spectrum cephalosporin or penicillin, or a carbapenem, from local resistance data. Do not use a fluoroquinolone if resistance is >10%, or trimethoprim-sulfamethoxazole where resistance is high.';
   }
 
   function paint() {

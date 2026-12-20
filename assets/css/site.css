@@ -1097,3 +1097,24 @@ span.beyond::before { display: none; }
 .topbar .brand { min-width: 0; flex: 0 1 auto; overflow: hidden; }
 .brand-text { min-width: 0; overflow: hidden; }
 .brand-text b, .brand-text small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---- Shared layout fixes ---- */
+/* Both faces of a flip card share one grid cell, so the card grows to its longer side and never cuts text off. */
+.flip { min-height: 150px !important; }
+.flip > .flip-inner { display: grid; }
+.flip > .flip-inner > .front, .flip > .flip-inner > .back { position: relative; inset: auto; grid-area: 1 / 1; min-width: 0; }
+/* What is marked hidden stays hidden, whatever display its component sets. */
+.btn[hidden], .w-choices[hidden], .w-feedback[hidden], .w-out[hidden], .widget [hidden] { display: none !important; }
+/* Long answers and stat values wrap instead of widening the page. */
+.quiz-opts { grid-template-columns: minmax(0, 1fr); }
+.quiz-opts li { min-width: 0; }
+.quiz-opts button { min-width: 0; max-width: 100%; }
+.quiz-opts button > span:not(.letter) { overflow-wrap: anywhere; }
+.stat { min-width: 0; }
+.stat .n { white-space: normal; overflow-wrap: anywhere; }
+/* 16 px stops phones zooming in when a field is tapped. */
+@media (pointer: coarse) {
+  .w-select, .w-input, .widget input, .widget select, .table-filter, .search-modal input, .notes-panel textarea { font-size: 16px; }
+}
+/* Review pages have no contents list: one centred column. */
+.layout.no-toc > main { width: 100%; max-width: var(--wide-w); margin-inline: auto; }

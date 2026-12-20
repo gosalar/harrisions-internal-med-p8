@@ -153,7 +153,7 @@ Site.ready(() => {
       stVol.textContent = String(ml);
       paintWave(volSvg, 12, false);
       say(volAlarm, "Septic minimum",
-        kg + " kg times 30 mL/kg is " + ml + " mL of actual body weight. This chapter cites that minimum as the initial volume for suspected septic shock, most commonly as crystalloid, given as a bolus with a predefined endpoint. It is not the cautious cardiogenic replacement, which waits on a careful volume assessment. The 2026 update beside that sentence allows this actual-weight product, or adjusted or ideal body weight when body mass index is above 30 kg/m².");
+        kg + " kg times 30 mL/kg is " + ml + " mL. This chapter cites that minimum as the initial volume for suspected septic shock, most commonly as crystalloid, given as a bolus with a predefined endpoint. It is not the cautious cardiogenic replacement, which waits on a careful volume assessment.");
     }
 
     range.addEventListener("input", paintSvv);

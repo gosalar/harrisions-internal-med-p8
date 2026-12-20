@@ -600,14 +600,26 @@
   }
 
   /* -------------------------------------------------------------------- init */
+  /* tab icon, drawn from the part number and the theme's accent: no extra file, works on every page */
+  function buildIcon() {
+    if ($('link[rel~="icon"]')) return;
+    const cs = getComputedStyle(document.documentElement);
+    const bg = cs.getPropertyValue('--accent').trim() || '#333';
+    const fg = document.documentElement.dataset.theme === 'dark' ? (cs.getPropertyValue('--brand-ink').trim() || '#111') : '#fff';
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${esc(bg)}"/>`
+      + `<text x="32" y="43" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="30" fill="${esc(fg)}">P${PART.n}</text></svg>`;
+    document.head.append(h('link', { rel: 'icon', type: 'image/svg+xml', href: 'data:image/svg+xml,' + encodeURIComponent(svg) }));
+  }
+
   function init() {
-    buildTopbar();
+    buildTopbar(); buildIcon();
     const main = $('main');
     const sections = $$('main section.sec[id]');
     if (chapter && main) {
       const layout = main.closest('.layout');
       sections.forEach((s) => $$('h3', s).forEach((x) => { if (!x.id) x.id = s.id + '-' + slug(x.textContent); }));
       if (layout && sections.length) layout.prepend(buildToc(sections));
+      else if (layout) layout.classList.add('no-toc');
       setupSections(sections);
       store.set('last', { f: fileName, t: `Ch ${chapter.n} · ${chapter.short}` });
     }
