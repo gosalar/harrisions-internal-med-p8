@@ -400,6 +400,7 @@
         const c = cards[order[pos]];
         card.classList.remove('flipped');
         fq.innerHTML = c.q + '<small>tap / space to flip</small>'; fa.innerHTML = c.a;
+        joinText(inner);
         count.textContent = `${pos + 1} / ${order.length}` + (st.known.includes(order[pos]) ? ' · known ✓' : '');
         const k = st.known.length, n = cards.length;
         meter.children[0].style.width = (k / n) * 100 + '%'; meter.children[1].style.width = 0;
@@ -611,6 +612,28 @@
     document.head.append(h('link', { rel: 'icon', type: 'image/svg+xml', href: 'data:image/svg+xml,' + encodeURIComponent(svg) }));
   }
 
+  /* A flex or grid box turns each loose piece of its text into an item of its own, so "PaCO<sub>2</sub> <32"
+     or an italic name would break onto separate lines or columns. Keep each run of text in one span. */
+  const RUN = /^(I|EM|B|STRONG|SUB|SUP|U|S|A|DFN|ABBR|CODE|SPAN|BR)$/, LINKED = /^(A|DFN|ABBR)$/;
+  function joinText(root = document.body) {
+    const inRun = (n) => n.nodeType === 3 || (n.nodeType === 1 && RUN.test(n.tagName)
+      && (LINKED.test(n.tagName) || (!n.className && !n.getAttribute('style'))) && (n.tagName === 'BR' || n.textContent.trim()));
+    const boxes = new Set($$('i, em, b, strong, sub, sup, u, s, a, dfn, abbr, code', root).filter(inRun).map((el) => el.parentElement));
+    boxes.forEach((box) => {
+      if (!/flex|grid/.test(getComputedStyle(box).display)) return;
+      let run = [];
+      const close = () => {
+        if (run.some((n) => n.nodeType === 1) && run.some((n) => n.nodeType === 3 && n.data.trim())) {
+          const span = document.createElement('span');
+          run[0].before(span); span.append(...run);
+        }
+        run = [];
+      };
+      [...box.childNodes].forEach((n) => { if (inRun(n)) run.push(n); else close(); });
+      close();
+    });
+  }
+
   function init() {
     buildTopbar(); buildIcon();
     const main = $('main');
@@ -631,6 +654,8 @@
     buildHome();
     if (sections.length) { paintProgress(sections); scrollSpy(sections); }
     if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView(), 60); }
+    joinText();
+    addEventListener('load', () => joinText());   // and what the chapter's own script has drawn
     document.dispatchEvent(new CustomEvent('site:ready'));
   }
 
